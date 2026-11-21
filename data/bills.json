@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-20T18:40:08.960Z",
+  "checkedAt": "2026-11-21T17:32:56.529Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -176,6 +176,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "168",
+          "date": "2026-11-19",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-168/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Taleeb Noormohamed (Lib.)"
+          ],
+          "contexts": [
+            "Government Orders: The Budget"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "162",
@@ -2212,6 +2225,33 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "169",
+          "date": "2026-11-20",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-169/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Vince Gasparro (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Automotive Industry"
+          ]
+        },
+        {
+          "chamber": "House",
+          "sitting": "168",
+          "date": "2026-11-19",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-168/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Kevin Lamoureux (Lib.)",
+            "Hon. Pierre Poilievre (CPC)"
+          ],
+          "contexts": [
+            "Private Members' Business: Stand on Guard Act"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "160",
@@ -5642,6 +5682,32 @@
       },
       "mentions": [
         {
+          "chamber": "House",
+          "sitting": "169",
+          "date": "2026-11-20",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-169/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Vince Gasparro (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Automotive Industry"
+          ]
+        },
+        {
+          "chamber": "House",
+          "sitting": "168",
+          "date": "2026-11-19",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-168/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Kevin Lamoureux (Lib.)"
+          ],
+          "contexts": [
+            "Private Members' Business: Stand on Guard Act"
+          ]
+        },
+        {
           "chamber": "Senate",
           "sitting": "99",
           "date": "2026-11-03",
@@ -8343,6 +8409,19 @@
         "decisions": []
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "168",
+          "date": "2026-11-19",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-168/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Maggie Chi (Lib.)"
+          ],
+          "contexts": [
+            "Adjournment Proceedings"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "165",
@@ -11523,6 +11602,34 @@
       },
       "mentions": [
         {
+          "chamber": "House",
+          "sitting": "169",
+          "date": "2026-11-20",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-169/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Vince Gasparro (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Automotive Industry"
+          ]
+        },
+        {
+          "chamber": "House",
+          "sitting": "168",
+          "date": "2026-11-19",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-168/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Gary Anandasangaree (Lib.)",
+            "Hon. Kevin Lamoureux (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety",
+            "Private Members' Business: Stand on Guard Act"
+          ]
+        },
+        {
           "chamber": "Senate",
           "sitting": "103",
           "date": "2026-11-18",
@@ -13965,6 +14072,19 @@
         "decisions": []
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "168",
+          "date": "2026-11-19",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-168/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Ruby Sahota (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "102",
@@ -18047,6 +18167,32 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "169",
+          "date": "2026-11-20",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-169/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Evan Solomon (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Budget 2025 Implementation Act, No. 2"
+          ]
+        },
+        {
+          "chamber": "House",
+          "sitting": "168",
+          "date": "2026-11-19",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-168/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Arielle Kayabaga (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Business of the House"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "162",
@@ -23224,7 +23370,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 167,
+    "houseSitting": 169,
     "senateSitting": 104
   }
 }
