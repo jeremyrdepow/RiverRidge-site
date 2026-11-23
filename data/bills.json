@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-22T17:50:31.431Z",
+  "checkedAt": "2026-11-23T22:04:03.537Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -17640,7 +17640,7 @@
       },
       "progress": [
         true,
-        true,
+        false,
         false,
         false,
         false,
