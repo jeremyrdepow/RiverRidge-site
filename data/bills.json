@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-23T22:04:03.537Z",
+  "checkedAt": "2026-11-24T20:40:44.856Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -10691,6 +10691,13 @@
       "activity": {
         "meetings": [
           {
+            "date": "2026-11-23",
+            "chamber": "Senate",
+            "committee": "SECD",
+            "number": "33",
+            "url": "https://sencanada.ca/en/committees/SECD/transcriptsminutes/45-1"
+          },
+          {
             "date": "2026-11-18",
             "chamber": "Senate",
             "committee": "SECD",
@@ -17635,7 +17642,7 @@
       "status": "At report stage in the House of Commons",
       "latestEvent": {
         "type": "Debate at report stage",
-        "date": "2026-11-04",
+        "date": "2026-11-23",
         "chamber": "House of Commons"
       },
       "progress": [
@@ -18082,6 +18089,13 @@
         ],
         "sittings": [
           {
+            "date": "2026-11-23",
+            "chamber": "House",
+            "sitting": "170",
+            "event": "Debate at report stage",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-170/hansard"
+          },
+          {
             "date": "2026-11-04",
             "chamber": "House",
             "sitting": "162",
@@ -18167,6 +18181,36 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "170",
+          "date": "2026-11-23",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-170/hansard",
+          "speeches": 19,
+          "speakers": [
+            "Hon. Wayne Long (Lib.)",
+            "Martin Champoux (BQ)",
+            "Martin Champoux",
+            "Todd Doherty (CPC)",
+            "Xavier Barsalou-Duval (BQ)",
+            "Xavier Barsalou-Duval",
+            "Vincent Ho (CPC)",
+            "Karim Bardeesy (Lib.)",
+            "Ted Falk (CPC)",
+            "Mario Beaulieu (BQ)",
+            "Ted Falk",
+            "Alex Ruff (CPC)",
+            "Sébastien Lemire (BQ)",
+            "Andréanne Larouche (BQ)",
+            "Christine Normandin (BQ)",
+            "Hon. Kevin Lamoureux (Lib.)",
+            "Christine Normandin",
+            "Maxime Blanchette-Joncas (BQ)"
+          ],
+          "contexts": [
+            "Government Orders: Budget 2025 Implementation Act, No. 2"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "169",
@@ -23370,7 +23414,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 169,
+    "houseSitting": 170,
     "senateSitting": 104
   }
 }
