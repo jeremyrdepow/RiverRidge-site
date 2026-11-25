@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-24T20:40:44.856Z",
+  "checkedAt": "2026-11-25T19:57:32.854Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -2225,6 +2225,32 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "171",
+          "date": "2026-11-24",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-171/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Mel Arnold"
+          ],
+          "contexts": [
+            "Private Members' Business: Corrections and Conditional Release Act"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "105",
+          "date": "2026-11-24",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/105db_2026-11-24-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Julie Miville-Dechêne"
+          ],
+          "contexts": [
+            "Innovation, Science and Economic Development"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "169",
@@ -8095,6 +8121,19 @@
         "decisions": []
       },
       "mentions": [
+        {
+          "chamber": "Senate",
+          "sitting": "105",
+          "date": "2026-11-24",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/105db_2026-11-24-e",
+          "speeches": 1,
+          "speakers": [
+            "Senator Moreau"
+          ],
+          "contexts": [
+            "Innovation, Science and Economic Development"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "163",
@@ -17639,15 +17678,15 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. François-Philippe Champagne",
       "sponsorTitle": "Minister of Finance and National Revenue",
-      "status": "At report stage in the House of Commons",
+      "status": "At third reading in the House of Commons",
       "latestEvent": {
-        "type": "Debate at report stage",
-        "date": "2026-11-23",
+        "type": "Concurrence at report stage",
+        "date": "2026-11-24",
         "chamber": "House of Commons"
       },
       "progress": [
         true,
-        false,
+        true,
         false,
         false,
         false,
@@ -18089,6 +18128,13 @@
         ],
         "sittings": [
           {
+            "date": "2026-11-24",
+            "chamber": "House",
+            "sitting": "171",
+            "event": "Debate at report stage",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-171/hansard"
+          },
+          {
             "date": "2026-11-23",
             "chamber": "House",
             "sitting": "170",
@@ -18181,6 +18227,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "171",
+          "date": "2026-11-24",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-171/hansard",
+          "speeches": 1,
+          "speakers": [
+            "The Speaker"
+          ],
+          "contexts": [
+            "Government Orders: Budget 2025 Implementation Act, No. 2"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "170",
@@ -23364,6 +23423,12 @@
   ],
   "changelog": [
     {
+      "date": "2026-11-24",
+      "number": "C-31",
+      "kind": "stage",
+      "text": "Advanced to: At third reading in the House of Commons"
+    },
+    {
       "date": "2026-11-18",
       "number": "S-7",
       "kind": "stage",
@@ -23412,9 +23477,19 @@
       "text": "Advanced to: At consideration in committee in the Senate"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "chamber": "House",
+      "kind": "Private member's bill",
+      "date": "2026-11-24",
+      "sponsor": "Chris Lewis (Essex)",
+      "title": "An Act to amend the Financial Administration Act (trenchless technology)",
+      "sitting": 172,
+      "firstSeen": "2026-11-25"
+    }
+  ],
   "scan": {
-    "houseSitting": 170,
-    "senateSitting": 104
+    "houseSitting": 171,
+    "senateSitting": 105
   }
 }
