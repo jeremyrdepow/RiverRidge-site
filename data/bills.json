@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-25T19:57:32.854Z",
+  "checkedAt": "2026-11-26T19:38:38.775Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -88,6 +88,30 @@
       "lopSummaryUrl": "https://loppublicservices.parl.ca/PublicWebsiteProxy/Publication/GoToLS?billNumber=C-34&lang=en_CA&parlSession=451",
       "activity": {
         "meetings": [
+          {
+            "date": "2026-11-24",
+            "chamber": "House",
+            "committee": "CHPC",
+            "number": "55",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-55/notice",
+            "witnesses": {
+              "orgs": [
+                "Canadian Civil Liberties Association",
+                "Canadian Medical Association",
+                "Centre pour l'intelligence émotionnelle en ligne",
+                "Jack.org",
+                "Children First Canada",
+                "Centre for Free Expression",
+                "The Dais at Toronto Metropolitan University"
+              ],
+              "people": [
+                "Robert Diab, Professor, Faculty of Law, Thompson Rivers University ( by videoconference )"
+              ],
+              "appearing": []
+            },
+            "study": "13668976",
+            "amendments": []
+          },
           {
             "date": "2026-11-19",
             "chamber": "House",
@@ -545,6 +569,26 @@
       "lopSummaryUrl": "https://loppublicservices.parl.ca/PublicWebsiteProxy/Publication/GoToLS?billNumber=S-209&lang=en_CA&parlSession=451",
       "activity": {
         "meetings": [
+          {
+            "date": "2026-11-24",
+            "chamber": "House",
+            "committee": "HUMA",
+            "number": "57",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-57/notice",
+            "witnesses": {
+              "orgs": [
+                "Aylo Services"
+              ],
+              "people": [
+                "Rosemarie Falk, M.P., Battlefords–Lloydminster–Meadow Lake",
+                "Hon. Julie Miville-Dechêne, Senator",
+                "Tracy Vaillancourt, Professor"
+              ],
+              "appearing": []
+            },
+            "study": "13666586",
+            "amendments": []
+          },
           {
             "date": "2026-11-19",
             "chamber": "House",
@@ -10730,6 +10774,20 @@
       "activity": {
         "meetings": [
           {
+            "date": "2026-11-25",
+            "chamber": "Senate",
+            "committee": "SECD",
+            "number": "35",
+            "url": "https://sencanada.ca/en/committees/SECD/transcriptsminutes/45-1"
+          },
+          {
+            "date": "2026-11-24",
+            "chamber": "Senate",
+            "committee": "SECD",
+            "number": "34",
+            "url": "https://sencanada.ca/en/committees/SECD/transcriptsminutes/45-1"
+          },
+          {
             "date": "2026-11-23",
             "chamber": "Senate",
             "committee": "SECD",
@@ -17686,7 +17744,7 @@
       },
       "progress": [
         true,
-        true,
+        false,
         false,
         false,
         false,
@@ -18227,6 +18285,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "Senate",
+          "sitting": "106",
+          "date": "2026-11-25",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/106db_2026-11-25-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Rosa Galvez"
+          ],
+          "contexts": [
+            "Privy Council Office"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "171",
@@ -23477,19 +23548,9 @@
       "text": "Advanced to: At consideration in committee in the Senate"
     }
   ],
-  "upcoming": [
-    {
-      "chamber": "House",
-      "kind": "Private member's bill",
-      "date": "2026-11-24",
-      "sponsor": "Chris Lewis (Essex)",
-      "title": "An Act to amend the Financial Administration Act (trenchless technology)",
-      "sitting": 172,
-      "firstSeen": "2026-11-25"
-    }
-  ],
+  "upcoming": [],
   "scan": {
-    "houseSitting": 171,
-    "senateSitting": 105
+    "houseSitting": 172,
+    "senateSitting": 106
   }
 }
