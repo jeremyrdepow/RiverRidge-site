@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T19:38:38.775Z",
+  "checkedAt": "2026-11-27T19:29:22.529Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -88,6 +88,26 @@
       "lopSummaryUrl": "https://loppublicservices.parl.ca/PublicWebsiteProxy/Publication/GoToLS?billNumber=C-34&lang=en_CA&parlSession=451",
       "activity": {
         "meetings": [
+          {
+            "date": "2026-11-26",
+            "chamber": "House",
+            "committee": "CHPC",
+            "number": "56",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-56/notice",
+            "witnesses": {
+              "orgs": [],
+              "people": [
+                "David Fraser, Partner, McInnes Cooper ( by videoconference )",
+                "Michael Karanicolas, Professor ( by videoconference )",
+                "Liam McKay-Argyriou, Youth Advocate ( by videoconference )",
+                "David Morin, Full Professor, UNESCO Chair in the Prevention of Violent Radicalization and Extremism, Université de Sherbrooke",
+                "Taylor Owen, Director, Centre for Media, Technology and Democracy, McGill University"
+              ],
+              "appearing": []
+            },
+            "study": "13668976",
+            "amendments": []
+          },
           {
             "date": "2026-11-24",
             "chamber": "House",
@@ -569,6 +589,25 @@
       "lopSummaryUrl": "https://loppublicservices.parl.ca/PublicWebsiteProxy/Publication/GoToLS?billNumber=S-209&lang=en_CA&parlSession=451",
       "activity": {
         "meetings": [
+          {
+            "date": "2026-11-26",
+            "chamber": "House",
+            "committee": "HUMA",
+            "number": "58",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-58/notice",
+            "witnesses": {
+              "orgs": [
+                "Canadian Centre for Child Protection",
+                "Ma Mawi Wi Chi Itata Centre Inc."
+              ],
+              "people": [
+                "Charles André Villeneuve"
+              ],
+              "appearing": []
+            },
+            "study": "13666586",
+            "amendments": []
+          },
           {
             "date": "2026-11-24",
             "chamber": "House",
@@ -2269,6 +2308,23 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "173",
+          "date": "2026-11-26",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard",
+          "speeches": 3,
+          "speakers": [
+            "Hon. Gary Anandasangaree (Lib.)",
+            "Hon. Nathalie Provost (Lib.)",
+            "Kelly Block (CPC)"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety",
+            "Oral Questions: Justice",
+            "Private Members' Business: Criminal Code"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "171",
@@ -5753,6 +5809,20 @@
       "mentions": [
         {
           "chamber": "House",
+          "sitting": "173",
+          "date": "2026-11-26",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Melissa Lantsman (CPC)",
+            "Brad Redekopp (CPC)"
+          ],
+          "contexts": [
+            "Private Members' Business: Criminal Code"
+          ]
+        },
+        {
+          "chamber": "House",
           "sitting": "169",
           "date": "2026-11-20",
           "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-169/hansard",
@@ -8165,6 +8235,19 @@
         "decisions": []
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "173",
+          "date": "2026-11-26",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Arielle Kayabaga (Lib.)"
+          ],
+          "contexts": [
+            "Government Orders: Business of the House"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "105",
@@ -10713,10 +10796,10 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. Gary Anandasangaree",
       "sponsorTitle": "Minister of Public Safety",
-      "status": "At consideration in committee in the Senate",
+      "status": "At report stage in the Senate",
       "latestEvent": {
-        "type": "Referral to committee",
-        "date": "2026-10-22",
+        "type": "Committee report presented",
+        "date": "2026-11-26",
         "chamber": "Senate"
       },
       "progress": [
@@ -10745,7 +10828,7 @@
           "chamber": "Senate",
           "role": "study",
           "url": "https://sencanada.ca/en/committees/SECD/45-1",
-          "current": true
+          "current": false
         }
       ],
       "legisinfoUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
@@ -11592,6 +11675,13 @@
         ],
         "sittings": [
           {
+            "date": "2026-11-26",
+            "chamber": "Senate",
+            "sitting": "107",
+            "event": "Committee report presented with amendments",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/107db_2026-11-26-e"
+          },
+          {
             "date": "2026-10-22",
             "chamber": "Senate",
             "sitting": "95",
@@ -11705,6 +11795,34 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "173",
+          "date": "2026-11-26",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard",
+          "speeches": 3,
+          "speakers": [
+            "Hon. Gary Anandasangaree (Lib.)",
+            "Hon. Ruby Sahota (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety",
+            "Oral Questions: Justice"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "107",
+          "date": "2026-11-26",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/107db_2026-11-26-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Marty Deacon"
+          ],
+          "contexts": [
+            "Lawful Access Bill, 2026"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "169",
@@ -17738,13 +17856,13 @@
       "sponsorTitle": "Minister of Finance and National Revenue",
       "status": "At third reading in the House of Commons",
       "latestEvent": {
-        "type": "Concurrence at report stage",
-        "date": "2026-11-24",
+        "type": "Debate at third reading",
+        "date": "2026-11-26",
         "chamber": "House of Commons"
       },
       "progress": [
         true,
-        false,
+        true,
         false,
         false,
         false,
@@ -18186,6 +18304,13 @@
         ],
         "sittings": [
           {
+            "date": "2026-11-26",
+            "chamber": "House",
+            "sitting": "173",
+            "event": "Debate at third reading",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard"
+          },
+          {
             "date": "2026-11-24",
             "chamber": "House",
             "sitting": "171",
@@ -18285,6 +18410,40 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "173",
+          "date": "2026-11-26",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard",
+          "speeches": 23,
+          "speakers": [
+            "Maxime Blanchette-Joncas (BQ)",
+            "The Speaker",
+            "Hon. Marjorie Michel",
+            "Steeve Lavoie (Lib.)",
+            "James Bezan (CPC)",
+            "Hon. Kevin Lamoureux (Lib.)",
+            "Kelly McCauley (CPC)",
+            "Guillaume Deschênes-Thériault (Lib.)",
+            "John Brassard (CPC)",
+            "Hon. Rob Moore (CPC)",
+            "Hon. Jean-Yves Duclos (Lib.)",
+            "Hon. Arielle Kayabaga (Lib.)",
+            "Mario Beaulieu (BQ)",
+            "Hon. Mark Gerretsen",
+            "Abdelhaq Sari (Lib.)",
+            "Abdelhaq Sari",
+            "Jean-Denis Garon (BQ)",
+            "Scott Anderson (CPC)",
+            "William Stevenson (CPC)",
+            "Elizabeth May (GP)"
+          ],
+          "contexts": [
+            "Routine Proceedings: Petitions",
+            "Government Orders: Budget 2025 Implementation Act, No. 2",
+            "Government Orders: Business of the House"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "106",
@@ -23078,7 +23237,22 @@
         "Division 5 of Part 6 amends the Canadian Agricultural Loans Act to, among other things, grant the Minister of Agriculture and Agri-Food the power to reconsider claims for loss and recover overpayments. It also makes related amendments to the Canadian Agricultural Loans Regulations to, among other things, clarify the maximum annual rate of interest payable by a borrower to a designated lender."
       ],
       "activity": {
-        "meetings": [],
+        "meetings": [
+          {
+            "date": "2026-11-26",
+            "chamber": "Senate",
+            "committee": "BANC",
+            "number": "56",
+            "url": "https://sencanada.ca/en/committees/BANC/transcriptsminutes/45-1"
+          },
+          {
+            "date": "2026-11-25",
+            "chamber": "Senate",
+            "committee": "BANC",
+            "number": "55",
+            "url": "https://sencanada.ca/en/committees/BANC/transcriptsminutes/45-1"
+          }
+        ],
         "sittings": [
           {
             "date": "2026-11-18",
@@ -23494,6 +23668,18 @@
   ],
   "changelog": [
     {
+      "date": "2026-11-26",
+      "number": "C-22",
+      "kind": "status",
+      "text": "Status now: At report stage in the Senate"
+    },
+    {
+      "date": "2026-11-26",
+      "number": "C-31",
+      "kind": "stage",
+      "text": "Advanced to: At third reading in the House of Commons"
+    },
+    {
       "date": "2026-11-24",
       "number": "C-31",
       "kind": "stage",
@@ -23550,7 +23736,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 172,
-    "senateSitting": 106
+    "houseSitting": 173,
+    "senateSitting": 107
   }
 }
