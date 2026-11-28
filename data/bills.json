@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27T19:29:22.529Z",
+  "checkedAt": "2026-11-28T18:16:18.227Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -2308,6 +2308,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "174",
+          "date": "2026-11-27",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-174/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Gary Anandasangaree (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Firearms"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "173",
@@ -22901,7 +22914,7 @@
       "status": "At third reading in the House of Commons",
       "latestEvent": {
         "type": "Debate at third reading",
-        "date": "2026-11-06",
+        "date": "2026-11-27",
         "chamber": "House of Commons"
       },
       "progress": [
@@ -22978,6 +22991,13 @@
         ],
         "sittings": [
           {
+            "date": "2026-11-27",
+            "chamber": "House",
+            "sitting": "174",
+            "event": "Debate at third reading",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-174/hansard"
+          },
+          {
             "date": "2026-11-06",
             "chamber": "House",
             "sitting": "164",
@@ -23033,6 +23053,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "174",
+          "date": "2026-11-27",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-174/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Fraser Tolmie (CPC)"
+          ],
+          "contexts": [
+            "Private Members' Business: Spectrum Policy Framework for Canada Act"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "164",
@@ -23663,7 +23696,8 @@
         ],
         "provisionCount": 375
       },
-      "omnibus": true
+      "omnibus": true,
+      "lopSummaryUrl": "https://loppublicservices.parl.ca/PublicWebsiteProxy/Publication/GoToLS?billNumber=S-7&lang=en_CA&parlSession=451"
     }
   ],
   "changelog": [
@@ -23736,7 +23770,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 173,
+    "houseSitting": 174,
     "senateSitting": 107
   }
 }
