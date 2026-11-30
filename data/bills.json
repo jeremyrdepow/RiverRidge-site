@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T18:43:18.193Z",
+  "checkedAt": "2026-11-30T23:25:36.057Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -17875,7 +17875,7 @@
       },
       "progress": [
         true,
-        true,
+        false,
         false,
         false,
         false,
@@ -18759,6 +18759,10 @@
         {
           "id": "14300666",
           "type": "As amended by committee"
+        },
+        {
+          "id": "14393679",
+          "type": "As passed by the House of Commons"
         }
       ],
       "studies": [
@@ -19096,7 +19100,7 @@
         }
       ],
       "text": {
-        "basis": "14082288,14300666",
+        "basis": "14082288,14300666,14393679",
         "analysis": 2,
         "versions": [
           {
@@ -19110,6 +19114,12 @@
             "type": "As amended by committee",
             "xml": "https://www.parl.ca/Content/Bills/451/Government/C-31/C-31_2/C-31_E.xml",
             "pdf": "https://www.parl.ca/Content/Bills/451/Government/C-31/C-31_2/C-31_2.PDF"
+          },
+          {
+            "id": "14393679",
+            "type": "As passed by the House of Commons",
+            "xml": "https://www.parl.ca/Content/Bills/451/Government/C-31/C-31_3/C-31_E.xml",
+            "pdf": "https://www.parl.ca/Content/Bills/451/Government/C-31/C-31_3/C-31_3.PDF"
           }
         ],
         "changes": [
@@ -19171,6 +19181,82 @@
                 "kind": "amended",
                 "ref": "364",
                 "note": "Order in council"
+              }
+            ]
+          },
+          {
+            "from": "As amended by committee",
+            "to": "As passed by the House of Commons",
+            "provisions": [
+              {
+                "kind": "amended",
+                "ref": "36",
+                "note": ""
+              },
+              {
+                "kind": "amended",
+                "ref": "51",
+                "note": ""
+              },
+              {
+                "kind": "amended",
+                "ref": "83 / 231.8",
+                "note": "Time period not to count"
+              },
+              {
+                "kind": "amended",
+                "ref": "88",
+                "note": ""
+              },
+              {
+                "kind": "amended",
+                "ref": "99 / 298",
+                "note": "Reporting requirements"
+              },
+              {
+                "kind": "amended",
+                "ref": "124",
+                "note": ""
+              },
+              {
+                "kind": "amended",
+                "ref": "125",
+                "note": ""
+              },
+              {
+                "kind": "amended",
+                "ref": "143",
+                "note": "Bill C-30"
+              },
+              {
+                "kind": "amended",
+                "ref": "171",
+                "note": ""
+              },
+              {
+                "kind": "amended",
+                "ref": "299",
+                "note": ""
+              },
+              {
+                "kind": "amended",
+                "ref": "320 / 17",
+                "note": "Expenditures from Consolidated Revenue Fund"
+              },
+              {
+                "kind": "amended",
+                "ref": "322 / 28",
+                "note": "Exceptions"
+              },
+              {
+                "kind": "amended",
+                "ref": "332",
+                "note": "Contracts"
+              },
+              {
+                "kind": "amended",
+                "ref": "333",
+                "note": ""
               }
             ]
           }
