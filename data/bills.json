@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T23:25:36.057Z",
+  "checkedAt": "2026-12-02T08:00:58.026Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -220,6 +220,26 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "175",
+          "date": "2026-11-30",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard",
+          "speeches": 7,
+          "speakers": [
+            "Adam Chambers (CPC)",
+            "Natilien Joseph (Lib.)",
+            "Andréanne Larouche",
+            "Leslyn Lewis (CPC)",
+            "Leslyn Lewis",
+            "Tatiana Auguste",
+            "Leslie Church (Lib.)"
+          ],
+          "contexts": [
+            "Government Orders: Building Canada Strong Act",
+            "Government Orders: Protecting Privacy and Consumer Data Act"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "168",
@@ -2308,6 +2328,23 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "175",
+          "date": "2026-11-30",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard",
+          "speeches": 7,
+          "speakers": [
+            "Hon. Pierre Poilievre (CPC)",
+            "Right Hon. Mark Carney (Lib.)",
+            "Hon. Gary Anandasangaree (Lib.)",
+            "Hon. Joël Lightbound (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Justice",
+            "Oral Questions: Public Safety"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "174",
@@ -5822,6 +5859,21 @@
       "mentions": [
         {
           "chamber": "House",
+          "sitting": "175",
+          "date": "2026-11-30",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Joël Lightbound (Lib.)",
+            "Adam Chambers (CPC)"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety",
+            "Government Orders: Building Canada Strong Act"
+          ]
+        },
+        {
+          "chamber": "House",
           "sitting": "173",
           "date": "2026-11-26",
           "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard",
@@ -8210,8 +8262,8 @@
       "sponsorTitle": "Minister of Artificial Intelligence and Digital Innovation",
       "status": "At second reading in the House of Commons",
       "latestEvent": {
-        "type": "Introduction and first reading",
-        "date": "2026-06-15",
+        "type": "Debate at second reading",
+        "date": "2026-11-30",
         "chamber": "House of Commons"
       },
       "progress": [
@@ -8238,6 +8290,13 @@
         "meetings": [],
         "sittings": [
           {
+            "date": "2026-11-30",
+            "chamber": "House",
+            "sitting": "175",
+            "event": "Debate at second reading",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard"
+          },
+          {
             "date": "2026-06-15",
             "chamber": "House",
             "sitting": "136",
@@ -8248,6 +8307,28 @@
         "decisions": []
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "175",
+          "date": "2026-11-30",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard",
+          "speeches": 13,
+          "speakers": [
+            "Hon. Evan Solomon (Lib.)",
+            "Hon. Evan Solomon",
+            "Hon. Bardish Chagger (Lib.)",
+            "Leslyn Lewis (CPC)",
+            "Luc Thériault (BQ)",
+            "Leslyn Lewis",
+            "Tatiana Auguste (Lib.)",
+            "Tatiana Auguste",
+            "Guillaume Deschênes-Thériault",
+            "Leslie Church (Lib.)"
+          ],
+          "contexts": [
+            "Government Orders: Protecting Privacy and Consumer Data Act"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "173",
@@ -9404,6 +9485,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "175",
+          "date": "2026-11-30",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Joël Lightbound (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "95",
@@ -10809,10 +10903,10 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. Gary Anandasangaree",
       "sponsorTitle": "Minister of Public Safety",
-      "status": "At report stage in the Senate",
+      "status": "At third reading in the Senate",
       "latestEvent": {
-        "type": "Committee report presented",
-        "date": "2026-11-26",
+        "type": "Committee report adopted",
+        "date": "2026-12-01",
         "chamber": "Senate"
       },
       "progress": [
@@ -11688,6 +11782,13 @@
         ],
         "sittings": [
           {
+            "date": "2026-12-01",
+            "chamber": "Senate",
+            "sitting": "108",
+            "event": "Debate at consideration of committee report",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/108db_2026-12-01-e"
+          },
+          {
             "date": "2026-11-26",
             "chamber": "Senate",
             "sitting": "107",
@@ -11808,6 +11909,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "175",
+          "date": "2026-11-30",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Gary Anandasangaree (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "173",
@@ -15930,6 +16044,20 @@
       },
       "mentions": [
         {
+          "chamber": "House",
+          "sitting": "175",
+          "date": "2026-11-30",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Sébastien Lemire (BQ)",
+            "Steven Bonk (CPC)"
+          ],
+          "contexts": [
+            "Government Orders: Building Canada Strong Act"
+          ]
+        },
+        {
           "chamber": "Senate",
           "sitting": "96",
           "date": "2026-10-27",
@@ -17867,17 +17995,17 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. François-Philippe Champagne",
       "sponsorTitle": "Minister of Finance and National Revenue",
-      "status": "At third reading in the House of Commons",
+      "status": "At second reading in the Senate",
       "latestEvent": {
-        "type": "Debate at third reading",
-        "date": "2026-11-26",
-        "chamber": "House of Commons"
+        "type": "Debate at second reading",
+        "date": "2026-12-01",
+        "chamber": "Senate"
       },
       "progress": [
         true,
-        false,
-        false,
-        false,
+        true,
+        true,
+        true,
         false,
         false,
         false
@@ -17907,18 +18035,18 @@
           "chamber": "Senate",
           "role": "pre-study",
           "url": "https://sencanada.ca/en/committees/NFFN/45-1",
-          "current": true
+          "current": false
         }
       ],
       "legisinfoUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
-      "textUrl": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+      "textUrl": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/third-reading",
       "stale": false,
       "statusSource": "legisinfo",
       "officialSummary": [
         "Part 1 implements certain measures in respect of the Income Tax Act and the Income Tax Regulations by",
         "(a) providing temporary immediate expensing for eligible manufacturing or processing buildings;",
         "(b) delivering automatic federal benefits for lower-income individuals;",
-        "(c) expanding the anti-avoidance rule for direct trust to-trust transfers to include indirect transfers of trust property to other trusts;",
+        "(c) expanding the anti-avoidance rule for direct trust-to-trust transfers to include indirect transfers of trust property to other trusts;",
         "(d) limiting the deferral of tax on investment income resulting from the use of tiered corporate structures with mismatched year ends;",
         "(e) clarifying the expenses that qualify as Canadian exploration expenses;",
         "(f) implementing the Crypto-Asset Reporting Framework;",
@@ -18317,6 +18445,27 @@
         ],
         "sittings": [
           {
+            "date": "2026-12-01",
+            "chamber": "Senate",
+            "sitting": "108",
+            "event": "First reading",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/108db_2026-12-01-e"
+          },
+          {
+            "date": "2026-12-01",
+            "chamber": "Senate",
+            "sitting": "108",
+            "event": "Debate at second reading",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/108db_2026-12-01-e"
+          },
+          {
+            "date": "2026-11-30",
+            "chamber": "House",
+            "sitting": "175",
+            "event": "Debate at third reading",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard"
+          },
+          {
             "date": "2026-11-26",
             "chamber": "House",
             "sitting": "173",
@@ -18403,6 +18552,24 @@
         ],
         "decisions": [
           {
+            "date": "2026-11-30",
+            "chamber": "House",
+            "motion": "3rd reading - Part 4, Division 17 (that is Clauses 339 to 364)",
+            "result": "Agreed To",
+            "method": "On recorded division",
+            "yeas": 167,
+            "nays": 155
+          },
+          {
+            "date": "2026-11-30",
+            "chamber": "House",
+            "motion": "3rd reading - all remaining provisions of the bill",
+            "result": "Agreed To",
+            "method": "On recorded division",
+            "yeas": 168,
+            "nays": 153
+          },
+          {
             "date": "2026-06-03",
             "chamber": "House",
             "motion": "2nd reading and referral to committee - Part 4, Division 17 (that is Clauses 339 to 364)",
@@ -18423,6 +18590,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "175",
+          "date": "2026-11-30",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard",
+          "speeches": 2,
+          "speakers": [
+            "The Speaker"
+          ],
+          "contexts": [
+            "Government Orders: Budget 2025 Implementation Act, No. 2"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "173",
@@ -19902,10 +20082,10 @@
       "originatingChamber": "Senate",
       "sponsor": "Hon. Marty Deacon",
       "sponsorTitle": "Senator",
-      "status": "At report stage in the House of Commons",
+      "status": "At third reading in the House of Commons",
       "latestEvent": {
-        "type": "Committee report presented",
-        "date": "2026-11-04",
+        "type": "Debate at third reading",
+        "date": "2026-12-01",
         "chamber": "House of Commons"
       },
       "progress": [
@@ -20024,6 +20204,20 @@
           }
         ],
         "sittings": [
+          {
+            "date": "2026-12-01",
+            "chamber": "House",
+            "sitting": "176",
+            "event": "Debate at report stage",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-176/hansard"
+          },
+          {
+            "date": "2026-12-01",
+            "chamber": "House",
+            "sitting": "176",
+            "event": "Debate at third reading",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-176/hansard"
+          },
           {
             "date": "2026-11-04",
             "chamber": "House",
@@ -23788,6 +23982,24 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-01",
+      "number": "C-22",
+      "kind": "status",
+      "text": "Status now: At third reading in the Senate"
+    },
+    {
+      "date": "2026-12-01",
+      "number": "C-31",
+      "kind": "stage",
+      "text": "Advanced to: At second reading in the Senate"
+    },
+    {
+      "date": "2026-12-01",
+      "number": "S-211",
+      "kind": "status",
+      "text": "Status now: At third reading in the House of Commons"
+    },
+    {
       "date": "2026-11-26",
       "number": "C-22",
       "kind": "status",
@@ -23856,7 +24068,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 174,
+    "houseSitting": 175,
     "senateSitting": 107
   }
 }
