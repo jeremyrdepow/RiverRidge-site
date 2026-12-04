@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T12:38:42.461Z",
+  "checkedAt": "2026-12-04T19:12:58.655Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -88,6 +88,55 @@
       "lopSummaryUrl": "https://loppublicservices.parl.ca/PublicWebsiteProxy/Publication/GoToLS?billNumber=C-34&lang=en_CA&parlSession=451",
       "activity": {
         "meetings": [
+          {
+            "date": "2026-12-03",
+            "chamber": "House",
+            "committee": "CHPC",
+            "number": "58",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-58/notice",
+            "witnesses": {
+              "orgs": [
+                "Charter Advocates Canada",
+                "Harry Burke Foundation",
+                "Internet Society",
+                "Open Rights Group"
+              ],
+              "people": [
+                "Baroness Beeban Kidron ( by videoconference )",
+                "Arturo Bejar, Former Meta Leader for Online Safety and Securty ( by videoconference )"
+              ],
+              "appearing": []
+            },
+            "study": "13668976",
+            "amendments": []
+          },
+          {
+            "date": "2026-12-01",
+            "chamber": "House",
+            "committee": "CHPC",
+            "number": "57",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-57/notice",
+            "witnesses": {
+              "orgs": [
+                "Department of Canadian Heritage",
+                "Department of Public Safety and Emergency Preparedness",
+                "Royal Canadian Mounted Police"
+              ],
+              "people": [
+                "Jonathan Bonneau, Adjunct professor, School of media, University of Quebec at Montreal",
+                "Michael Geist, Full Professor, Canada Research Chair in Internet and e-Commerce Law",
+                "Alexandre Hudon, Medical psychiatrist clinician-scientist ( by videoconference )",
+                "Emily Laidlaw, Professor and Canada Research Chair in Cybersecurity Law, Faculty of Law, University of Calgary ( by videoconference )",
+                "Toby Murray, Professor, School of Computing and Information Systems, University of Melbourne ( by videoconference )"
+              ],
+              "appearing": [
+                "Hon. Marc Miller, P.C., M.P., Minister of Canadian Identity and Culture and Minister responsible for Official Languages",
+                "Hon. Gary Anandasangaree, P.C., M.P., Minister of Public Safety"
+              ]
+            },
+            "study": "13668976",
+            "amendments": []
+          },
           {
             "date": "2026-11-26",
             "chamber": "House",
@@ -577,7 +626,1092 @@
           }
         ],
         "provisionCount": 163
-      }
+      },
+      "studies": [
+        {
+          "chamber": "House",
+          "committee": "CHPC",
+          "id": "13668976",
+          "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
+          "briefs": [
+            {
+              "name": "Flowers, Daryl Matthew",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14361726/br-external/FlowersDarylMatthew-e.pdf"
+            },
+            {
+              "name": "Falk, Geoffrey Trueman",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14361029/br-external/FalkGeoffreyTrueman-e.pdf"
+            },
+            {
+              "name": "Ennis, Adrian",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14361012/br-external/EnnisAdrian-e.pdf"
+            },
+            {
+              "name": "de Miranda, Armando L. I.",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14360924/br-external/DeMirandaArmandoLuisIbrahimo-e.pdf"
+            },
+            {
+              "name": "Maslanky, Samuel",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348764/br-external/MaslankySamuel-e.pdf"
+            },
+            {
+              "name": "Lints, Jill",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348701/br-external/LintsJill-e.pdf"
+            },
+            {
+              "name": "Johnson, Jeremy",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327417/br-external/JohnsonJeremy-e.pdf"
+            },
+            {
+              "name": "Centre for International Governance Innovation",
+              "individual": false,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356088/br-external/CentreForInternationalGovernanceInnovation-e.pdf"
+            },
+            {
+              "name": "Wang, Mu Jung",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327422/br-external/WangMuJung-e.pdf"
+            },
+            {
+              "name": "Bridge2Future",
+              "individual": false,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14359831/br-external/Bridge2Future-e.pdf"
+            },
+            {
+              "name": "Centre for Canadian Innovation and Competitiveness",
+              "individual": false,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356537/br-external/CentreForCanadianInnovationAndCompetitiveness-e.pdf"
+            },
+            {
+              "name": "Canadian Women's Foundation",
+              "individual": false,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356074/br-external/CanadianWomensFoundation-Brief-e.pdf"
+            },
+            {
+              "name": "Defence for Children International-Canada",
+              "individual": false,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348533/br-external/DefenceForChildrenInternationalCanada-e.pdf"
+            },
+            {
+              "name": "Center for Countering Digital Harm, Inc.",
+              "individual": false,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348483/br-external/CenterForCounteringDigitalHarmInc-e.pdf"
+            },
+            {
+              "name": "Bowen, Matthew",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348481/br-external/BowenMatthew-e.pdf"
+            },
+            {
+              "name": "Raise the Age Canada",
+              "individual": false,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331152/br-external/RaiseTheAgeCanada-e.pdf"
+            },
+            {
+              "name": "Canadian Hellenic Congress",
+              "individual": false,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14366332/br-external/CanadianHellenicCongress-e.pdf"
+            },
+            {
+              "name": "Al-Zawahreh, Mohamad",
+              "individual": true,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348444/br-external/Al-ZawahrehMohamad-e.pdf"
+            },
+            {
+              "name": "Issues of Ontario",
+              "individual": false,
+              "date": "2026-11-30",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393680/br-external/IssuesOfOntario-e.pdf"
+            },
+            {
+              "name": "Digital Safety Accountability & Transparency Foundation",
+              "individual": false,
+              "date": "2026-11-30",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14364322/br-external/DigitalSafetyAccountabilityAndTransparencyFoundation-e.pdf"
+            },
+            {
+              "name": "Canadian Public Health Association",
+              "individual": false,
+              "date": "2026-11-19",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331149/br-external/CanadianPublicHealthAssociation-e.pdf"
+            },
+            {
+              "name": "Équiterre",
+              "individual": false,
+              "date": "2026-11-19",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331148/br-external/Equiterre-e.pdf"
+            },
+            {
+              "name": "Pereira da Silva, Paulo Eduardo",
+              "individual": true,
+              "date": "2026-11-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331493/br-external/PereiraDaSilvaPauloEduardo-e.pdf"
+            },
+            {
+              "name": "Teach Us Consent Global",
+              "individual": false,
+              "date": "2026-11-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327589/br-external/TeachUsConsentGlobal-e.pdf"
+            },
+            {
+              "name": "K, Chris",
+              "individual": true,
+              "date": "2026-11-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327430/br-external/KChris-e.pdf"
+            },
+            {
+              "name": "Pecchia, Nancy Marie",
+              "individual": true,
+              "date": "2026-11-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327419/br-external/PecchiaNancyMarie-e.pdf"
+            },
+            {
+              "name": "Doctor Ads Canada",
+              "individual": false,
+              "date": "2026-11-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327383/br-external/DoctorAdsCanada-e.pdf"
+            },
+            {
+              "name": "Chamber of Progress",
+              "individual": false,
+              "date": "2026-11-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14316757/br-external/Chamber of Progress-e.pdf"
+            },
+            {
+              "name": "Sagesse Domestic Violence Prevention Society",
+              "individual": false,
+              "date": "2026-11-12",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327420/br-external/SagesseDomesticViolencePreventionSociety-e.pdf"
+            },
+            {
+              "name": "Mitchell, Colin James",
+              "individual": true,
+              "date": "2026-11-12",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314147/br-external/MitchellColinJames-e.pdf"
+            },
+            {
+              "name": "Mason, Perry",
+              "individual": true,
+              "date": "2026-11-12",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314133/br-external/MasonPerry-e.pdf"
+            },
+            {
+              "name": "Global Privacy Rights",
+              "individual": false,
+              "date": "2026-11-12",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314120/br-external/GlobalPrivacyRights-e.pdf"
+            },
+            {
+              "name": "Collectif Vital",
+              "individual": false,
+              "date": "2026-11-12",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327442/br-external/CollectifVital-e.pdf"
+            },
+            {
+              "name": "Bruno, David",
+              "individual": true,
+              "date": "2026-11-12",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314116/br-external/BrunoDavid-e.pdf"
+            },
+            {
+              "name": "Charter Advocates Canada",
+              "individual": false,
+              "date": "2026-11-12",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327369/br-external/CharterAdvocatesCanada-e.pdf"
+            }
+          ],
+          "witnesses": [
+            {
+              "name": "As an individual",
+              "people": [
+                "Arturo Bejar",
+                "Baroness Beeban Kidron",
+                "Alexandre Hudon",
+                "Emily Laidlaw",
+                "Jonathan Bonneau",
+                "Michael Geist",
+                "Toby Murray",
+                "Hon. Gary Anandasangaree",
+                "Hon. Marc Miller",
+                "David Fraser",
+                "David Morin",
+                "Liam McKay-Argyriou",
+                "Michael Karanicolas",
+                "Taylor Owen",
+                "Robert Diab",
+                "Emily Levitt",
+                "Kyla Lee",
+                "Laurence Grondin-Robillard"
+              ],
+              "meetings": [
+                "58",
+                "57",
+                "56",
+                "55",
+                "54",
+                "53"
+              ]
+            },
+            {
+              "name": "Internet Society",
+              "people": [
+                "Natalie Dunleavy Campbell"
+              ],
+              "meetings": [
+                "58"
+              ]
+            },
+            {
+              "name": "Charter Advocates Canada",
+              "people": [
+                "Daniel Santoro",
+                "Darren Leung"
+              ],
+              "meetings": [
+                "58"
+              ]
+            },
+            {
+              "name": "Open Rights Group",
+              "people": [
+                "Jim Killock"
+              ],
+              "meetings": [
+                "58"
+              ]
+            },
+            {
+              "name": "Harry Burke Foundation",
+              "people": [
+                "Carl Burke"
+              ],
+              "meetings": [
+                "58"
+              ]
+            },
+            {
+              "name": "Department of Canadian Heritage",
+              "people": [
+                "Blair McMurren",
+                "Francis Bilodeau"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "Royal Canadian Mounted Police",
+              "people": [
+                "C/Supt David Greig"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "Department of Public Safety and Emergency Preparedness",
+              "people": [
+                "Marc-André Argentino"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "Canadian Medical Association",
+              "people": [
+                "Bolu Ogunyemi",
+                "Gary Goldfield"
+              ],
+              "meetings": [
+                "55"
+              ]
+            },
+            {
+              "name": "Canadian Civil Liberties Association",
+              "people": [
+                "Anaïs Bussières McNicoll",
+                "Tamir Israel"
+              ],
+              "meetings": [
+                "55"
+              ]
+            },
+            {
+              "name": "Jack.org",
+              "people": [
+                "Michael Braithwaite"
+              ],
+              "meetings": [
+                "55"
+              ]
+            },
+            {
+              "name": "Children First Canada",
+              "people": [
+                "Aany Vital Ramos",
+                "Sara Austin",
+                "Zachary Fathally"
+              ],
+              "meetings": [
+                "55"
+              ]
+            },
+            {
+              "name": "The Dais at Toronto Metropolitan University",
+              "people": [
+                "André Côté"
+              ],
+              "meetings": [
+                "55"
+              ]
+            },
+            {
+              "name": "Centre pour l'intelligence émotionnelle en ligne",
+              "people": [
+                "Emmanuelle Parent",
+                "Véronique Bolduc"
+              ],
+              "meetings": [
+                "55"
+              ]
+            },
+            {
+              "name": "Canadian Centre for Child Protection",
+              "people": [
+                "Lianna McDonald",
+                "Lloyd Richardson"
+              ],
+              "meetings": [
+                "54"
+              ]
+            },
+            {
+              "name": "Hospital for Sick Children",
+              "people": [
+                "Charlotte Moore Hepburn"
+              ],
+              "meetings": [
+                "54"
+              ]
+            },
+            {
+              "name": "Free Speech Union of Canada",
+              "people": [
+                "Kate Marland"
+              ],
+              "meetings": [
+                "54"
+              ]
+            },
+            {
+              "name": "L’arc-en-ciel, prévention des dépendances",
+              "people": [
+                "Lydia Lefebvre Fortin"
+              ],
+              "meetings": [
+                "54"
+              ]
+            },
+            {
+              "name": "Canadian Constitution Foundation",
+              "people": [
+                "Josh Dehaas"
+              ],
+              "meetings": [
+                "53"
+              ]
+            },
+            {
+              "name": "Kids Help Phone",
+              "people": [
+                "Jenny Yuen"
+              ],
+              "meetings": [
+                "53"
+              ]
+            },
+            {
+              "name": "OpenMedia",
+              "people": [
+                "Matthew Hatfield"
+              ],
+              "meetings": [
+                "53"
+              ]
+            },
+            {
+              "name": "Amanda Todd Legacy Society",
+              "people": [
+                "Carol Todd"
+              ],
+              "meetings": [
+                "53"
+              ]
+            },
+            {
+              "name": "Raise the Age Canada",
+              "people": [
+                "Gabrielle Bouchard",
+                "Robin Sherk"
+              ],
+              "meetings": [
+                "53"
+              ]
+            }
+          ],
+          "checked": "2026-12-04"
+        }
+      ],
+      "positions": [
+        {
+          "name": "Centre for International Governance Innovation",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356088/br-external/CentreForInternationalGovernanceInnovation-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "CIGI believes that the Commission must have greater independence than currently set forth in the bill.",
+          "asks": [
+            "Commission report to Parliament",
+            "Removal on address of both Houses",
+            "Establish qualifications and seven-year term for members"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Commission report to Parliament",
+                "Removal on address of both Houses",
+                "Establish qualifications and seven-year term for members"
+              ],
+              "quote": "CIGI believes that the Commission must have greater independence than currently set forth in the bill.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Bolster the independence of the Digital Safety Commission and require it to report to Parliament",
+                "Require an address of the Senate and House of Commons to remove Commission members",
+                "Establish qualifications for Commission members and appoint them for seven-year terms"
+              ],
+              "quote": "CIGI believes that the Commission must have greater independence than currently set forth in the bill.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-01",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Bridge2Future",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14359831/br-external/Bridge2Future-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We recommend six amendments to close these gaps.",
+          "asks": [
+            "Name recommendation systems in duty to act responsibly",
+            "Make teen accounts private by default and block flagged adult contact",
+            "Require verification of uploaders and depicted persons before publication"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Name recommendation systems in duty to act responsibly",
+                "Make teen accounts private by default and block flagged adult contact",
+                "Require verification of uploaders and depicted persons before publication"
+              ],
+              "quote": "We recommend six amendments to close these gaps.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Regulate recommendation systems to protect minors from adult contact and unhealthy content concentration",
+                "Define adult content services and require pre-publication age, identity, and consent verification of all depicted person",
+                "Require highly effective, identity-blind age assurance across all services offering pornographic content in Canada"
+              ],
+              "quote": "We recommend six amendments to close these gaps.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-01",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Centre for Canadian Innovation and Competitiveness",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356537/br-external/CentreForCanadianInnovationAndCompetitiveness-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "CCIC’s position is that the bill’s earned exemption, which allows a platform to keep users under 16 if it can show adequate safeguards for children, is the right design and an improvement on a blanket ban.",
+          "asks": [
+            "Tie restriction to published guidelines and open applications",
+            "Provide provisional exemptions with 90‑day decision timeline",
+            "Require outcomes‑based test using risk assessment and measured results"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Tie restriction to published guidelines and open applications",
+                "Provide provisional exemptions with 90‑day decision timeline",
+                "Require outcomes‑based test using risk assessment and measured results"
+              ],
+              "quote": "CCIC’s position is that the bill’s earned exemption, which allows a platform to keep users under 16 if it can show adequate safeguards for children, is the right design and an improvement on a blanket ban.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Tie the restriction's coming into force to published guidelines and open exemption applications",
+                "Allow provisional exemptions and require a 90-day decision timeline",
+                "Set an outcomes-based test in section 29 for assessing adequate safeguards"
+              ],
+              "quote": "The bill does not need to give up either the restriction or the exemption, only to make sure both exist on the same day.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-01",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Canadian Women's Foundation",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356074/br-external/CanadianWomensFoundation-Brief-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Yet to actually fulfil that potential, the Act needs to be substantially strengthened, and its provisions need to take effect sooner.",
+          "asks": [
+            "Enforceable duty to report credible threats to authorities",
+            "External risk assessments in Digital Safety Plans",
+            "Include private messaging, video games, and search engines in scope"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Enforceable duty to report credible threats to authorities",
+                "External risk assessments in Digital Safety Plans",
+                "Include private messaging, video games, and search engines in scope"
+              ],
+              "quote": "Yet to actually fulfil that potential, the Act needs to be substantially strengthened, and its provisions need to take effect sooner.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish an enforceable legal duty to report credible threats to authorities and expand the Act's scope",
+                "Include GBA+ and intersectional analysis in risk assessments and remove the 'best efforts' complaint requirement for sur",
+                "Speed up implementation by reducing deferred decision points and shortening the timeline to establish the Digital Safety"
+              ],
+              "quote": "Yet to actually fulfil that potential, the Act needs to be substantially strengthened, and its provisions need to take effect sooner.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-01",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Defence for Children International-Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348533/br-external/DefenceForChildrenInternationalCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We urge the Committee to pass one, however we urge the Committee, just as firmly, to pass the right one – built with children, not only for them.",
+          "asks": [
+            "Consult children as designers of protections",
+            "Make Digital Safety Commission accountable to children",
+            "Reconcile Bill C-34 with Bill S-209 before enactment"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Consult children as designers of protections",
+                "Make Digital Safety Commission accountable to children",
+                "Reconcile Bill C-34 with Bill S-209 before enactment"
+              ],
+              "quote": "We urge the Committee to pass one, however we urge the Committee, just as firmly, to pass the right one – built with children, not only for them.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Undertake a meaningful consultation process with Canada's children and require the Digital Safety Commission to be accou",
+                "Reconcile Bill C-34 and Bill S-209 before they become law",
+                "Delay the under-16 account restriction until exemption criteria and age-verification standards are in place, and put pri"
+              ],
+              "quote": "We urge the Committee to pass one, however we urge the Committee, just as firmly, to pass the right one – built with children, not only for them.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-01",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Center for Countering Digital Harm, Inc.",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348483/br-external/CenterForCounteringDigitalHarmInc-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "The Center for Countering Digital Harm (CCDH) strongly supports Bill C-34, the Safe Social Media Act, as an opportunity to protect Canadians, particularly children and young people, by holding digital platforms accountable for the risks their services create.",
+          "asks": [
+            "Require pre-launch risk assessments",
+            "Grant accredited researchers data access",
+            "Increase penalties to 10% of global revenue"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require pre-launch risk assessments",
+                "Grant accredited researchers data access",
+                "Increase penalties to 10% of global revenue"
+              ],
+              "quote": "The Center for Countering Digital Harm (CCDH) strongly supports Bill C-34, the Safe Social Media Act, as an opportunity to protect Canadians, particularly children and young people, by holding digital platforms accountable for the risks their services create.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require documented risk assessments before launching a new regulated service or significant feature",
+                "Ensure accredited researchers have access to data beyond what is provided by companies",
+                "Strengthen penalties up to 10 percent of global revenue and include senior officer accountability"
+              ],
+              "quote": "The Center for Countering Digital Harm (CCDH) strongly supports Bill C-34, the Safe Social Media Act, as an opportunity to protect Canadians, particularly children and young people, by holding digital platforms accountable for the risks their services create.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-01",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Raise the Age Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331152/br-external/RaiseTheAgeCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Recommendations to specify a minimum set of design standards that a platform must meet in order to be exempted from age minimums.",
+          "asks": [
+            "Maintain 16-year minimum age",
+            "Establish clear baseline for exemptions with annual review",
+            "Define and address harmful design in the Act"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Maintain 16-year minimum age",
+                "Establish clear baseline for exemptions with annual review",
+                "Define and address harmful design in the Act"
+              ],
+              "quote": "These amendments set design harms as a core purpose of the Act.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Keep the social media minimum age of 16",
+                "Set a clear, high baseline for exemptions",
+                "Cover harmful design under the Duty to Protect Children"
+              ],
+              "quote": "Recommendations to specify a minimum set of design standards that a platform must meet in order to be exempted from age minimums.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-01",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Canadian Hellenic Congress",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14366332/br-external/CanadianHellenicCongress-e.pdf",
+          "status": "incomplete",
+          "readings": [
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Protect children through a statutory children's design code rather than a blanket under-16 account ban",
+                "Prohibit over-removal of lawful expression and provide fair process and exclusions for legitimate commentary",
+                "Establish strict privacy safeguards for age assurance and require parliamentary scrutiny for key regulations"
+              ],
+              "quote": "We ask the Committee to amend the bill so that children are protected through precise, designbased duties rather than through broad content categories, a blanket account ban for those under 16, and population-wide age checks whose key details are left to future regulations.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-01",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Issues of Ontario",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393680/br-external/IssuesOfOntario-e.pdf",
+          "status": "quote-unverified",
+          "stance": "no clear position",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "no clear position",
+              "asks": [
+                "Ban hate groups as terrorist entities",
+                "Amend Criminal Code to include successor group clause",
+                "Create national hate crime training curriculum"
+              ],
+              "quote": "This policy brief aims to highlight the threat of these ideologically motivated violent extremism (IMVE) from hate groups, particularly active clubs, across Canada and strategies to prevent hate proliferation.",
+              "quoteOk": "close"
+            },
+            {
+              "model": "Google",
+              "stance": "no clear position",
+              "asks": [
+                "Launch an independent commission on hate groups and list them as terror entities",
+                "Amend the Criminal Code to include a 'successor group' clause for terrorist entities",
+                "Collate a national hate crime curriculum for local police forces and create a National Cultural Council"
+              ],
+              "quote": "This policy brief aims to highlight the threat of these ideologically motivated violent extremism (IMVE) from hate groups, particularly active clubs, across Canada and strategies to prevent hate proliferation.",
+              "quoteOk": "close"
+            }
+          ],
+          "date": "2026-11-30",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Digital Safety Accountability & Transparency Foundation",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14364322/br-external/DigitalSafetyAccountabilityAndTransparencyFoundation-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "An express livestream preservation duty: establish a legally auditable audiovisual retention outcome for eligible public livestreams, with a 120‑day baseline, secure storage and lawful destruction.",
+          "asks": [
+            "120‑day livestream preservation",
+            "complaint‑triggered evidence holds",
+            "pre‑exposure age assurance"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "120‑day livestream preservation",
+                "complaint‑triggered evidence holds",
+                "pre‑exposure age assurance"
+              ],
+              "quote": "An express livestream preservation duty: establish a legally auditable audiovisual retention outcome for eligible public livestreams, with a 120‑day baseline, secure storage and lawful destruction.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish a 120-day default retention requirement and complaint-triggered evidence holds for eligible public livestreams",
+                "Enforce pre-exposure age assurance and participant adulthood/consent verification for explicit content",
+                "Adopt feature-based regulatory tiers, urgent child-safety workflows, and independent Digital Safety Plan metrics"
+              ],
+              "quote": "This document sets out proposed reforms, not obligations currently in force under Bill C-34.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-30",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Canadian Public Health Association",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331149/br-external/CanadianPublicHealthAssociation-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "CPHA recommends that Bill C-34 be strengthened to require that platforms introduce safety-by-design protections for all users across platform types, including platforms currently categorized under the headings of social media, AI, gaming and messaging.",
+          "asks": [
+            "Safety by design as default for all users",
+            "Enhanced protections for children and youth",
+            "Regulatory coverage of safety by design across all platforms"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Safety by design as default for all users",
+                "Enhanced protections for children and youth",
+                "Regulatory coverage of safety by design across all platforms"
+              ],
+              "quote": "CPHA recommends that Bill C-34 be strengthened to require that platforms introduce safety-by-design protections for all users across platform types, including platforms currently categorized under the headings of social media, AI, gaming and messaging.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish safety by design as a default option for all users",
+                "Broaden the regulatory approach to cover safety by design across platform types",
+                "Require greater transparency and independent access to research data"
+              ],
+              "quote": "CPHA recommends that Bill C-34 be strengthened to require that platforms introduce safety-by-design protections for all users across platform types, including platforms currently categorized under the headings of social media, AI, gaming and messaging.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-19",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Équiterre",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331148/br-external/Equiterre-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We therefore recommend that Bill C-34 be strengthened in the following five areas in order to protect privacy, public health, information integrity and the conditions necessary for effective public-health action:",
+          "asks": [
+            "Require platforms to remove addictive or engagement-driven design",
+            "Mandate periodic, transparent risk assessments",
+            "Oblige platforms to report disinformation prevalence and enforcement"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require platforms to remove addictive or engagement-driven design",
+                "Mandate periodic, transparent risk assessments",
+                "Oblige platforms to report disinformation prevalence and enforcement"
+              ],
+              "quote": "We therefore recommend that Bill C-34 be strengthened in the following five areas in order to protect privacy, public health, information integrity and the conditions necessary for effective public-health action:",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require platforms to remove addictive or engagement-driven design",
+                "Require platforms to conduct periodic, publicly available assessments of systemic risks",
+                "Oblige platforms to report on disinformation prevalence and coordinated operations"
+              ],
+              "quote": "We therefore recommend that Bill C-34 be strengthened in the following five areas in order to protect privacy, public health, information integrity and the conditions necessary for effective public-health action:",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-19",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Teach Us Consent Global",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327589/br-external/TeachUsConsentGlobal-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Teach Us Consent recommends that Bill C-34 be amended to include a “user empowerment tool” to give users choice over the content on their social media feeds similar to Australia’s legislation.",
+          "asks": [
+            "Include a user empowerment tool",
+            "Make recommendation algorithms opt-in by default",
+            "Allow users to turn recommended content on/off at will"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Include a user empowerment tool",
+                "Make recommendation algorithms opt-in by default",
+                "Allow users to turn recommended content on/off at will"
+              ],
+              "quote": "Teach Us Consent recommends that Bill C-34 be amended to include a “user empowerment tool” to give users choice over the content on their social media feeds similar to Australia’s legislation.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend Bill C-34 to include a user empowerment tool",
+                "Make social media recommendation algorithms opt-in instead of the default",
+                "Allow users to turn recommended content on or off at will without disincentives"
+              ],
+              "quote": "Teach Us Consent recommends that Bill C-34 be amended to include a “user empowerment tool” to give users choice over the content on their social media feeds similar to Australia’s legislation.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-18",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Doctor Ads Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327383/br-external/DoctorAdsCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We recommend that the Committee seek confirmation that the rules under sections 37 and 38 would cover qualifying paid content, including content made using an operator’s own tools.",
+          "asks": [
+            "Confirm sections 37/38 apply to paid ads",
+            "Require separate reporting of Canadian paid impressions by label state",
+            "Mandate verifiable records linking ad versions to label status"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Confirm sections 37/38 apply to paid ads",
+                "Require separate reporting of Canadian paid impressions by label state",
+                "Mandate verifiable records linking ad versions to label status"
+              ],
+              "quote": "We recommend that the Committee seek confirmation that the rules under sections 37 and 38 would cover qualifying paid content, including content made using an operator’s own tools.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Confirm and clarify that synthetic content labelling rules cover paid placements",
+                "Require separate reporting on Canadian paid impressions by label state, delays, and corrections",
+                "Require record-keeping that allows verification of reported paid content metrics"
+              ],
+              "quote": "We recommend clear coverage of paid placements, reporting on Canadian impressions, and records that allow those reports to be checked.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-18",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Chamber of Progress",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14316757/br-external/Chamber of Progress-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "In this spirit, we have developed recommendations to better align Bill C-34’s online safety objectives with the operational realities of digital platforms.",
+          "asks": [
+            "Interim safe‑by‑design standards before age restrictions",
+            "Consider youth migration risk in platform thresholds",
+            "Exclude enterprise AI tools from chatbot definition"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Interim safe‑by‑design standards before age restrictions",
+                "Consider youth migration risk in platform thresholds",
+                "Exclude enterprise AI tools from chatbot definition"
+              ],
+              "quote": "In this spirit, we have developed recommendations to better align Bill C-34’s online safety objectives with the operational realities of digital platforms.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Delay minimum-age restrictions until interim safe-by-design standards and an exemption process are in place",
+                "Require consideration of youth migration risks when regulating smaller social media services",
+                "Exclude enterprise AI tools and commercial retail marketplaces from statutory definitions"
+              ],
+              "quote": "In this spirit, we have developed recommendations to better align Bill C-34’s online safety objectives with the operational realities of digital platforms.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-18",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Sagesse Domestic Violence Prevention Society",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327420/br-external/SagesseDomesticViolencePreventionSociety-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Sagesse welcomes the introduction of the Safe Social Media Act (Bill C-34) and supports the Government of Canada's efforts to establish a comprehensive regulatory framework for online safety.",
+          "asks": [
+            "Recognize technology-facilitated coercive control as an online safety harm",
+            "Require regulated services to address coercive and exploitative platform dynamics",
+            "Require regulated chatbot services to mitigate relational manipulation"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Recognize technology-facilitated coercive control as an online safety harm",
+                "Require regulated services to address coercive and exploitative platform dynamics",
+                "Require regulated chatbot services to mitigate relational manipulation"
+              ],
+              "quote": "Sagesse welcomes the introduction of the Safe Social Media Act (Bill C-34) and supports the Government of Canada's efforts to establish a comprehensive regulatory framework for online safety.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Recognize technology-facilitated coercive control and require regulated services to address coercive and exploitative pl",
+                "Require regulated chatbot services to mitigate relational manipulation for all users",
+                "Mandate the Digital Safety Commission to report on violent misogyny and develop public education resources for informal "
+              ],
+              "quote": "Sagesse submits that Bill C-34 provides an important foundation for online safety but would be strengthened by recognizing that many online harms are not solely content-based harms.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-12",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Global Privacy Rights",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314120/br-external/GlobalPrivacyRights-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "These gaps can be closed without a new identifier, a new database or any change to the bill’s purpose.",
+          "asks": [
+            "Notice before any age check naming who checks and how",
+            "Record of the check provided to the user without identity or age data",
+            "Destruction of age data recorded and made visible to the user"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Notice before any age check naming who checks and how",
+                "Record of the check provided to the user without identity or age data",
+                "Destruction of age data recorded and made visible to the user"
+              ],
+              "quote": "We propose eight amendments to Bill C-34.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require a notice before any age check and provide users a record of the check and data destruction",
+                "Extend reconsideration to age decisions and require an accountable representative in Canada for foreign providers",
+                "Give the Privacy Commissioner a role over age check data and develop Indigenous requirements with Indigenous governing b"
+              ],
+              "quote": "These gaps can be closed without a new identifier, a new database or any change to the bill’s purpose.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-12",
+          "checkedAt": "2026-12-04"
+        }
+      ]
     },
     {
       "number": "S-209",
@@ -1025,7 +2159,347 @@
           }
         ],
         "provisionCount": 13
-      }
+      },
+      "studies": [
+        {
+          "chamber": "House",
+          "committee": "HUMA",
+          "id": "13666586",
+          "url": "https://www.ourcommons.ca/Committees/en/HUMA/StudyActivity?studyActivityId=13666586",
+          "briefs": [
+            {
+              "name": "Bridge2Future",
+              "individual": false,
+              "date": "2026-12-01",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14380456/br-external/Bridge2Future-e.pdf"
+            },
+            {
+              "name": "Google Canada",
+              "individual": false,
+              "date": "2026-11-26",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14361604/br-external/GoogleCanada-e.pdf"
+            },
+            {
+              "name": "Peters, Cathy",
+              "individual": true,
+              "date": "2026-11-23",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14358373/br-external/PetersCathy-e.pdf"
+            },
+            {
+              "name": "Ma Mawi Wi Chi Itata Centre Inc.",
+              "individual": false,
+              "date": "2026-11-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14342444/br-external/MaMawiWiChiItataCentreInc-e.pdf"
+            },
+            {
+              "name": "ZARDOZ",
+              "individual": false,
+              "date": "2026-11-17",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14338435/br-external/ZARDOZ-e.pdf"
+            }
+          ],
+          "witnesses": [
+            {
+              "name": "As an individual",
+              "people": [
+                "Cassandra Harvey",
+                "Charles André Villeneuve",
+                "Tracy Vaillancourt",
+                "Rosemarie Falk",
+                "Hon. Julie Miville-Dechêne",
+                "Emily Laidlaw",
+                "Janine Benedet"
+              ],
+              "meetings": [
+                "60",
+                "58",
+                "57",
+                "56"
+              ]
+            },
+            {
+              "name": "National Council of Women of Canada",
+              "people": [
+                "Penny Rankin"
+              ],
+              "meetings": [
+                "60"
+              ]
+            },
+            {
+              "name": "Children First Canada",
+              "people": [
+                "Sara Austin"
+              ],
+              "meetings": [
+                "60"
+              ]
+            },
+            {
+              "name": "Internet Sense First",
+              "people": [
+                "Charlene Doak-Gebauer"
+              ],
+              "meetings": [
+                "60"
+              ]
+            },
+            {
+              "name": "Raise the Age Canada",
+              "people": [
+                "Robin Sherk"
+              ],
+              "meetings": [
+                "60"
+              ]
+            },
+            {
+              "name": "Defend Dignity",
+              "people": [
+                "Holly Wood"
+              ],
+              "meetings": [
+                "59"
+              ]
+            },
+            {
+              "name": "Offices of the Information and Privacy Commissioners of Canada",
+              "people": [
+                "Marc Chénier",
+                "Philippe Dufresne"
+              ],
+              "meetings": [
+                "59"
+              ]
+            },
+            {
+              "name": "Yoti Ltd.",
+              "people": [
+                "Julie Dawson"
+              ],
+              "meetings": [
+                "59"
+              ]
+            },
+            {
+              "name": "Media Authority of North Rhine-Westphalia",
+              "people": [
+                "Tobias Schmid"
+              ],
+              "meetings": [
+                "59"
+              ]
+            },
+            {
+              "name": "Ma Mawi Wi Chi Itata Centre Inc.",
+              "people": [
+                "Hennes Doltze"
+              ],
+              "meetings": [
+                "58"
+              ]
+            },
+            {
+              "name": "Canadian Centre for Child Protection",
+              "people": [
+                "Lloyd Richardson"
+              ],
+              "meetings": [
+                "58"
+              ]
+            },
+            {
+              "name": "Aylo Services",
+              "people": [
+                "Alexzandra Kekesi",
+                "Matt Kilicci"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "The Dais at Toronto Metropolitan University",
+              "people": [
+                "André Côté"
+              ],
+              "meetings": [
+                "56"
+              ]
+            },
+            {
+              "name": "Centre Francophone de Ressources et d'Accompagnement de l'Addiction à la Pornographie",
+              "people": [
+                "María Hernández-Mora Ruiz Del Castillo"
+              ],
+              "meetings": [
+                "56"
+              ]
+            },
+            {
+              "name": "The Canadian Internet Society",
+              "people": [
+                "Brent Arnold"
+              ],
+              "meetings": [
+                "56"
+              ]
+            },
+            {
+              "name": "Digital Governance Council",
+              "people": [
+                "Keith Jansa"
+              ],
+              "meetings": [
+                "56"
+              ]
+            }
+          ],
+          "checked": "2026-12-04"
+        }
+      ],
+      "positions": [
+        {
+          "name": "Bridge2Future",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14380456/br-external/Bridge2Future-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Bridge2Future supports Bill S-209 and proposes four amendments.",
+          "asks": [
+            "Verify uploader and depicted persons before publication",
+            "Define adult content services and narrow section 6 exclusion",
+            "Make 'highly effective' measurable with testing and timelines"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Verify uploader and depicted persons before publication",
+                "Define adult content services and narrow section 6 exclusion",
+                "Make 'highly effective' measurable with testing and timelines"
+              ],
+              "quote": "Bridge2Future supports Bill S-209 and proposes four amendments.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Verify every uploader and depicted person as a consenting adult before publication",
+                "Define adult content services and require locked safe search for unverified users",
+                "Give 'highly effective' a measurable meaning and set firm coming-into-force dates"
+              ],
+              "quote": "Bridge2Future supports Bill S-209 and proposes four amendments.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-01",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Google Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14361604/br-external/GoogleCanada-e.pdf",
+          "status": "split",
+          "stance": "",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Maintain scope clarity for search intermediaries",
+                "Harmonize with risk-based, platform-specific principles",
+                "Reject device and operating system mandates"
+              ],
+              "quote": "Google respectfully submits the following recommendations to ensure the legislation achieves its protective goals while maintaining regulatory clarity and protecting user privacy.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Retain and protect the Senate's amendments to Section 6 excluding general-purpose search engines and technical intermedi",
+                "Reject proposals requiring age verification at the operating system, device hardware, or app store level",
+                "Ensure regulations issued under Section 12 permit innovative, privacy-preserving age estimation models"
+              ],
+              "quote": "By establishing that age assurance duties apply to commercial pornographic content providers rather than search infrastructure, Bill S-209 properly aligns legal accountability with content ownership and risk creation, appropriately assigning responsibility where this risk of harm is most present.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-26",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Ma Mawi Wi Chi Itata Centre Inc.",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14342444/br-external/MaMawiWiChiItataCentreInc-e.pdf",
+          "status": "split",
+          "stance": "",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Advance Bill S-209 with privacy protections",
+                "Establish privacy and cybersecurity standards for age verification",
+                "Invest in evidence-based prevention and education"
+              ],
+              "quote": "EmpowerMEN believes that protecting children requires effective age-verification measures alongside sustained investments in prevention, education, research, and family support.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Advance Bill S-209 with strong privacy and cybersecurity standards",
+                "Introduce oversight and evaluation mechanisms for effectiveness and compliance",
+                "Invest in prevention, education, research, and sustainable community funding"
+              ],
+              "quote": "The EmpowerMEN Project supports the intent of Bill S-209 to reduce children's and youth's exposure to online pornography.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-18",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "ZARDOZ",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14338435/br-external/ZARDOZ-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We ask the Committee to close five gaps, so that the methods prescribed deliver what it promises.",
+          "asks": [
+            "Process personal data only in Canada under Canadian jurisdiction",
+            "Require independent testing of age verification with published error rates",
+            "Provide a free route for adults without photo ID or smartphone"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Process personal data only in Canada under Canadian jurisdiction",
+                "Require independent testing of age verification with published error rates",
+                "Provide a free route for adults without photo ID or smartphone"
+              ],
+              "quote": "We support Bill S-209.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Keep personal information exclusively in Canada under Canadian jurisdiction, including in transit",
+                "Require independent effectiveness testing and consultation with the Privacy Commissioner before prescribing methods",
+                "Provide a free verification route for adults without current ID, smartphones, or app-store accounts"
+              ],
+              "quote": "We ask the Committee to close five gaps, so that the methods prescribed deliver what it promises.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-17",
+          "checkedAt": "2026-12-04"
+        }
+      ]
     },
     {
       "number": "C-216",
@@ -2374,6 +3848,34 @@
       },
       "mentions": [
         {
+          "chamber": "House",
+          "sitting": "178",
+          "date": "2026-12-03",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Carol Anstey (CPC)"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "110",
+          "date": "2026-12-03",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Manuelle Oudar",
+            "Hon. Julie Miville-Dechêne"
+          ],
+          "contexts": [
+            "L’École Polytechnique de Montréal",
+            "Criminal Code"
+          ]
+        },
+        {
           "chamber": "Senate",
           "sitting": "109",
           "date": "2026-12-02",
@@ -3334,7 +4836,7 @@
               ]
             }
           ],
-          "checked": "2026-10-27"
+          "checked": "2026-12-04"
         }
       ],
       "text": {
@@ -5920,6 +7422,19 @@
       "mentions": [
         {
           "chamber": "Senate",
+          "sitting": "110",
+          "date": "2026-12-03",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Denise Batters"
+          ],
+          "contexts": [
+            "Lawful Access Bill, 2026"
+          ]
+        },
+        {
+          "chamber": "Senate",
           "sitting": "109",
           "date": "2026-12-02",
           "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e",
@@ -6738,7 +8253,7 @@
               ]
             }
           ],
-          "checked": "2026-10-27"
+          "checked": "2026-12-04"
         }
       ],
       "positions": [
@@ -8383,6 +9898,20 @@
       "mentions": [
         {
           "chamber": "House",
+          "sitting": "178",
+          "date": "2026-12-03",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Tatiana Auguste (Lib.)",
+            "Hon. Evan Solomon (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Privacy"
+          ]
+        },
+        {
+          "chamber": "House",
           "sitting": "175",
           "date": "2026-11-30",
           "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard",
@@ -8743,6 +10272,19 @@
         "decisions": []
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "178",
+          "date": "2026-12-03",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Steven MacKinnon (Lib.)"
+          ],
+          "contexts": [
+            "Government Orders: Business of the House"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "168",
@@ -9560,6 +11102,19 @@
       },
       "mentions": [
         {
+          "chamber": "Senate",
+          "sitting": "110",
+          "date": "2026-12-03",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Denise Batters"
+          ],
+          "contexts": [
+            "Lawful Access Bill, 2026"
+          ]
+        },
+        {
           "chamber": "House",
           "sitting": "175",
           "date": "2026-11-30",
@@ -10184,7 +11739,7 @@
               ]
             }
           ],
-          "checked": "2026-10-27"
+          "checked": "2026-12-04"
         }
       ],
       "positions": [
@@ -10977,10 +12532,10 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. Gary Anandasangaree",
       "sponsorTitle": "Minister of Public Safety",
-      "status": "At third reading in the Senate",
+      "status": "At consideration in the House of Commons of amendments made by the Senate",
       "latestEvent": {
-        "type": "Debate at third reading",
-        "date": "2026-12-02",
+        "type": "Message sent to the House of Commons",
+        "date": "2026-12-03",
         "chamber": "Senate"
       },
       "progress": [
@@ -10989,7 +12544,7 @@
         true,
         true,
         true,
-        false,
+        true,
         false
       ],
       "royalAssent": null,
@@ -11856,6 +13411,13 @@
         ],
         "sittings": [
           {
+            "date": "2026-12-03",
+            "chamber": "Senate",
+            "sitting": "110",
+            "event": "Debate at third reading",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e"
+          },
+          {
             "date": "2026-12-02",
             "chamber": "Senate",
             "sitting": "109",
@@ -11990,6 +13552,39 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "178",
+          "date": "2026-12-03",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/hansard",
+          "speeches": 3,
+          "speakers": [
+            "Hon. Gary Anandasangaree (Lib.)",
+            "The Deputy Speaker"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety",
+            "Government Orders: Message from the Senate"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "110",
+          "date": "2026-12-03",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+          "speeches": 6,
+          "speakers": [
+            "Hon. Patti LaBoucane-Benson",
+            "Hon. Yuen Pau Woo",
+            "Hon. Tony Dean",
+            "Senator Woo",
+            "Hon. Denise Batters"
+          ],
+          "contexts": [
+            "The Senate",
+            "Lawful Access Bill, 2026"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "109",
@@ -12896,7 +14491,7 @@
               ]
             }
           ],
-          "checked": "2026-10-27"
+          "checked": "2026-12-04"
         }
       ],
       "text": {
@@ -14534,6 +16129,19 @@
       "mentions": [
         {
           "chamber": "Senate",
+          "sitting": "110",
+          "date": "2026-12-03",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Denise Batters"
+          ],
+          "contexts": [
+            "Lawful Access Bill, 2026"
+          ]
+        },
+        {
+          "chamber": "Senate",
           "sitting": "109",
           "date": "2026-12-02",
           "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e",
@@ -15078,6 +16686,36 @@
           "url": "https://www.ourcommons.ca/Committees/en/JUST/StudyActivity?studyActivityId=13598468",
           "briefs": [
             {
+              "name": "Sterling, Stephen",
+              "individual": true,
+              "date": "2026-11-30",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392947/br-external/SterlingStephen-e.pdf"
+            },
+            {
+              "name": "National Civil Forfeiture Committee",
+              "individual": false,
+              "date": "2026-11-30",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14389563/br-external/NationalCivilForfeitureCommittee-e.pdf"
+            },
+            {
+              "name": "Canadian Association of Retired Persons",
+              "individual": false,
+              "date": "2026-11-19",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14347266/br-external/CanadianAssociationOfRetiredPersons-e.pdf"
+            },
+            {
+              "name": "Canadian Bar Association",
+              "individual": false,
+              "date": "2026-11-19",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14346625/br-external/CanadianBarAssociation-e.pdf"
+            },
+            {
+              "name": "BC Coalition of Experiential Communities",
+              "individual": false,
+              "date": "2026-11-17",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14324313/br-external/BCCoalitionOfExperientialCommunities-e.pdf"
+            },
+            {
               "name": "Canadian Association of Chiefs of Police",
               "individual": false,
               "date": "2026-11-02",
@@ -15121,6 +16759,83 @@
             }
           ],
           "witnesses": [
+            {
+              "name": "Barreau du Québec",
+              "people": [
+                "Nicolas Le Grand Alary",
+                "Sylvie Champagne"
+              ],
+              "meetings": [
+                "44"
+              ]
+            },
+            {
+              "name": "Transparency International Canada",
+              "people": [
+                "Eric Shen",
+                "Salvator Cusimano"
+              ],
+              "meetings": [
+                "44"
+              ]
+            },
+            {
+              "name": "Canadian Association of Retired Persons",
+              "people": [
+                "Anthony Quinn"
+              ],
+              "meetings": [
+                "44"
+              ]
+            },
+            {
+              "name": "National Council of Canadian Muslims",
+              "people": [
+                "Mustafa Farooq",
+                "Rizwan Mohammad"
+              ],
+              "meetings": [
+                "44"
+              ]
+            },
+            {
+              "name": "Questrade Financial Group Inc.",
+              "people": [
+                "Tanya Woods"
+              ],
+              "meetings": [
+                "44"
+              ]
+            },
+            {
+              "name": "Canadian Bankers Association",
+              "people": [
+                "Brent Mizzen",
+                "Hartland Elcock"
+              ],
+              "meetings": [
+                "43"
+              ]
+            },
+            {
+              "name": "Federation of Law Societies of Canada",
+              "people": [
+                "Noah Arshinoff"
+              ],
+              "meetings": [
+                "43"
+              ]
+            },
+            {
+              "name": "Public Prosecution Service of Canada",
+              "people": [
+                "George Dolhai",
+                "Marke Kilkie"
+              ],
+              "meetings": [
+                "43"
+              ]
+            },
             {
               "name": "As an individual",
               "people": [
@@ -15214,7 +16929,7 @@
               ]
             }
           ],
-          "checked": "2026-11-02"
+          "checked": "2026-12-04"
         }
       ],
       "text": {
@@ -15240,6 +16955,158 @@
         "provisionCount": 52
       },
       "positions": [
+        {
+          "name": "National Civil Forfeiture Committee",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14389563/br-external/NationalCivilForfeitureCommittee-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We strongly recommend that the legislation be drafted to make it clear that Civil Forfeiture authorities will receive the same treatment as law enforcement agencies under the Act, alongside the other amendments proposed in this submission.",
+          "asks": [
+            "Require FCA Commissioner to consult provinces on staffing and RCMP arrangements",
+            "Mandate pre-investigation consultation with local law enforcement and de-confliction",
+            "Define civil forfeiture authorities as law enforcement agencies and require AG consultation on Fiat"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require FCA Commissioner to consult provinces on staffing and RCMP arrangements",
+                "Mandate pre-investigation consultation with local law enforcement and de-confliction",
+                "Define civil forfeiture authorities as law enforcement agencies and require AG consultation on Fiat"
+              ],
+              "quote": "The NCFC supports the Government of Canada’s efforts to combat financial crime.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require consultation with Provinces on staffing/RCMP arrangements and with local law enforcement before opening investig",
+                "Clarify that Civil Forfeiture authorities receive the same treatment as law enforcement agencies under the Act",
+                "Clarify that an AG Canada Fiat does not impact civil forfeiture proceedings and require consulting Provincial AGs first"
+              ],
+              "quote": "We strongly recommend that the legislation be drafted to make it clear that Civil Forfeiture authorities will receive the same treatment as law enforcement agencies under the Act, alongside the other amendments proposed in this submission.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-30",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Canadian Association of Retired Persons",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14347266/br-external/CanadianAssociationOfRetiredPersons-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "CARP supports creating the Financial Crimes Agency and asks the committee to make protection from organized fraud against individuals an explicit priority.",
+          "asks": [
+            "Prioritize individual fraud victims in the Agency’s mandate",
+            "Allocate $5 billion over five years with industry contributions",
+            "Establish public, harm‑based case selection criteria"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Prioritize individual fraud victims in the Agency’s mandate",
+                "Allocate $5 billion over five years with industry contributions",
+                "Establish public, harm‑based case selection criteria"
+              ],
+              "quote": "CARP supports creating the Financial Crimes Agency and asks the committee to make protection from organized fraud against individuals an explicit priority.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Prioritize organized fraud against individuals and lawful recovery for victims in the mandate",
+                "Establish public case-selection criteria based on victim harm and provide accessible victim services",
+                "Commit $5 billion over five years across the national response with industry contributions"
+              ],
+              "quote": "CARP supports creating the Financial Crimes Agency and asks the committee to make protection from organized fraud against individuals an explicit priority.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-19",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Canadian Bar Association",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14346625/br-external/CanadianBarAssociation-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We support the goals of Bill C-29, including the creation of a dedicated federal agency to investigate serious financial crime, combat money laundering, and recover the proceeds of crime.",
+          "asks": [
+            "Include solicitor‑client privilege protections in the Bill",
+            "Ensure regulations respect Lavallee principles for law office searches",
+            "Require information‑sharing agreements to respect third‑party privilege"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Include solicitor‑client privilege protections in the Bill",
+                "Ensure regulations respect Lavallee principles for law office searches",
+                "Require information‑sharing agreements to respect third‑party privilege"
+              ],
+              "quote": "We support the goals of Bill C-29, including the creation of a dedicated federal agency to investigate serious financial crime, combat money laundering, and recover the proceeds of crime.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Protect solicitor-client privilege in searches, information-sharing, and regulations",
+                "Clarify that the law enforcement justification regime cannot infringe solicitor-client privilege without judicial author",
+                "Extend the Public Complaints and Review Commission complaint mechanism to all investigative employees"
+              ],
+              "quote": "We support the goals of Bill C-29, including the creation of a dedicated federal agency to investigate serious financial crime, combat money laundering, and recover the proceeds of crime.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-19",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "BC Coalition of Experiential Communities",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14324313/br-external/BCCoalitionOfExperientialCommunities-e.pdf",
+          "status": "agreed",
+          "stance": "opposes",
+          "quote": "BCCEC strongly opposes advancing Bill C-29 without a comprehensive examination of its foreseeable consequences for women who do sex work.",
+          "asks": [
+            "Explicitly protect women who do sex work from financial criminalization",
+            "Require mandatory consultation with sex workers before agency policies",
+            "Commission independent examination of existing financial intelligence abuses"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "opposes",
+              "asks": [
+                "Explicitly protect women who do sex work from financial criminalization",
+                "Require mandatory consultation with sex workers before agency policies",
+                "Commission independent examination of existing financial intelligence abuses"
+              ],
+              "quote": "BCCEC strongly opposes advancing Bill C-29 without a comprehensive examination of its foreseeable consequences for women who do sex work.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "opposes",
+              "asks": [
+                "Halt Bill C-29 until an independent examination of existing financial intelligence and enforcement systems is completed",
+                "Explicitly protect the lawful activities, earnings, and property of women who do sex work in the bill",
+                "Mandate meaningful consultation with sex workers and impose an express statutory obligation to prevent discrimination"
+              ],
+              "quote": "BCCEC strongly opposes advancing Bill C-29 without a comprehensive examination of its foreseeable consequences for women who do sex work.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-17",
+          "checkedAt": "2026-12-04"
+        },
         {
           "name": "Canadian Association of Chiefs of Police",
           "url": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14303274/br-external/CanadianAssociationOfChiefsOfPolice-e.pdf",
@@ -16181,6 +18048,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "178",
+          "date": "2026-12-03",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Yves Perron (BQ)"
+          ],
+          "contexts": [
+            "Government Orders: Budget 2026 Implementation Act, No. 1"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "177",
@@ -17229,7 +19109,7 @@
               ]
             }
           ],
-          "checked": "2026-10-27"
+          "checked": "2026-12-04"
         }
       ],
       "omnibus": true,
@@ -18757,6 +20637,21 @@
       },
       "mentions": [
         {
+          "chamber": "Senate",
+          "sitting": "110",
+          "date": "2026-12-03",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Patti LaBoucane-Benson",
+            "Hon. Denise Batters"
+          ],
+          "contexts": [
+            "The Senate",
+            "Lawful Access Bill, 2026"
+          ]
+        },
+        {
           "chamber": "House",
           "sitting": "177",
           "date": "2026-12-02",
@@ -19243,6 +21138,148 @@
           ],
           "witnesses": [
             {
+              "name": "Department of Finance",
+              "people": [
+                "David Messier",
+                "Gervais Coulombe",
+                "Gregory Smart",
+                "Justin Brown",
+                "Lauchlin MacEachern",
+                "Liam Browne",
+                "Maximilian Baylor",
+                "Michael de la Mothe",
+                "Peter Repetto",
+                "Pierre Leblanc",
+                "Robert Demeter",
+                "Scott Sorenson",
+                "Warren Light",
+                "Maude Lavoie"
+              ],
+              "meetings": [
+                "57",
+                "51"
+              ]
+            },
+            {
+              "name": "Department of Justice",
+              "people": [
+                "Brooke Sittler",
+                "Eric Nielsen",
+                "Simon Gruda-Dolbec"
+              ],
+              "meetings": [
+                "57",
+                "54"
+              ]
+            },
+            {
+              "name": "Department of Health",
+              "people": [
+                "Frédéric Bissonnette",
+                "Jordan Hancey",
+                "Shannon Laforce",
+                "Tim Appleby"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "Department of Industry",
+              "people": [
+                "Martin Simard"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "Department of Public Works and Government Services",
+              "people": [
+                "Ricardo Seoane"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "Department of Transport",
+              "people": [
+                "Jennifer Little",
+                "Vincent Millette",
+                "Serge Bijimine"
+              ],
+              "meetings": [
+                "57",
+                "56"
+              ]
+            },
+            {
+              "name": "Treasury Board Secretariat",
+              "people": [
+                "Chris Adams",
+                "Joel Heise"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "International Development Research Centre",
+              "people": [
+                "Erica See"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "Department of Foreign Affairs, Trade and Development",
+              "people": [
+                "Marc Banzet"
+              ],
+              "meetings": [
+                "57"
+              ]
+            },
+            {
+              "name": "Department of Employment and Social Development",
+              "people": [
+                "Sébastien St-Arnaud",
+                "Paul Thompson",
+                "Stephanie Kirkland"
+              ],
+              "meetings": [
+                "57",
+                "54"
+              ]
+            },
+            {
+              "name": "Department of Crown-Indigenous Relations and Northern Affairs",
+              "people": [
+                "Georgina Lloyd",
+                "Kim Pawley",
+                "Valerie Gideon"
+              ],
+              "meetings": [
+                "57",
+                "54"
+              ]
+            },
+            {
+              "name": "Defence Investment Agency",
+              "people": [
+                "Shea Murphy",
+                "Doug Guzman",
+                "Vincent Robitaille",
+                "Wendy Hadwen"
+              ],
+              "meetings": [
+                "57",
+                "54"
+              ]
+            },
+            {
               "name": "As an individual",
               "people": [
                 "Hon. Steven MacKinnon",
@@ -19260,60 +21297,9 @@
               ]
             },
             {
-              "name": "Department of Transport",
-              "people": [
-                "Jennifer Little",
-                "Serge Bijimine"
-              ],
-              "meetings": [
-                "56"
-              ]
-            },
-            {
-              "name": "Department of Justice",
-              "people": [
-                "Simon Gruda-Dolbec"
-              ],
-              "meetings": [
-                "54"
-              ]
-            },
-            {
               "name": "Department of Natural Resources",
               "people": [
                 "Melanie Campbell"
-              ],
-              "meetings": [
-                "54"
-              ]
-            },
-            {
-              "name": "Department of Employment and Social Development",
-              "people": [
-                "Paul Thompson",
-                "Stephanie Kirkland"
-              ],
-              "meetings": [
-                "54"
-              ]
-            },
-            {
-              "name": "Department of Crown-Indigenous Relations and Northern Affairs",
-              "people": [
-                "Georgina Lloyd",
-                "Kim Pawley",
-                "Valerie Gideon"
-              ],
-              "meetings": [
-                "54"
-              ]
-            },
-            {
-              "name": "Defence Investment Agency",
-              "people": [
-                "Doug Guzman",
-                "Vincent Robitaille",
-                "Wendy Hadwen"
               ],
               "meetings": [
                 "54"
@@ -19457,18 +21443,9 @@
               "meetings": [
                 "52"
               ]
-            },
-            {
-              "name": "Department of Finance",
-              "people": [
-                "Maude Lavoie"
-              ],
-              "meetings": [
-                "51"
-              ]
             }
           ],
-          "checked": "2026-11-02"
+          "checked": "2026-12-04"
         }
       ],
       "text": {
@@ -20503,6 +22480,25 @@
       "mentions": [
         {
           "chamber": "House",
+          "sitting": "178",
+          "date": "2026-12-03",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/hansard",
+          "speeches": 8,
+          "speakers": [
+            "Hon. Robert Oliphant (Lib.)",
+            "Alexis Deschênes (BQ)",
+            "Hon. Robert Oliphant",
+            "Sameer Zuberi (Lib.)",
+            "Guillaume Deschênes-Thériault",
+            "Jacob Mantle",
+            "Guillaume Deschênes-Thériault (Lib.)"
+          ],
+          "contexts": [
+            "Government Orders: Ban on Importing Goods Made with Forced Labour Act"
+          ]
+        },
+        {
+          "chamber": "House",
           "sitting": "176",
           "date": "2026-12-01",
           "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-176/hansard",
@@ -20599,6 +22595,18 @@
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13461005",
           "briefs": [
             {
+              "name": "Canadian Medical Association",
+              "individual": false,
+              "date": "2026-11-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314486/br-external/CanadianMedicalAssociation-e.pdf"
+            },
+            {
+              "name": "Canadian Society of Addiction Medicine",
+              "individual": false,
+              "date": "2026-11-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14302842/br-external/CanadianSocietyOfAddictionMedicine-e.pdf"
+            },
+            {
               "name": "Graboski, Lucas",
               "individual": true,
               "date": "2026-10-30",
@@ -20667,6 +22675,36 @@
           ],
           "witnesses": [
             {
+              "name": "Department of Canadian Heritage",
+              "people": [
+                "Amy Awad",
+                "Charlene Budnisky"
+              ],
+              "meetings": [
+                "51"
+              ]
+            },
+            {
+              "name": "Canadian Radio-television and Telecommunications Commission",
+              "people": [
+                "Scott Hutton",
+                "Sheehan Carter"
+              ],
+              "meetings": [
+                "51"
+              ]
+            },
+            {
+              "name": "Department of Health",
+              "people": [
+                "John Clare",
+                "Krista Apse"
+              ],
+              "meetings": [
+                "51"
+              ]
+            },
+            {
               "name": "As an individual",
               "people": [
                 "Hon. Bardish Chagger",
@@ -20695,7 +22733,7 @@
               ]
             }
           ],
-          "checked": "2026-11-02"
+          "checked": "2026-12-04"
         }
       ],
       "positions": [
@@ -21722,7 +23760,7 @@
               ]
             }
           ],
-          "checked": "2026-10-27"
+          "checked": "2026-12-04"
         }
       ],
       "text": {
@@ -23024,7 +25062,7 @@
               ]
             }
           ],
-          "checked": "2026-10-27"
+          "checked": "2026-12-04"
         }
       ],
       "positions": [
@@ -23656,7 +25694,7 @@
               ]
             }
           ],
-          "checked": "2026-11-02"
+          "checked": "2026-12-04"
         }
       ],
       "text": {
@@ -23800,6 +25838,20 @@
       "activity": {
         "meetings": [
           {
+            "date": "2026-12-03",
+            "chamber": "Senate",
+            "committee": "BANC",
+            "number": "58",
+            "url": "https://sencanada.ca/en/committees/BANC/transcriptsminutes/45-1"
+          },
+          {
+            "date": "2026-12-02",
+            "chamber": "Senate",
+            "committee": "BANC",
+            "number": "57",
+            "url": "https://sencanada.ca/en/committees/BANC/transcriptsminutes/45-1"
+          },
+          {
             "date": "2026-11-26",
             "chamber": "Senate",
             "committee": "BANC",
@@ -23861,6 +25913,19 @@
         "decisions": []
       },
       "mentions": [
+        {
+          "chamber": "Senate",
+          "sitting": "110",
+          "date": "2026-12-03",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Patti LaBoucane-Benson"
+          ],
+          "contexts": [
+            "The Senate"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "104",
@@ -24230,6 +26295,12 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-03",
+      "number": "C-22",
+      "kind": "stage",
+      "text": "Advanced to: At consideration in the House of Commons of amendments made by the Senate"
+    },
+    {
       "date": "2026-12-02",
       "number": "C-31",
       "kind": "stage",
@@ -24328,7 +26399,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 177,
-    "senateSitting": 109
+    "houseSitting": 178,
+    "senateSitting": 110
   }
 }
