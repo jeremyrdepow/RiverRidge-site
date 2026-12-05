@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T19:12:58.655Z",
+  "checkedAt": "2026-12-05T18:54:10.827Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -635,6 +635,216 @@
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
           "briefs": [
             {
+              "name": "Noël, Louis-Philippe",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314148/br-external/NoelLouisPhilippe-New-067-261109-034-e.pdf"
+            },
+            {
+              "name": "Yung, Patrick",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356527/br-external/YungPatrick-C-34-e.pdf"
+            },
+            {
+              "name": "Weinberger, Noah",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14396683/br-external/WeinbergerNoah-e.pdf"
+            },
+            {
+              "name": "Toy, Muhammed Ersin",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14382073/br-external/ToyMuhammedErsinDr-e.pdf"
+            },
+            {
+              "name": "Tremblay, Frédérick",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14366472/br-external/TremblayFrederick-067-261123-053-e.pdf"
+            },
+            {
+              "name": "Kindex Research and Knowledge Centre",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14390483/br-external/KindexResearchAndKnowledgeCentre-e.pdf"
+            },
+            {
+              "name": "SickKids Child Health Policy Accelerator",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14385403/br-external/SickKidsChildHealthPolicyAccelerator-e.pdf"
+            },
+            {
+              "name": "The Dais at Toronto Metropolitan University",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14382056/br-external/TheDaisAtTorontoMetropolitanUniversity-e.pdf"
+            },
+            {
+              "name": "Phone Free Schools Movement - Canada",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14382044/br-external/PhoneFreeSchoolsMovementCanada-e.pdf"
+            },
+            {
+              "name": "Justice Centre for Constitutional Freedoms",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14371220/br-external/JusticeCentreForConstitutionalFreedoms-e.pdf"
+            },
+            {
+              "name": "Kids Rights Canada",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14349148/br-external/KidsRightsCanada-e.pdf"
+            },
+            {
+              "name": "Tech for Good Canada",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348824/br-external/TechForGoodCanada-e.pdf"
+            },
+            {
+              "name": "Tamney, Daniel",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348809/br-external/TamneyDaniel-e.pdf"
+            },
+            {
+              "name": "Stolp, Johanna",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348799/br-external/StolpJohanna-e.pdf"
+            },
+            {
+              "name": "Raffi Foundation for Child Honouring",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348797/br-external/RaffiFoundationForChildHonouring-e.pdf"
+            },
+            {
+              "name": "Neely, Michael T.",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348780/br-external/NeelyMichaelT-e.pdf"
+            },
+            {
+              "name": "Murray, Toby",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348778/br-external/MurrayToby-e.pdf"
+            },
+            {
+              "name": "Ouellette, Seraphine",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331306/br-external/OuelletteSeraphine-e.pdf"
+            },
+            {
+              "name": "Freedoms Advocate",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393230/br-external/FreedomsAdvocate-e.pdf"
+            },
+            {
+              "name": "Cyber Harassment Support",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14385853/br-external/CyberHarassmentSupport-e.pdf"
+            },
+            {
+              "name": "Herault, Hunter",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14385404/br-external/HeraultHunter-e.pdf"
+            },
+            {
+              "name": "Grimes, Sara",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14381834/br-external/GrimesSaraM-e.pdf"
+            },
+            {
+              "name": "Heart and Stroke Foundation of Canada",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14349127/br-external/HeartAndStrokeFoundationOfCanada-e.pdf"
+            },
+            {
+              "name": "Desjardins, Shadi",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348541/br-external/DesjardinsShadi-e.pdf"
+            },
+            {
+              "name": "Hill, Emily",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331304/br-external/HillEmily-e.pdf"
+            },
+            {
+              "name": "Guo, Dongxin",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331303/br-external/GuoDongxin-e.pdf"
+            },
+            {
+              "name": "International Justice Mission Canada",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331150/br-external/InternationalJusticeMissionCanada-e.pdf"
+            },
+            {
+              "name": "Internet Works",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14349141/br-external/InternetWorks-e.pdf"
+            },
+            {
+              "name": "Canadian Association of Voice Actors",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14385170/br-external/CanadianAssociationOfVoiceActors-e .pdf"
+            },
+            {
+              "name": "Clark, Rob",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14382035/br-external/ClarkRob-e.pdf"
+            },
+            {
+              "name": "Canadian Bar Association",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14355907/br-external/CanadianBarAssociation-e.pdf"
+            },
+            {
+              "name": "Barreau du Québec",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348480/br-external/BarreauDuQuebec-067-261118-048-e.pdf"
+            },
+            {
+              "name": "Anonymous Author",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348476/br-external/AnonymousAuthor-067-261116-044-e.pdf"
+            },
+            {
+              "name": "Animal Justice",
+              "individual": false,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348456/br-external/AnimalJustice-e.pdf"
+            },
+            {
+              "name": "Chudczak, Chrystia",
+              "individual": true,
+              "date": "2026-12-04",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331147/br-external/ChudczakChrystia-e.pdf"
+            },
+            {
               "name": "Flowers, Daryl Matthew",
               "individual": true,
               "date": "2026-12-01",
@@ -1085,10 +1295,644 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-05"
         }
       ],
       "positions": [
+        {
+          "name": "Kindex Research and Knowledge Centre",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14390483/br-external/KindexResearchAndKnowledgeCentre-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "However, we believe the Bill does not go far enough to protect children consistently across digital environments where grooming and exploitation can occur.",
+          "asks": [
+            "Apply child safety duties to private messaging architecture",
+            "Include interactive online gaming environments in regulation",
+            "Conduct a 12‑month review of private messaging and gaming gaps"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Apply child safety duties to private messaging architecture",
+                "Include interactive online gaming environments in regulation",
+                "Conduct a 12‑month review of private messaging and gaming gaps"
+              ],
+              "quote": "CYACC and Kindex strongly support Bill C-34 and the Government of Canada’s commitment to creating safer digital environments for children.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Apply child safety duties to private messaging architecture and features",
+                "Explicitly include interactive online gaming environments as regulated services",
+                "Establish a time-bound review of private messaging and gaming gaps if not addressed now"
+              ],
+              "quote": "However, we believe the Bill does not go far enough to protect children consistently across digital environments where grooming and exploitation can occur.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "SickKids Child Health Policy Accelerator",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14385403/br-external/SickKidsChildHealthPolicyAccelerator-e.pdf",
+          "status": "unreadable",
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "The Dais at Toronto Metropolitan University",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14382056/br-external/TheDaisAtTorontoMetropolitanUniversity-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "This submission proposes targeted improvements to the Safe Social Media Act (SSMA) informed by the Dais’s in-house policy research, emerging evidence, best practices and comparative insights from peer jurisdictions, as well as input from partners, policymakers and public engagements.",
+          "asks": [
+            "Extend the Act’s scope to protect all users, not just children",
+            "Mandate researcher data access and Commission transparency on investigations",
+            "Establish advisory committees and independent evaluation of the Act’s effectiveness"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Extend the Act’s scope to protect all users, not just children",
+                "Mandate researcher data access and Commission transparency on investigations",
+                "Establish advisory committees and independent evaluation of the Act’s effectiveness"
+              ],
+              "quote": "This submission proposes targeted improvements to the Safe Social Media Act (SSMA) informed by the Dais’s in-house policy research, emerging evidence, best practices and comparative insights from peer jurisdictions, as well as input from partners, policymakers and public engagements.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Extend regulatory coverage for new online services beyond children to all users",
+                "Mandate researcher data access and require Commission transparency on investigations and enforcement",
+                "Require the Commission to establish advisory committees and independent evaluation of the Act"
+              ],
+              "quote": "This submission proposes targeted improvements to the Safe Social Media Act (SSMA) informed by the Dais’s in-house policy research, emerging evidence, best practices and comparative insights from peer jurisdictions, as well as input from partners, policymakers and public engagements.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Phone Free Schools Movement - Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14382044/br-external/PhoneFreeSchoolsMovementCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "I’m writing to your committee to support strengthening child protections in Bill C-34 and to ask for amendments to make sure it is effective.",
+          "asks": [
+            "Keep 16 as the minimum age",
+            "Define and ban harmful design features",
+            "Close exemption loophole and require removal of harmful design"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Keep 16 as the minimum age",
+                "Define and ban harmful design features",
+                "Close exemption loophole and require removal of harmful design"
+              ],
+              "quote": "I’m writing to your committee to support strengthening child protections in Bill C-34 and to ask for amendments to make sure it is effective.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Keep the minimum age of 16 firm",
+                "Define and require platforms to remove harmful design for children under 18",
+                "Close the age limit exemption loophole and cover services with social media-like features"
+              ],
+              "quote": "I’m writing to your committee to support strengthening child protections in Bill C-34 and to ask for amendments to make sure it is effective.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Justice Centre for Constitutional Freedoms",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14371220/br-external/JusticeCentreForConstitutionalFreedoms-e.pdf",
+          "status": "agreed",
+          "stance": "opposes",
+          "quote": "In view of these fundamental flaws, the Justice Centre for Constitutional Freedoms recommends that Parliament reject this Bill.",
+          "asks": [
+            "Reject Bill C-34 in its current form",
+            "Limit age verification to high-risk platforms only",
+            "Define harmful behaviour and require judicial authorization for privacy intrusions"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "opposes",
+              "asks": [
+                "Reject Bill C-34 in its current form",
+                "Limit age verification to high-risk platforms only",
+                "Define harmful behaviour and require judicial authorization for privacy intrusions"
+              ],
+              "quote": "In view of these fundamental flaws, the Justice Centre for Constitutional Freedoms recommends that Parliament reject this Bill.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "opposes",
+              "asks": [
+                "Reject Bill C-34 or do not proceed with it in its present form",
+                "Narrowly tailor age-verification requirements to platforms carrying a significant risk of harmful content",
+                "Exhaustively define 'harmful behaviour' and prohibit accessing or disclosing private conversations without judicial auth"
+              ],
+              "quote": "In view of these fundamental flaws, the Justice Centre for Constitutional Freedoms recommends that Parliament reject this Bill.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Kids Rights Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14349148/br-external/KidsRightsCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We support strong regulation of specific harmful design features and ask that children be heard in deciding which features.",
+          "asks": [
+            "Require children's participation before any regulations are made",
+            "Include children from marginalized communities in consultations",
+            "Authorize partnerships with community organizations and provide dedicated funding"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require children's participation before any regulations are made",
+                "Include children from marginalized communities in consultations",
+                "Authorize partnerships with community organizations and provide dedicated funding"
+              ],
+              "quote": "We support strong regulation of specific harmful design features and ask that children be heard in deciding which features.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish a children's participation mechanism before making regulations, starting at age 6",
+                "Include children from marginalized communities and require accountability and participation in statutory reviews",
+                "Authorize and fund partnerships with community organizations that work with children"
+              ],
+              "quote": "We support strong regulation of specific harmful design features and ask that children be heard in deciding which features.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Tech for Good Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348824/br-external/TechForGoodCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "I ask the Committee to adopt amendments that act now for children rather than deferring protection to future regulation.",
+          "asks": [
+            "Enforce immediate child protections in the statute",
+            "Authorize carrier-based age verification using existing records",
+            "Require visible age warning on all social media and messaging apps"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Enforce immediate child protections in the statute",
+                "Authorize carrier-based age verification using existing records",
+                "Require visible age warning on all social media and messaging apps"
+              ],
+              "quote": "I ask the Committee to adopt amendments that act now for children rather than deferring protection to future regulation.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Write protections directly into the statute and state social media is not for minors",
+                "Authorize privacy-preserving carrier-based age verification and require under-18 warnings on apps",
+                "Broaden regulated services to include gaming and community chat platforms like Roblox and Discord"
+              ],
+              "quote": "I ask the Committee to adopt amendments that act now for children rather than deferring protection to future regulation.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Raffi Foundation for Child Honouring",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348797/br-external/RaffiFoundationForChildHonouring-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "With the addition of clear standards for exemptions and an emphasis on harmful design, Parliament could make sure that this bill is effective and that children are safe from online harm.",
+          "asks": [
+            "Keep minimum age at 16",
+            "Set high baseline for exemptions in sections 29 and 30",
+            "Include harmful design in the duty to protect children"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Keep minimum age at 16",
+                "Set high baseline for exemptions in sections 29 and 30",
+                "Include harmful design in the duty to protect children"
+              ],
+              "quote": "With the addition of clear standards for exemptions and an emphasis on harmful design, Parliament could make sure that this bill is effective and that children are safe from online harm.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Keep the minimum age for social media accounts at 16",
+                "Amend sections 29 and 30 to establish a high baseline for exemptions requiring removal of harmful design",
+                "Include harmful design explicitly within the duty to protect children and the Commission's mandate"
+              ],
+              "quote": "With the addition of clear standards for exemptions and an emphasis on harmful design, Parliament could make sure that this bill is effective and that children are safe from online harm.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Freedoms Advocate",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393230/br-external/FreedomsAdvocate-e.pdf",
+          "status": "split",
+          "stance": "",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "opposes",
+              "asks": [
+                "Remove mandatory under-16 social media ban",
+                "Prohibit age verification requirements for adults",
+                "Remove \"content that foments hatred\" from the bill"
+              ],
+              "quote": "We urge the committee to amend Bill C-34 so that freedom comes first.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Remove the mandatory under-16 social media ban",
+                "Prohibit requiring adults to verify age with government ID or biometrics",
+                "Remove 'content that foments hatred' from the bill and add a freedom of expression guarantee"
+              ],
+              "quote": "We urge the committee to amend Bill C-34 so that freedom comes first.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Cyber Harassment Support",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14385853/br-external/CyberHarassmentSupport-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "CHS supports Bill C-34 and respectfully encourages Parliament to strengthen its preventive, enforceable and survivor-centred protections.",
+          "asks": [
+            "Universal minimum protection for all digital services",
+            "Pre-publication threat detection and intervention",
+            "Enforceable deadlines and emergency escalation"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Universal minimum protection for all digital services",
+                "Pre-publication threat detection and intervention",
+                "Enforceable deadlines and emergency escalation"
+              ],
+              "quote": "CHS supports Bill C-34 and respectfully encourages Parliament to strengthen its preventive, enforceable and survivor-centred protections.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Apply minimum reporting, urgent response and content-restriction obligations to all digital services regardless of size",
+                "Require urgent intervention pathways and automated detection to prevent harm before publication",
+                "Establish enforceable deadlines, emergency escalation pathways, and accessible survivor-friendly reporting"
+              ],
+              "quote": "CHS supports the objectives of Bill C-34 and welcomes the proposed Digital Safety Commission and platform accountability framework.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Heart and Stroke Foundation of Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14349127/br-external/HeartAndStrokeFoundationOfCanada-e.pdf",
+          "status": "quote-unverified",
+          "stance": "supports with amendments",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend paragraph 126(1)(b) to include commercial advertising targeting children",
+                "Restrict digital marketing of unhealthy foods and beverages to children",
+                "Create regulations for platform accountability on child-targeted ads"
+              ],
+              "quote": "Heart & Stroke recommends that Bill C-34 protects children and youth from harmful online commercial marketing through binding measures addressing the targeting, amplification and delivery of commercial advertising to children.",
+              "quoteOk": "close"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend paragraph 126(1)(b) of the proposed Digital Safety Act to include measures on the targeting, amplification or deli",
+                "Develop binding regulations restricting targeted digital marketing to children of harmful products, specifically unhealt"
+              ],
+              "quote": "To provide this clarity, paragraph 126(1)(b) of the proposed Digital Safety Act should be amended as follows:",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "International Justice Mission Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331150/br-external/InternationalJusticeMissionCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "IJM Canada urges all parties to adopt these amendments and requests to appear as a witness.",
+          "asks": [
+            "Cover livestreamed child sexual abuse",
+            "Narrow private messaging exemption with privacy safeguards",
+            "Protect all children, including non-users"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Cover livestreamed child sexual abuse",
+                "Narrow private messaging exemption with privacy safeguards",
+                "Protect all children, including non-users"
+              ],
+              "quote": "IJM Canada urges all parties to adopt these amendments and requests to appear as a witness.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Cover livestreamed child sexual abuse explicitly",
+                "Narrow the private messaging exemption with privacy-protective safeguards",
+                "Protect non-user children and add proactive prevention duties"
+              ],
+              "quote": "IJM Canada supports Bill C-34 and its core duties.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Internet Works",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14349141/br-external/InternetWorks-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "To achieve Parliament’s goals effectively, IW members believe Bill C-34 must be amended to ensure that its scope and differentiation of services is clear, its operational mandates are scalable, and its procedural rules protect privacy, cybersecurity and fundamental freedom of expression.",
+          "asks": [
+            "Clarify definitions of social media and chatbot services",
+            "Establish Canada-specific user thresholds",
+            "Remove proactive data retention mandates"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Clarify definitions of social media and chatbot services",
+                "Establish Canada-specific user thresholds",
+                "Remove proactive data retention mandates"
+              ],
+              "quote": "IW strongly supports Parliament’s efforts to improve online safety and protect children from online harms.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Clarify core definitions and establish Canada-specific user thresholds",
+                "Ensure operational mandates like content moderation, synthetic content labelling, and user support are scalable",
+                "Protect privacy, cybersecurity, and proprietary data by removing proactive data retention and strengthening procedural s"
+              ],
+              "quote": "To achieve Parliament’s goals effectively, IW members believe Bill C-34 must be amended to ensure that its scope and differentiation of services is clear, its operational mandates are scalable, and its procedural rules protect privacy, cybersecurity and fundamental freedom of expression.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Canadian Association of Voice Actors",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14385170/br-external/CanadianAssociationOfVoiceActors-e .pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Drawing on this Committee's April 2026 report, California's SB 1050 and Article 50(4) of the EU AI Act, we propose targeted amendments to clause 2 of Bill C-34.",
+          "asks": [
+            "Define digital replica",
+            "Define synthetic performer",
+            "Require disclosure in all media"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Define digital replica",
+                "Define synthetic performer",
+                "Require disclosure in all media"
+              ],
+              "quote": "We propose that it must go further - to include AI labeling in advertising, broadcast, film, television, streaming, video games, etc.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Define \"digital replica\" and \"synthetic performer\"",
+                "Require clear disclosure of both in any medium",
+                "Confirm that disclosure is never a substitute for consent and provide Federal Court remedies"
+              ],
+              "quote": "Drawing on this Committee's April 2026 report, California's SB 1050 and Article 50(4) of the EU AI Act, we propose targeted amendments to clause 2 of Bill C-34.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Canadian Bar Association",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14355907/br-external/CanadianBarAssociation-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "While we support the objectives of Bill C-34, the Safe Social Media Act, it falls short of emerging international standards on online safety.",
+          "asks": [
+            "Create a distinct legislative framework for children’s online safety",
+            "Require age‑appropriate design and graduated access instead of a categorical age ban",
+            "Exclude 2SLGBTQIA+ affirming content from harmful content definitions"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Create a distinct legislative framework for children’s online safety",
+                "Require age‑appropriate design and graduated access instead of a categorical age ban",
+                "Exclude 2SLGBTQIA+ affirming content from harmful content definitions"
+              ],
+              "quote": "While we support the objectives of Bill C-34, the Safe Social Media Act, it falls short of emerging international standards on online safety.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Give children's online safety its own legislative framework",
+                "Pair binding age-appropriate design and graduated access rather than relying on a single categorical age ban",
+                "Set out stronger statutory, procedural, privacy and expression safeguards"
+              ],
+              "quote": "While we support the objectives of Bill C-34, the Safe Social Media Act, it falls short of emerging international standards on online safety.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Barreau du Québec",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348480/br-external/BarreauDuQuebec-067-261118-048-e.pdf",
+          "status": "quote-unverified",
+          "stance": "supports with amendments",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish a minimum age of 14 to 16 years for social media access",
+                "Require robust age verification mechanisms",
+                "Mandate algorithmic transparency from platform operators"
+              ],
+              "quote": "Par conséquent, le Barreau du Québec recommande que le projet de loi établisse un âge minimal dans la fourchette de 14 à 16 ans.",
+              "quoteOk": "not found"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish a minimum age within the range of 14 to 16 years for social networks",
+                "Clarify criteria regarding access to resources that help young people develop and thrive",
+                "Require operators to disclose all their algorithmic processes to regulatory bodies"
+              ],
+              "quote": "It therefore supports the objectives of the bill.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Anonymous Author",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348476/br-external/AnonymousAuthor-067-261116-044-e.pdf",
+          "status": "agreed",
+          "stance": "no clear position",
+          "quote": "If within the Committee’s purview and agenda, the author requests only an assessment of the relevance of the subject, any technical comments, and guidance toward competent specialists.",
+          "asks": [
+            "Assess heritage risk and need for technical review",
+            "Identify existing preservation mechanisms and gaps",
+            "Direct contributions toward qualified Indigenous specialists"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "no clear position",
+              "asks": [
+                "Assess heritage risk and need for technical review",
+                "Identify existing preservation mechanisms and gaps",
+                "Direct contributions toward qualified Indigenous specialists"
+              ],
+              "quote": "The author requests only an assessment of the relevance of the subject, any technical comments, and guidance toward competent specialists.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "no clear position",
+              "asks": [
+                "Review the heritage risk of losing physically irreplaceable original documents",
+                "Identify existing Canadian preservation mechanisms for originals and potential gaps",
+                "Direct contributions toward qualified Indigenous archivists, lawyers, librarians, and specialists"
+              ],
+              "quote": "If within the Committee’s purview and agenda, the author requests only an assessment of the relevance of the subject, any technical comments, and guidance toward competent specialists.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Animal Justice",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348456/br-external/AnimalJustice-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We therefore recommend adding animal torture content to the bill’s definition of harmful content.",
+          "asks": [
+            "Add animal torture content to the definition of harmful content",
+            "Require removal of animal torture content within 24 hours",
+            "Preserve removed animal torture content as evidence"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add animal torture content to the definition of harmful content",
+                "Require removal of animal torture content within 24 hours",
+                "Preserve removed animal torture content as evidence"
+              ],
+              "quote": "We therefore recommend adding animal torture content to the bill’s definition of harmful content.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add animal torture content to the definition of harmful content",
+                "Require removal of animal torture content within 24 hours",
+                "Preserve removed animal torture content and related data as evidence"
+              ],
+              "quote": "We therefore recommend adding animal torture content to the bill’s definition of harmful content.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-04",
+          "checkedAt": "2026-12-05"
+        },
         {
           "name": "Centre for International Governance Innovation",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356088/br-external/CentreForInternationalGovernanceInnovation-e.pdf",
@@ -1365,7 +2209,7 @@
               "stance": "supports with amendments",
               "asks": [
                 "Protect children through a statutory children's design code rather than a blanket under-16 account ban",
-                "Prohibit over-removal of lawful expression and provide fair process and exclusions for legitimate commentary",
+                "Prohibit over-removal of lawful expression and provide fair process and protections for legitimate commentary",
                 "Establish strict privacy safeguards for age assurance and require parliamentary scrutiny for key regulations"
               ],
               "quote": "We ask the Committee to amend the bill so that children are protected through precise, designbased duties rather than through broad content categories, a blanket account ban for those under 16, and population-wide age checks whose key details are left to future regulations.",
@@ -1373,7 +2217,7 @@
             }
           ],
           "date": "2026-12-01",
-          "checkedAt": "2026-12-04"
+          "checkedAt": "2026-12-05"
         },
         {
           "name": "Issues of Ontario",
@@ -1710,6 +2554,82 @@
           ],
           "date": "2026-11-12",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "name": "Collectif Vital",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327442/br-external/CollectifVital-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Collectif Vital welcomes this initiative and proposes recommendations to strengthen its scope, in the interest of the health and safety of young people.",
+          "asks": [
+            "Limit exposure to addictive feeds",
+            "Regulate marketing of low‑nutritional foods to children",
+            "Create trusted flaggers status"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Limit exposure to addictive feeds",
+                "Regulate marketing of low‑nutritional foods to children",
+                "Create trusted flaggers status"
+              ],
+              "quote": "Collectif Vital welcomes this initiative and proposes recommendations to strengthen its scope, in the interest of the health and safety of young people.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Limit exposure to addictive feeds and regulate marketing of low-nutrition foods and beverages to children",
+                "Create a 'trusted flaggers' status for priority reporting and post prevention messages on social media",
+                "Leverage international experience on minimum age requirements and establish federal-provincial collaboration mechanisms"
+              ],
+              "quote": "Collectif Vital welcomes this initiative and proposes recommendations to strengthen its scope, in the interest of the health and safety of young people.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-12",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Charter Advocates Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327369/br-external/CharterAdvocatesCanada-e.pdf",
+          "status": "agreed",
+          "stance": "opposes",
+          "quote": "The proposal to regulate the internet, subjecting everything to the supervision of a government appointed commission, strikes at the heart of Charter freedoms.",
+          "asks": [
+            "Restrict regulation to defined criminal content",
+            "Eliminate secret hearings and vague definitions",
+            "Rely on Criminal Code enforcement instead of new commission"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "opposes",
+              "asks": [
+                "Restrict regulation to defined criminal content",
+                "Eliminate secret hearings and vague definitions",
+                "Rely on Criminal Code enforcement instead of new commission"
+              ],
+              "quote": "The proposal to regulate the internet, subjecting everything to the supervision of a government appointed commission, strikes at the heart of Charter freedoms.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "opposes",
+              "asks": [
+                "Rely on existing Criminal Code provisions, amended as required, to prevent access to dangerous online materials",
+                "Alternatively, restrict only specific illegal content directly and eliminate vague terms and Digital Safety Plans",
+                "Eliminate government-sanctioned youth social media, secret hearings, age estimation, and undefined terms"
+              ],
+              "quote": "The proposal to regulate the internet, subjecting everything to the supervision of a government appointed commission, strikes at the heart of Charter freedoms.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-12",
+          "checkedAt": "2026-12-05"
         }
       ]
     },
@@ -1769,6 +2689,27 @@
       "lopSummaryUrl": "https://loppublicservices.parl.ca/PublicWebsiteProxy/Publication/GoToLS?billNumber=S-209&lang=en_CA&parlSession=451",
       "activity": {
         "meetings": [
+          {
+            "date": "2026-12-03",
+            "chamber": "House",
+            "committee": "HUMA",
+            "number": "60",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-60/notice",
+            "witnesses": {
+              "orgs": [
+                "Internet Sense First",
+                "Raise the Age Canada",
+                "Children First Canada",
+                "National Council of Women of Canada"
+              ],
+              "people": [
+                "Cassandra Harvey, Victim's Advocate, Diamond and Diamond Lawyers"
+              ],
+              "appearing": []
+            },
+            "study": "13666586",
+            "amendments": []
+          },
           {
             "date": "2026-12-01",
             "chamber": "House",
@@ -2355,7 +3296,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-05"
         }
       ],
       "positions": [
@@ -20637,6 +21578,20 @@
       },
       "mentions": [
         {
+          "chamber": "House",
+          "sitting": "179",
+          "date": "2026-12-04",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-179/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Gabriel Ste-Marie (BQ)",
+            "Gabriel Ste-Marie"
+          ],
+          "contexts": [
+            "Government Orders: Strengthening Canada's Defence Sector Act"
+          ]
+        },
+        {
           "chamber": "Senate",
           "sitting": "110",
           "date": "2026-12-03",
@@ -22737,6 +23692,70 @@
         }
       ],
       "positions": [
+        {
+          "name": "Canadian Medical Association",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314486/br-external/CanadianMedicalAssociation-e.pdf",
+          "status": "split",
+          "stance": "",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Restrict sports betting advertising targeting youth",
+                "Create national monitoring framework for gambling harms",
+                "Establish national standards for prevention and treatment of gambling-related harms"
+              ],
+              "quote": "While Bill S-211 is a first step towards protecting Canadians from the harms associated with gambling and betting, further steps should be taken, including:",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Restricting sports betting advertising, particularly content targeting youth",
+                "Developing a national framework for monitoring gambling harms and supporting research",
+                "Establishing national standards for prevention, diagnosis, and treatment of gambling-related harms"
+              ],
+              "quote": "The Canadian Medical Association (CMA) is pleased to provide this submission to the House of Commons Standing Committee on Heritage in support of Bill S-211, An Act respecting a national framework on sports betting advertising.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-11-04",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "name": "Canadian Society of Addiction Medicine",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14302842/br-external/CanadianSocietyOfAddictionMedicine-e.pdf",
+          "status": "quote-unverified",
+          "stance": "supports",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports",
+              "asks": [
+                "Restrict sports betting advertising for youth and limit adult exposure",
+                "Extend regulations to online casino and cross‑promotional advertising",
+                "Involve clinicians and lived‑experience experts in implementation and monitor outcomes"
+              ],
+              "quote": "The Canadian Society of Addiction Medicine–Société médicale canadienne sur l’addiction (CSAM–SMCA) strongly supports the advancement passing of Bill S-211 and the timely implementation of meaningful restrictions on gambling sports betting advertising.",
+              "quoteOk": "close"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Reduce promotional exposure for adults and eliminate it for youth",
+                "Address the broader online gambling environment, including online casino advertising and cross-promotion",
+                "Include clinical care and lived experience in implementation alongside publishing health measures and progress"
+              ],
+              "quote": "The Canadian Society of Addiction Medicine–Société médicale canadienne sur l’addiction (CSAM– SMCA) strongly supports the advancement passing of Bill S-211 and the timely implementation of meaningful restrictions on gambling sports betting advertising.",
+              "quoteOk": "close"
+            }
+          ],
+          "date": "2026-11-04",
+          "checkedAt": "2026-12-05"
+        },
         {
           "name": "Reset Counselling",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14286746/br-external/RESETCounselling-e.pdf",
@@ -26399,7 +27418,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 178,
+    "houseSitting": 179,
     "senateSitting": 110
   }
 }
