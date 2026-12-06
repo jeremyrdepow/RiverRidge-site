@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T18:54:10.827Z",
+  "checkedAt": "2026-12-06T18:45:16.966Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -1295,7 +1295,7 @@
               ]
             }
           ],
-          "checked": "2026-12-05"
+          "checked": "2026-12-06"
         }
       ],
       "positions": [
@@ -2202,22 +2202,40 @@
         {
           "name": "Canadian Hellenic Congress",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14366332/br-external/CanadianHellenicCongress-e.pdf",
-          "status": "incomplete",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We ask the Committee to amend the bill so that children are protected through precise, designbased duties rather than through broad content categories, a blanket account ban for those under 16, and population-wide age checks whose key details are left to future regulations.",
+          "asks": [
+            "Precise, design-based duties",
+            "Fair process for users",
+            "Statutory children’s design code"
+          ],
           "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Precise, design-based duties",
+                "Fair process for users",
+                "Statutory children’s design code"
+              ],
+              "quote": "We especially support the bill’s 24-hour removal duty for child sexual abuse material and non-consensual intimate images, and its crisis-intervention duties for AI chatbots.",
+              "quoteOk": "exact"
+            },
             {
               "model": "Google",
               "stance": "supports with amendments",
               "asks": [
-                "Protect children through a statutory children's design code rather than a blanket under-16 account ban",
-                "Prohibit over-removal of lawful expression and provide fair process and protections for legitimate commentary",
-                "Establish strict privacy safeguards for age assurance and require parliamentary scrutiny for key regulations"
+                "Protect children through a statutory children's design code and privacy-preserving age-assurance safeguards",
+                "Prohibit over-removal, protect legitimate commentary, and extend fair process to users",
+                "Require parliamentary scrutiny, statutory criteria, a sunset clause, and a parliamentary review"
               ],
               "quote": "We ask the Committee to amend the bill so that children are protected through precise, designbased duties rather than through broad content categories, a blanket account ban for those under 16, and population-wide age checks whose key details are left to future regulations.",
               "quoteOk": "exact"
             }
           ],
           "date": "2026-12-01",
-          "checkedAt": "2026-12-05"
+          "checkedAt": "2026-12-06"
         },
         {
           "name": "Issues of Ontario",
@@ -3296,7 +3314,7 @@
               ]
             }
           ],
-          "checked": "2026-12-05"
+          "checked": "2026-12-06"
         }
       ],
       "positions": [
