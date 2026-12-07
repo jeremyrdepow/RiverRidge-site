@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T18:45:16.966Z",
+  "checkedAt": "2026-12-07T23:51:21.660Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -634,6 +634,12 @@
           "id": "13668976",
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
           "briefs": [
+            {
+              "name": "Gilbert, Genevieve",
+              "individual": true,
+              "date": "2026-12-07",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14419924/br-external/GilbertGenevieve-e.pdf"
+            },
             {
               "name": "Noël, Louis-Philippe",
               "individual": true,
@@ -1295,7 +1301,7 @@
               ]
             }
           ],
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         }
       ],
       "positions": [
@@ -3127,6 +3133,24 @@
           "url": "https://www.ourcommons.ca/Committees/en/HUMA/StudyActivity?studyActivityId=13666586",
           "briefs": [
             {
+              "name": "National Council of Women of Canada",
+              "individual": false,
+              "date": "2026-12-07",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14414784/br-external/NationalCouncilOfWomenOfCanada-e.pdf"
+            },
+            {
+              "name": "Internet Sense First",
+              "individual": false,
+              "date": "2026-12-07",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14414783/br-external/InternetSenseFirst-e.pdf"
+            },
+            {
+              "name": "Brown, Nancy",
+              "individual": true,
+              "date": "2026-12-07",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14418611/br-external/BrownNancy-e.pdf"
+            },
+            {
               "name": "Bridge2Future",
               "individual": false,
               "date": "2026-12-01",
@@ -3314,10 +3338,86 @@
               ]
             }
           ],
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         }
       ],
       "positions": [
+        {
+          "name": "National Council of Women of Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14414784/br-external/NationalCouncilOfWomenOfCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports",
+          "quote": "NCWC fully supports Bill S-209 and recommends that the Committee report it without delay and support its effective implementation.",
+          "asks": [
+            "Advance S-209 swiftly without diluting safeguards",
+            "Fund enforcement and set independently assessed technical standards",
+            "Ensure Bill C-34 complements, not replaces, S-209"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports",
+              "asks": [
+                "Advance S-209 swiftly without diluting safeguards",
+                "Fund enforcement and set independently assessed technical standards",
+                "Ensure Bill C-34 complements, not replaces, S-209"
+              ],
+              "quote": "NCWC fully supports Bill S-209 and recommends that the Committee report it without delay and support its effective implementation.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Advance S-209 without diluting its safeguards",
+                "Call on the Government to fund enforcement, set technical standards, and publish compliance results",
+                "Ensure C-34 reinforces, rather than replaces or weakens, S-209’s targeted protections"
+              ],
+              "quote": "NCWC fully supports Bill S-209 and recommends that the Committee report it without delay and support its effective implementation.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-07",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "name": "Internet Sense First",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14414783/br-external/InternetSenseFirst-e.pdf",
+          "status": "agreed",
+          "stance": "supports",
+          "quote": "I support Bill S-209 as an important measure to reduce the exposure of children to commercially available pornography.",
+          "asks": [
+            "privacy-protective age-assurance safeguards",
+            "ongoing evaluation of safeguards",
+            "complementary education and Digital Supervision"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports",
+              "asks": [
+                "privacy-protective age-assurance safeguards",
+                "ongoing evaluation of safeguards",
+                "complementary education and Digital Supervision"
+              ],
+              "quote": "I support Bill S-209 as an important measure to reduce the exposure of children to commercially available pornography.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Effective, privacy-protective age-assurance safeguards for commercially available pornography",
+                "Ongoing evaluation of safeguards, including circumvention and emerging technologies",
+                "Complementary education and coordination with existing child exploitation laws"
+              ],
+              "quote": "I support Bill S-209 as an important measure to reduce the exposure of children to commercially available pornography.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-07",
+          "checkedAt": "2026-12-07"
+        },
         {
           "name": "Bridge2Future",
           "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14380456/br-external/Bridge2Future-e.pdf",
