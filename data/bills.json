@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T23:51:21.660Z",
+  "checkedAt": "2026-12-08T22:01:00.668Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -634,6 +634,102 @@
           "id": "13668976",
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
           "briefs": [
+            {
+              "name": "Tribela GmbH",
+              "individual": false,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415819/br-external/TribelaGmbH-e.pdf"
+            },
+            {
+              "name": "Wick-Puzic, Catherine",
+              "individual": true,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415497/br-external/WickPuzicCatherine-e.pdf"
+            },
+            {
+              "name": "Shapiro, Matthew",
+              "individual": true,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415400/br-external/ShapiroMatthew-e.pdf"
+            },
+            {
+              "name": "Lawless, Sarah",
+              "individual": true,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14413952/br-external/LawlessSarah-067-261203-039-e.pdf"
+            },
+            {
+              "name": "Smith, Nathaniel",
+              "individual": true,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415422/br-external/SmithNathaniel-e.pdf"
+            },
+            {
+              "name": "Humane World for Animals Canada",
+              "individual": false,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410032/br-external/HumaneWorldForAnimalsCanada-e.pdf"
+            },
+            {
+              "name": "Age Verification Providers Association",
+              "individual": false,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314105/br-external/AgeVerificationProvidersAssociation-e.pdf"
+            },
+            {
+              "name": "Association for Reformed Political Action Canada",
+              "individual": false,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14413929/br-external/AssociationForReformedPoliticalAction-e.pdf"
+            },
+            {
+              "name": "Daughter Project Canada",
+              "individual": false,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327372/br-external/DaughterProjectCanada-e.pdf"
+            },
+            {
+              "name": "OneChild",
+              "individual": false,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415514/br-external/OneChild-e.pdf"
+            },
+            {
+              "name": "Institute of Internal Auditors",
+              "individual": false,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356133/br-external/TheInstituteOfInternalAuditors-e.pdf"
+            },
+            {
+              "name": "ZARDOZ",
+              "individual": false,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410486/br-external/ZARDOZ-e.pdf"
+            },
+            {
+              "name": "People Over Platforms Worldwide",
+              "individual": false,
+              "date": "2026-12-07",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14413985/br-external/PeopleOverPlatformsWorldwide-e.pdf"
+            },
+            {
+              "name": "Humane Canada",
+              "individual": false,
+              "date": "2026-12-07",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14322797/br-external/HumaneCanada-067-261106-016-e.pdf"
+            },
+            {
+              "name": "Dooley Thiffault, Mary",
+              "individual": true,
+              "date": "2026-12-07",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415753/br-external/DooleyThiffaultMary-e.pdf"
+            },
+            {
+              "name": "Canadian Anti-Monopoly Project",
+              "individual": false,
+              "date": "2026-12-07",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327343/br-external/CanadianAnti-MonopolyProject-e.pdf"
+            },
             {
               "name": "Gilbert, Genevieve",
               "individual": true,
@@ -1301,10 +1397,404 @@
               ]
             }
           ],
-          "checked": "2026-12-07"
+          "checked": "2026-12-08"
         }
       ],
       "positions": [
+        {
+          "name": "Tribela GmbH",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415819/br-external/TribelaGmbH-e.pdf",
+          "status": "incomplete",
+          "readings": [
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Put exemption criteria in the Act or publish them before restrictions take effect",
+                "Base exemption criteria on objective, verifiable design features",
+                "Establish a transparent, time-limited exemption process with independent verification and international alignment"
+              ],
+              "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "Humane World for Animals Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410032/br-external/HumaneWorldForAnimalsCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Humane World for Animals Canada urges the Standing Committee on Canadian Heritage to adopt the following two-part amendment to Part 1 (Digital Safety Act) of Bill C-34.",
+          "asks": [
+            "Add extreme animal cruelty to harmful content definition",
+            "Include public interest safeguard clause",
+            "Adopt two-part amendment to Bill C-34"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add extreme animal cruelty to harmful content definition",
+                "Include public interest safeguard clause",
+                "Adopt two-part amendment to Bill C-34"
+              ],
+              "quote": "Humane World for Animals Canada urges the Standing Committee on Canadian Heritage to adopt the following two-part amendment to Part 1 (Digital Safety Act) of Bill C-34.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend Section 2(1) to include extreme animal cruelty content in the definition of \"harmful content\"",
+                "Add a Public Interest Safeguard Clause protecting journalism, advocacy, education, veterinary science, and law enforceme",
+                "Ensure the safeguard clause protects lawful activities and Aboriginal or treaty rights"
+              ],
+              "quote": "Humane World for Animals Canada urges the Standing Committee on Canadian Heritage to adopt the following two-part amendment to Part 1 (Digital Safety Act) of Bill C-34.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "Age Verification Providers Association",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314105/br-external/AgeVerificationProvidersAssociation-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We propose four targeted amendments so that the Act permits technical detail to be set in regulations and Commission guidelines, which can keep pace with technology.",
+          "asks": [
+            "Include age inference in the definition of age assurance",
+            "Permit retention of the age result for privacy‑preserving reuse",
+            "Require independent certification of all age assurance systems"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Include age inference in the definition of age assurance",
+                "Permit retention of the age result for privacy‑preserving reuse",
+                "Require independent certification of all age assurance systems"
+              ],
+              "quote": "We propose four targeted amendments so that the Act permits technical detail to be set in regulations and Commission guidelines, which can keep pace with technology.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Include age inference alongside age verification and age estimation in the Act",
+                "Clarify data destruction duties to permit retaining age results, reusable credentials, and audit records",
+                "Require regular independent certification of all in-house and third-party age assurance systems"
+              ],
+              "quote": "We propose four targeted amendments so that the Act permits technical detail to be set in regulations and Commission guidelines, which can keep pace with technology.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "Association for Reformed Political Action Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14413929/br-external/AssociationForReformedPoliticalAction-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "While ARPA Canada supports elements of Bill C-34 in principle, we cannot support it as a whole.",
+          "asks": [
+            "Define regulated services that provide access to pornographic content",
+            "Remove the categories \"content used to bully a child\" and \"content that foments hatred\"",
+            "Require the Minister to submit proposed regulations to Parliament for scrutiny"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Define regulated services that provide access to pornographic content",
+                "Remove the categories \"content used to bully a child\" and \"content that foments hatred\"",
+                "Require the Minister to submit proposed regulations to Parliament for scrutiny"
+              ],
+              "quote": "While ARPA Canada supports elements of Bill C-34 in principle, we cannot support it as a whole.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Clarify that any non-excluded service providing access to pornographic content is a regulated service",
+                "Remove 'content used to bully a child' and 'content that foments hatred' from the definition of harmful content",
+                "Require the Minister to lay proposed regulations before each House of Parliament at least 30 sitting days before adoptio"
+              ],
+              "quote": "While ARPA Canada supports elements of Bill C-34 in principle, we cannot support it as a whole.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "Daughter Project Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327372/br-external/DaughterProjectCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Daughter Project Canada supports Bill C-34 and urges the Committee to keep the social media minimum age of 16.",
+          "asks": [
+            "Include harmful design in the Duty to Protect Children",
+            "Maintain minimum age of 16 for social media",
+            "Establish strict exemption standards"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Include harmful design in the Duty to Protect Children",
+                "Maintain minimum age of 16 for social media",
+                "Establish strict exemption standards"
+              ],
+              "quote": "Daughter Project Canada supports Bill C-34 and urges the Committee to keep the social media minimum age of 16.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Bring harmful design under the Duty to Protect Children",
+                "Keep the social media minimum age of 16",
+                "Set a clear, high baseline for exemptions from the minimum age"
+              ],
+              "quote": "Daughter Project Canada supports Bill C-34 and urges the Committee to keep the social media minimum age of 16.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "OneChild",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415514/br-external/OneChild-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Ultimately, these recommendations can strengthen current legislation and ensure it is sufficiently comprehensive so that, if passed, Bill C-34, the Safe Social Media Act, can effectively protect youth under 16 from harmful content online.",
+          "asks": [
+            "Create a Youth Advisory Council for the Commission",
+            "Broaden pornography definition to include explicit written material",
+            "Strengthen content moderation and regulated service definitions for comment sections"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Create a Youth Advisory Council for the Commission",
+                "Broaden pornography definition to include explicit written material",
+                "Strengthen content moderation and regulated service definitions for comment sections"
+              ],
+              "quote": "After reviewing the Safe Social Media Act, we, youth from all walks of life, have agreed that this legislation can be beneficial for youth all across Canada.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish a Youth Advisory Council to the proposed Digital Safety Commission",
+                "Expand the definition of pornographic content to include sexually explicit written materials",
+                "Expand content moderation to comment sections and strengthen the definition of a 'regulated service'"
+              ],
+              "quote": "Ultimately, these recommendations can strengthen current legislation and ensure it is sufficiently comprehensive so that, if passed, Bill C-34, the Safe Social Media Act, can effectively protect youth under 16 from harmful content online.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "Institute of Internal Auditors",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356133/br-external/TheInstituteOfInternalAuditors-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "The IIA believes that requiring operators of regulated services to maintain an internal audit function would strengthen the Bill’s transparency and accountability architecture.",
+          "asks": [
+            "Maintain internal audit function reporting to board",
+            "Define internal audit in statute",
+            "Require internal audit assessment of digital safety plan"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Maintain internal audit function reporting to board",
+                "Define internal audit in statute",
+                "Require internal audit assessment of digital safety plan"
+              ],
+              "quote": "The IIA believes that requiring operators of regulated services to maintain an internal audit function would strengthen the Bill’s transparency and accountability architecture.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require every regulated service operator to maintain an internal audit function reporting to its board",
+                "Add a statutory definition of 'internal audit' to subsection 2(1) of the proposed Digital Safety Act",
+                "Require the internal audit function to periodically assess the reliability and effectiveness of digital safety plans"
+              ],
+              "quote": "Accordingly, The IIA respectfully recommends that the Standing Committee on Canadian Heritage consider the following proposed amendments to strengthen Bill C-34:",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "ZARDOZ",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410486/br-external/ZARDOZ-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We support section 27 and its test in subsection 27(2): a check must be effective, use personal information only for the check, destroy it once completed, and protect it until then.",
+          "asks": [
+            "Process personal info only in Canada under Canadian jurisdiction",
+            "Require independent testing with published accuracy rates",
+            "Provide alternative age verification for those without ID"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Process personal info only in Canada under Canadian jurisdiction",
+                "Require independent testing with published accuracy rates",
+                "Provide alternative age verification for those without ID"
+              ],
+              "quote": "We support section 27 and its test in subsection 27(2): a check must be effective, use personal information only for the check, destroy it once completed, and protect it until then.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Keep age-check personal information entirely within Canada and under Canadian jurisdiction",
+                "Require independent annual effectiveness testing and immediate data destruction upon decision",
+                "Provide alternative verification routes without mandatory government ID or smartphones"
+              ],
+              "quote": "We build age checks, and ask for six changes to the Digital Safety Act.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "People Over Platforms Worldwide",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14413985/br-external/PeopleOverPlatformsWorldwide-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We ask the Standing Committee on Canadian Heritage to build on sections 40 and 42 of the proposed Digital Safety Act and add three safeguards for account suspensions and terminations affecting people in Canada.",
+          "asks": [
+            "Accessible appeals without login",
+            "Timely human review with evidence",
+            "Public reporting on account restoration"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Accessible appeals without login",
+                "Timely human review with evidence",
+                "Public reporting on account restoration"
+              ],
+              "quote": "We ask the Standing Committee on Canadian Heritage to build on sections 40 and 42 of the proposed Digital Safety Act and add three safeguards for account suspensions and terminations affecting people in Canada.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Make help and appeals available without a login after lockout",
+                "Require timely, evidence-based human review within enforceable deadlines",
+                "Require public reporting on appeal outcomes and restored accounts"
+              ],
+              "quote": "We ask the Standing Committee on Canadian Heritage to build on sections 40 and 42 of the proposed Digital Safety Act and add three safeguards for account suspensions and terminations affecting people in Canada.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "Humane Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14322797/br-external/HumaneCanada-067-261106-016-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Humane Canada recommends that Bill C-34 be amended at committee to explicitly include animal torture and abuse content under the definition of harmful content in Interpretation and Application: Definitions.",
+          "asks": [
+            "Add animal torture and abuse content to harmful content definition",
+            "Include explicit definition of animal torture and abuse content",
+            "Maintain legitimate purpose exclusion"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add animal torture and abuse content to harmful content definition",
+                "Include explicit definition of animal torture and abuse content",
+                "Maintain legitimate purpose exclusion"
+              ],
+              "quote": "Humane Canada recommends that Bill C-34 be amended at committee to explicitly include animal torture and abuse content under the definition of harmful content in Interpretation and Application: Definitions.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Explicitly include animal torture and abuse content under the definition of harmful content",
+                "Define animal torture and abuse content in the Act",
+                "Include an exclusion for animal torture and abuse content communicated for a legitimate purpose"
+              ],
+              "quote": "Humane Canada urges the Committee to amend Bill C-34 to explicitly include animal torture and abuse content in its definition of harmful content.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "Canadian Anti-Monopoly Project",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327343/br-external/CanadianAnti-MonopolyProject-e.pdf",
+          "status": "quote-unverified",
+          "stance": "supports with amendments",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add frauds and scams to the definition of harmful content",
+                "Extend synthetic content labelling to chatbot operators and model owners",
+                "Make compliance resources and technologies publicly available"
+              ],
+              "quote": "But the Act can be made stronger, and better fit to purpose by expanding protections for consumers and for competition.",
+              "quoteOk": "close"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add frauds and scams to the definition of harmful content",
+                "Ensure the Act covers advertising business models and chatbot/AI model synthetic content labelling",
+                "Make compliance resources and technologies publicly available across the market"
+              ],
+              "quote": "With the right reforms, the Safe Social Media Act could be a winning formula for protecting Canadians online.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        },
         {
           "name": "Kindex Research and Knowledge Centre",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14390483/br-external/KindexResearchAndKnowledgeCentre-e.pdf",
@@ -3338,7 +3828,7 @@
               ]
             }
           ],
-          "checked": "2026-12-07"
+          "checked": "2026-12-08"
         }
       ],
       "positions": [
@@ -4906,6 +5396,24 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "180",
+          "date": "2026-12-07",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-180/hansard",
+          "speeches": 5,
+          "speakers": [
+            "Hon. Kevin Lamoureux (Lib.)",
+            "Rhéal Éloi Fortin",
+            "Hon. Pierre Poilievre (CPC)",
+            "Hon. Ruby Sahota (Lib.)",
+            "Jacques Ramsay (Lib.)"
+          ],
+          "contexts": [
+            "Private Members' Business: Georgina's Law",
+            "Oral Questions: Justice"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "178",
@@ -14613,6 +15121,19 @@
       "mentions": [
         {
           "chamber": "House",
+          "sitting": "180",
+          "date": "2026-12-07",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-180/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Ruby Sahota (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Justice"
+          ]
+        },
+        {
+          "chamber": "House",
           "sitting": "178",
           "date": "2026-12-03",
           "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/hansard",
@@ -21697,6 +22218,23 @@
       "mentions": [
         {
           "chamber": "House",
+          "sitting": "180",
+          "date": "2026-12-07",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-180/hansard",
+          "speeches": 5,
+          "speakers": [
+            "Christine Normandin (BQ)",
+            "Hon. Stephen Fuhr",
+            "Scott Anderson (CPC)",
+            "Xavier Barsalou-Duval (BQ)",
+            "Xavier Barsalou-Duval"
+          ],
+          "contexts": [
+            "Government Orders: Strengthening Canada's Defence Sector Act"
+          ]
+        },
+        {
+          "chamber": "House",
           "sitting": "179",
           "date": "2026-12-04",
           "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-179/hansard",
@@ -27536,7 +28074,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 179,
+    "houseSitting": 180,
     "senateSitting": 110
   }
 }
