@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T22:01:00.668Z",
+  "checkedAt": "2026-12-10T00:58:08.208Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -269,6 +269,34 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "181",
+          "date": "2026-12-08",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard",
+          "speeches": 4,
+          "speakers": [
+            "Gabriel Hardy (CPC)",
+            "Hon. Nathalie Provost (Lib.)",
+            "Hon. Marc Miller (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Public Safety"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "111",
+          "date": "2026-12-08",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Chantal Petitclerc"
+          ],
+          "contexts": [
+            "Need for Safe and Productive Development and Use of Artificial Intelligence"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "109",
@@ -634,6 +662,12 @@
           "id": "13668976",
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
           "briefs": [
+            {
+              "name": "Office of the Information and Privacy Commissioner of Ontario",
+              "individual": false,
+              "date": "2026-12-08",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14422604/br-external/OfficesOfTheInformationAndPrivacyCommissionersOfCan-e.pdf"
+            },
             {
               "name": "Tribela GmbH",
               "individual": false,
@@ -1161,6 +1195,8 @@
             {
               "name": "As an individual",
               "people": [
+                "Cécile Rousseau",
+                "Darren Laur",
                 "Arturo Bejar",
                 "Baroness Beeban Kidron",
                 "Alexandre Hudon",
@@ -1181,12 +1217,59 @@
                 "Laurence Grondin-Robillard"
               ],
               "meetings": [
+                "59",
                 "58",
                 "57",
                 "56",
                 "55",
                 "54",
                 "53"
+              ]
+            },
+            {
+              "name": "Home School Legal Defence Association",
+              "people": [
+                "Peter Stock"
+              ],
+              "meetings": [
+                "59"
+              ]
+            },
+            {
+              "name": "Offices of the Information and Privacy Commissioners of Canada",
+              "people": [
+                "Marc Chénier",
+                "Philippe Dufresne"
+              ],
+              "meetings": [
+                "59"
+              ]
+            },
+            {
+              "name": "The Anxious Generation Movement",
+              "people": [
+                "Ravi Lyer"
+              ],
+              "meetings": [
+                "59"
+              ]
+            },
+            {
+              "name": "Electronic Frontiers Australia Inc.",
+              "people": [
+                "John Pane"
+              ],
+              "meetings": [
+                "59"
+              ]
+            },
+            {
+              "name": "Office of the eSafety Commissioner, Australia",
+              "people": [
+                "Julie Inman Grant"
+              ],
+              "meetings": [
+                "59"
               ]
             },
             {
@@ -1397,30 +1480,10 @@
               ]
             }
           ],
-          "checked": "2026-12-08"
+          "checked": "2026-12-09"
         }
       ],
       "positions": [
-        {
-          "name": "Tribela GmbH",
-          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415819/br-external/TribelaGmbH-e.pdf",
-          "status": "incomplete",
-          "readings": [
-            {
-              "model": "Google",
-              "stance": "supports with amendments",
-              "asks": [
-                "Put exemption criteria in the Act or publish them before restrictions take effect",
-                "Base exemption criteria on objective, verifiable design features",
-                "Establish a transparent, time-limited exemption process with independent verification and international alignment"
-              ],
-              "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
-              "quoteOk": "exact"
-            }
-          ],
-          "date": "2026-12-08",
-          "checkedAt": "2026-12-08"
-        },
         {
           "name": "Humane World for Animals Canada",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410032/br-external/HumaneWorldForAnimalsCanada-e.pdf",
@@ -1686,6 +1749,82 @@
           ],
           "date": "2026-12-08",
           "checkedAt": "2026-12-08"
+        },
+        {
+          "name": "Office of the Information and Privacy Commissioner of Ontario",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14422604/br-external/OfficesOfTheInformationAndPrivacyCommissionersOfCan-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "In that spirit, I would make the following recommendations in order to achieve the protection of children online while safeguarding Canadians’ privacy rights.",
+          "asks": [
+            "Adopt safeguards from Bill S-209 for age verification",
+            "Amend definition of intimate content to focus on consent",
+            "Require digital safety plans to include consent measures"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Adopt safeguards from Bill S-209 for age verification",
+                "Amend definition of intimate content to focus on consent",
+                "Require digital safety plans to include consent measures"
+              ],
+              "quote": "I welcome Bill C-34, and its focus on the protection of children, which aligns with my Office’s strategic priority of championing children’s privacy rights.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Strengthen privacy safeguards for age verification and age estimation",
+                "Amend definition of non-consensual intimate content to focus on consent to subsequent communication",
+                "Require digital safety plans to describe measures for obtaining direct, express consent before communicating intimate co"
+              ],
+              "quote": "In that spirit, I would make the following recommendations in order to achieve the protection of children online while safeguarding Canadians’ privacy rights.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "name": "Tribela GmbH",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415819/br-external/TribelaGmbH-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
+          "asks": [
+            "Define clear, objective exemption criteria in the Act",
+            "Base criteria on objective design features",
+            "Delay restriction until exemption route is operational"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Define clear, objective exemption criteria in the Act",
+                "Base criteria on objective design features",
+                "Delay restriction until exemption route is operational"
+              ],
+              "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish exemption criteria in the Act or before account restrictions take effect",
+                "Base exemption criteria on objective, verifiable design features",
+                "Require a transparent, time-limited exemption process with independent verification"
+              ],
+              "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-09"
         },
         {
           "name": "People Over Platforms Worldwide",
@@ -3204,6 +3343,26 @@
       "activity": {
         "meetings": [
           {
+            "date": "2026-12-08",
+            "chamber": "House",
+            "committee": "HUMA",
+            "number": "61",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-61/notice",
+            "witnesses": {
+              "orgs": [
+                "First Call Child and Youth Advocacy Society",
+                "MediaSmarts",
+                "Department of Employment and Social Development"
+              ],
+              "people": [],
+              "appearing": [
+                "Hon. Patty Hajdu, P.C., M.P., Minister of Jobs and Families"
+              ]
+            },
+            "study": "13666586",
+            "amendments": []
+          },
+          {
             "date": "2026-12-03",
             "chamber": "House",
             "committee": "HUMA",
@@ -3673,6 +3832,25 @@
           ],
           "witnesses": [
             {
+              "name": "MediaSmarts",
+              "people": [
+                "Kathryn Ann Hill",
+                "Matthew Johnson"
+              ],
+              "meetings": [
+                "61"
+              ]
+            },
+            {
+              "name": "First Call Child and Youth Advocacy Society",
+              "people": [
+                "Adrienne Montani"
+              ],
+              "meetings": [
+                "61"
+              ]
+            },
+            {
               "name": "As an individual",
               "people": [
                 "Cassandra Harvey",
@@ -3828,7 +4006,7 @@
               ]
             }
           ],
-          "checked": "2026-12-08"
+          "checked": "2026-12-09"
         }
       ],
       "positions": [
@@ -5396,6 +5574,56 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "181",
+          "date": "2026-12-08",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard",
+          "speeches": 31,
+          "speakers": [
+            "Michael Guglielmin",
+            "Hon. Ruby Sahota (Lib.)",
+            "Rhéal Éloi Fortin",
+            "Marc Dalton (CPC)",
+            "Rhonda Kirkland (CPC)",
+            "Hon. Kevin Lamoureux (Lib.)",
+            "Hon. Pierre Poilievre (CPC)",
+            "Hon. Pierre Poilievre",
+            "Hon. Ruby Sahota",
+            "Andrew Lawton (CPC)",
+            "Fred Davies (CPC)",
+            "Hon. Nathalie Provost (Lib.)",
+            "Hon. Gary Anandasangaree (Lib.)",
+            "Vincent Ho (CPC)",
+            "Leslie Church (Lib.)",
+            "James Maloney (Lib.)",
+            "Frank Caputo (CPC)",
+            "Luc Berthold (CPC)",
+            "Caroline Desrochers (Lib.)",
+            "Luc Berthold",
+            "Jeff Kibble (CPC)",
+            "Jeff Kibble"
+          ],
+          "contexts": [
+            "Government Orders: Business of Supply",
+            "Oral Questions: Justice",
+            "Oral Questions: Public Safety"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "111",
+          "date": "2026-12-08",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Yonah Martin (Deputy Leader of the Opposition)",
+            "Hon. Pierre Moreau (Government Representative in the Senate)"
+          ],
+          "contexts": [
+            "Public Safety"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "180",
@@ -8987,6 +9215,34 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "181",
+          "date": "2026-12-08",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard",
+          "speeches": 3,
+          "speakers": [
+            "Hon. Kevin Lamoureux (Lib.)",
+            "Andrew Lawton"
+          ],
+          "contexts": [
+            "Government Orders: Business of Supply"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "111",
+          "date": "2026-12-08",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Yonah Martin (Deputy Leader of the Opposition)",
+            "Hon. Pierre Moreau (Government Representative in the Senate)"
+          ],
+          "contexts": [
+            "Public Safety"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "110",
@@ -15121,6 +15377,48 @@
       "mentions": [
         {
           "chamber": "House",
+          "sitting": "181",
+          "date": "2026-12-08",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard",
+          "speeches": 22,
+          "speakers": [
+            "Hon. Ruby Sahota (Lib.)",
+            "Hon. Kevin Lamoureux (Lib.)",
+            "Sima Acan (Lib.)",
+            "Andrew Lawton (CPC)",
+            "Sima Acan",
+            "Sonia Sidhu (Lib.)",
+            "Jacques Ramsay (Lib.)",
+            "Hon. Gary Anandasangaree (Lib.)",
+            "Hon. Pierre Poilievre (CPC)",
+            "Leslie Church (Lib.)",
+            "John-Paul Danko (Lib.)",
+            "Jacob Mantle (CPC)",
+            "Jacob Mantle"
+          ],
+          "contexts": [
+            "Government Orders: Business of Supply",
+            "Oral Questions: Justice",
+            "Adjournment Proceedings"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "111",
+          "date": "2026-12-08",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Pierre Moreau (Government Representative in the Senate)",
+            "An Hon. Senator"
+          ],
+          "contexts": [
+            "Public Safety",
+            "The Senate"
+          ]
+        },
+        {
+          "chamber": "House",
           "sitting": "180",
           "date": "2026-12-07",
           "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-180/hansard",
@@ -17707,6 +18005,21 @@
         "decisions": []
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "181",
+          "date": "2026-12-08",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-181/hansard",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Ruby Sahota (Lib.)",
+            "John-Paul Danko (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Justice",
+            "Government Orders: Business of Supply"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "110",
@@ -21607,10 +21920,10 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. François-Philippe Champagne",
       "sponsorTitle": "Minister of Finance and National Revenue",
-      "status": "At consideration in committee in the Senate",
+      "status": "Awaiting royal assent",
       "latestEvent": {
-        "type": "Referral to committee",
-        "date": "2026-12-02",
+        "type": "Third reading",
+        "date": "2026-12-09",
         "chamber": "Senate"
       },
       "progress": [
@@ -21619,7 +21932,7 @@
         true,
         true,
         true,
-        false,
+        true,
         false
       ],
       "royalAssent": null,
@@ -21639,7 +21952,7 @@
           "chamber": "Senate",
           "role": "study",
           "url": "https://sencanada.ca/en/committees/NFFN/45-1",
-          "current": true
+          "current": false
         },
         {
           "name": "Standing Senate Committee on National Finance",
@@ -21733,6 +22046,13 @@
       "lopSummaryUrl": "https://loppublicservices.parl.ca/PublicWebsiteProxy/Publication/GoToLS?billNumber=C-31&lang=en_CA&parlSession=451",
       "activity": {
         "meetings": [
+          {
+            "date": "2026-12-08",
+            "chamber": "Senate",
+            "committee": "NFFN",
+            "number": "71",
+            "url": "https://sencanada.ca/en/committees/NFFN/transcriptsminutes/45-1"
+          },
           {
             "date": "2026-11-17",
             "chamber": "Senate",
@@ -22057,6 +22377,20 @@
         ],
         "sittings": [
           {
+            "date": "2026-12-09",
+            "chamber": "Senate",
+            "sitting": "112",
+            "event": "Committee report presented without amendment",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/112db_2026-12-09-e"
+          },
+          {
+            "date": "2026-12-09",
+            "chamber": "Senate",
+            "sitting": "112",
+            "event": "Debate at third reading",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/112db_2026-12-09-e"
+          },
+          {
             "date": "2026-12-02",
             "chamber": "Senate",
             "sitting": "109",
@@ -22216,6 +22550,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "Senate",
+          "sitting": "111",
+          "date": "2026-12-08",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+          "speeches": 1,
+          "speakers": [
+            "An Hon. Senator"
+          ],
+          "contexts": [
+            "The Senate"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "180",
@@ -27113,17 +27460,17 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Marianne Dandurand",
       "sponsorTitle": "Member of Parliament",
-      "status": "House of Commons bill awaiting first reading in the Senate",
+      "status": "At second reading in the Senate",
       "latestEvent": {
-        "type": "Third reading",
-        "date": "2026-12-02",
-        "chamber": "House of Commons"
+        "type": "Debate at second reading",
+        "date": "2026-12-08",
+        "chamber": "Senate"
       },
       "progress": [
         true,
         true,
         true,
-        false,
+        true,
         false,
         false,
         false
@@ -27193,11 +27540,25 @@
         ],
         "sittings": [
           {
+            "date": "2026-12-08",
+            "chamber": "Senate",
+            "sitting": "111",
+            "event": "Debate at second reading",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e"
+          },
+          {
             "date": "2026-12-02",
             "chamber": "House",
             "sitting": "177",
             "event": "Third reading",
             "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-177/hansard"
+          },
+          {
+            "date": "2026-12-02",
+            "chamber": "Senate",
+            "sitting": "109",
+            "event": "First reading",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e"
           },
           {
             "date": "2026-11-27",
@@ -27590,6 +27951,21 @@
       "mentions": [
         {
           "chamber": "Senate",
+          "sitting": "111",
+          "date": "2026-12-08",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
+          "speeches": 4,
+          "speakers": [
+            "Hon. Clément Gignac",
+            "An Hon. Senator"
+          ],
+          "contexts": [
+            "Banking, Commerce and the Economy",
+            "The Senate"
+          ]
+        },
+        {
+          "chamber": "Senate",
           "sitting": "110",
           "date": "2026-12-03",
           "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
@@ -27970,6 +28346,18 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-09",
+      "number": "C-31",
+      "kind": "stage",
+      "text": "Advanced to: Awaiting royal assent"
+    },
+    {
+      "date": "2026-12-08",
+      "number": "C-268",
+      "kind": "stage",
+      "text": "Advanced to: At second reading in the Senate"
+    },
+    {
       "date": "2026-12-03",
       "number": "C-22",
       "kind": "stage",
@@ -28074,7 +28462,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 180,
-    "senateSitting": 110
+    "houseSitting": 181,
+    "senateSitting": 111
   }
 }
