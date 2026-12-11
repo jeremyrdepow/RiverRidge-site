@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T00:58:08.208Z",
+  "checkedAt": "2026-12-11T03:28:34.835Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -269,6 +269,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "182",
+          "date": "2026-12-09",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-182/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Elizabeth May (GP)"
+          ],
+          "contexts": [
+            "Routine Proceedings: Sovereignty, Cybersecurity and AI"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "181",
@@ -1480,10 +1493,86 @@
               ]
             }
           ],
-          "checked": "2026-12-09"
+          "checked": "2026-12-10"
         }
       ],
       "positions": [
+        {
+          "name": "Office of the Information and Privacy Commissioner of Ontario",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14422604/br-external/OfficesOfTheInformationAndPrivacyCommissionersOfCan-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "In that spirit, I would make the following recommendations in order to achieve the protection of children online while safeguarding Canadians’ privacy rights.",
+          "asks": [
+            "Adopt safeguards from Bill S-209 for age verification",
+            "Amend definition of intimate content to focus on consent",
+            "Require digital safety plans to include consent measures"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Adopt safeguards from Bill S-209 for age verification",
+                "Amend definition of intimate content to focus on consent",
+                "Require digital safety plans to include consent measures"
+              ],
+              "quote": "I welcome Bill C-34, and its focus on the protection of children, which aligns with my Office’s strategic priority of championing children’s privacy rights.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Strengthen privacy safeguards for age verification and age estimation",
+                "Amend definition of non-consensual intimate content to focus on consent to subsequent communication",
+                "Require digital safety plans to describe measures for obtaining direct, express consent before communicating intimate co"
+              ],
+              "quote": "In that spirit, I would make the following recommendations in order to achieve the protection of children online while safeguarding Canadians’ privacy rights.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "name": "Tribela GmbH",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415819/br-external/TribelaGmbH-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
+          "asks": [
+            "Define clear, objective exemption criteria in the Act",
+            "Base criteria on objective design features",
+            "Delay restriction until exemption route is operational"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Define clear, objective exemption criteria in the Act",
+                "Base criteria on objective design features",
+                "Delay restriction until exemption route is operational"
+              ],
+              "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish exemption criteria in the Act or before account restrictions take effect",
+                "Base exemption criteria on objective, verifiable design features",
+                "Require a transparent, time-limited exemption process with independent verification"
+              ],
+              "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-09"
+        },
         {
           "name": "Humane World for Animals Canada",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410032/br-external/HumaneWorldForAnimalsCanada-e.pdf",
@@ -1749,82 +1838,6 @@
           ],
           "date": "2026-12-08",
           "checkedAt": "2026-12-08"
-        },
-        {
-          "name": "Office of the Information and Privacy Commissioner of Ontario",
-          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14422604/br-external/OfficesOfTheInformationAndPrivacyCommissionersOfCan-e.pdf",
-          "status": "agreed",
-          "stance": "supports with amendments",
-          "quote": "In that spirit, I would make the following recommendations in order to achieve the protection of children online while safeguarding Canadians’ privacy rights.",
-          "asks": [
-            "Adopt safeguards from Bill S-209 for age verification",
-            "Amend definition of intimate content to focus on consent",
-            "Require digital safety plans to include consent measures"
-          ],
-          "readings": [
-            {
-              "model": "Cohere",
-              "stance": "supports with amendments",
-              "asks": [
-                "Adopt safeguards from Bill S-209 for age verification",
-                "Amend definition of intimate content to focus on consent",
-                "Require digital safety plans to include consent measures"
-              ],
-              "quote": "I welcome Bill C-34, and its focus on the protection of children, which aligns with my Office’s strategic priority of championing children’s privacy rights.",
-              "quoteOk": "exact"
-            },
-            {
-              "model": "Google",
-              "stance": "supports with amendments",
-              "asks": [
-                "Strengthen privacy safeguards for age verification and age estimation",
-                "Amend definition of non-consensual intimate content to focus on consent to subsequent communication",
-                "Require digital safety plans to describe measures for obtaining direct, express consent before communicating intimate co"
-              ],
-              "quote": "In that spirit, I would make the following recommendations in order to achieve the protection of children online while safeguarding Canadians’ privacy rights.",
-              "quoteOk": "exact"
-            }
-          ],
-          "date": "2026-12-08",
-          "checkedAt": "2026-12-09"
-        },
-        {
-          "name": "Tribela GmbH",
-          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415819/br-external/TribelaGmbH-e.pdf",
-          "status": "agreed",
-          "stance": "supports with amendments",
-          "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
-          "asks": [
-            "Define clear, objective exemption criteria in the Act",
-            "Base criteria on objective design features",
-            "Delay restriction until exemption route is operational"
-          ],
-          "readings": [
-            {
-              "model": "Cohere",
-              "stance": "supports with amendments",
-              "asks": [
-                "Define clear, objective exemption criteria in the Act",
-                "Base criteria on objective design features",
-                "Delay restriction until exemption route is operational"
-              ],
-              "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
-              "quoteOk": "exact"
-            },
-            {
-              "model": "Google",
-              "stance": "supports with amendments",
-              "asks": [
-                "Establish exemption criteria in the Act or before account restrictions take effect",
-                "Base exemption criteria on objective, verifiable design features",
-                "Require a transparent, time-limited exemption process with independent verification"
-              ],
-              "quote": "Bill C-34 can do both if Parliament defines, in clear and verifiable terms, the design features a service must have to be exempt.",
-              "quoteOk": "exact"
-            }
-          ],
-          "date": "2026-12-08",
-          "checkedAt": "2026-12-09"
         },
         {
           "name": "People Over Platforms Worldwide",
@@ -3782,6 +3795,12 @@
           "url": "https://www.ourcommons.ca/Committees/en/HUMA/StudyActivity?studyActivityId=13666586",
           "briefs": [
             {
+              "name": "Kids Help Phone",
+              "individual": false,
+              "date": "2026-12-10",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14436472/br-external/KidsHelpPhone-e.pdf"
+            },
+            {
               "name": "National Council of Women of Canada",
               "individual": false,
               "date": "2026-12-07",
@@ -4006,10 +4025,48 @@
               ]
             }
           ],
-          "checked": "2026-12-09"
+          "checked": "2026-12-10"
         }
       ],
       "positions": [
+        {
+          "name": "Kids Help Phone",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14436472/br-external/KidsHelpPhone-e.pdf",
+          "status": "agreed",
+          "stance": "supports",
+          "quote": "As the Government of Canada considers measures intended to enhance online protections for young people, Kids Help Phone supports efforts to advance digital safety and reduce young people's exposure to online harms.",
+          "asks": [
+            "Coordinate government and platform efforts for digital safety",
+            "Invest in community-based organizations for downstream services and digital literacy",
+            "Prioritize prevention and long-term protection measures"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports",
+              "asks": [
+                "Coordinate government and platform efforts for digital safety",
+                "Invest in community-based organizations for downstream services and digital literacy",
+                "Prioritize prevention and long-term protection measures"
+              ],
+              "quote": "Kids Help Phone supports efforts to advance digital safety and reduce young people's exposure to online harms.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Meaningful engagement and co-design with youth on policies designed for them",
+                "Coordinated effort across government and platforms to establish safe online infrastructure",
+                "Investment in community-based organizations for downstream services, digital literacy, and well-being programs"
+              ],
+              "quote": "As the Government of Canada considers measures intended to enhance online protections for young people, Kids Help Phone supports efforts to advance digital safety and reduce young people's exposure to online harms.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-10",
+          "checkedAt": "2026-12-10"
+        },
         {
           "name": "National Council of Women of Canada",
           "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14414784/br-external/NationalCouncilOfWomenOfCanada-e.pdf",
@@ -5574,6 +5631,33 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "182",
+          "date": "2026-12-09",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-182/hansard",
+          "speeches": 3,
+          "speakers": [
+            "Hon. Pierre Poilievre (CPC)",
+            "Right Hon. Mark Carney (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Justice"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "112",
+          "date": "2026-12-09",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/112db_2026-12-09-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Pierre Moreau (Government Representative in the Senate)"
+          ],
+          "contexts": [
+            "Public Safety"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "181",
@@ -11933,10 +12017,10 @@
       "originatingChamber": "Senate",
       "sponsor": "Hon. Pierre Moreau",
       "sponsorTitle": "Senator",
-      "status": "At second reading in the House of Commons",
+      "status": "At consideration in committee in the House of Commons",
       "latestEvent": {
-        "type": "Debate at second reading",
-        "date": "2026-11-05",
+        "type": "Second reading and referral to committee",
+        "date": "2026-12-09",
         "chamber": "House of Commons"
       },
       "progress": [
@@ -11944,13 +12028,21 @@
         true,
         true,
         true,
-        false,
+        true,
         false,
         false
       ],
       "royalAssent": null,
       "statute": null,
       "committees": [
+        {
+          "name": "Standing Committee on Health",
+          "acronym": "HESA",
+          "chamber": "House of Commons",
+          "role": "study",
+          "url": "https://www.ourcommons.ca/Committees/en/HESA?parl=45&session=1",
+          "current": true
+        },
         {
           "name": "Standing Senate Committee on Social Affairs, Science and Technology",
           "acronym": "SOCI",
@@ -12014,6 +12106,13 @@
           }
         ],
         "sittings": [
+          {
+            "date": "2026-12-09",
+            "chamber": "House",
+            "sitting": "182",
+            "event": "Second reading and referral to committee",
+            "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-182/hansard"
+          },
           {
             "date": "2026-11-05",
             "chamber": "House",
@@ -12092,9 +12191,32 @@
             "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/047db_2026-02-04-e"
           }
         ],
-        "decisions": []
+        "decisions": [
+          {
+            "date": "2026-12-09",
+            "chamber": "House",
+            "motion": "2nd reading and referral to committee - HESA",
+            "result": "Agreed To",
+            "method": "On division",
+            "yeas": null,
+            "nays": null
+          }
+        ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "182",
+          "date": "2026-12-09",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-182/hansard",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Steven MacKinnon (Lib.)"
+          ],
+          "contexts": [
+            "Routine Proceedings: Business of the House"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "178",
@@ -14355,11 +14477,11 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. Gary Anandasangaree",
       "sponsorTitle": "Minister of Public Safety",
-      "status": "At consideration in the House of Commons of amendments made by the Senate",
+      "status": "At consideration in the Senate of amendments made by the House of Commons",
       "latestEvent": {
-        "type": "Message sent to the House of Commons",
-        "date": "2026-12-03",
-        "chamber": "Senate"
+        "type": "Message sent to the Senate",
+        "date": "2026-12-09",
+        "chamber": "House of Commons"
       },
       "progress": [
         true,
@@ -15375,6 +15497,39 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "House",
+          "sitting": "182",
+          "date": "2026-12-09",
+          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-182/hansard",
+          "speeches": 6,
+          "speakers": [
+            "Right Hon. Mark Carney (Lib.)",
+            "Hon. Pierre Poilievre (CPC)",
+            "Hon. Gary Anandasangaree (Lib.)",
+            "Hon. Ruby Sahota (Lib.)",
+            "Don Davies (NDP)",
+            "Hon. Steven MacKinnon (Lib.)"
+          ],
+          "contexts": [
+            "Oral Questions: Justice",
+            "Routine Proceedings: Sovereignty, Cybersecurity and AI",
+            "Routine Proceedings: Business of the House"
+          ]
+        },
+        {
+          "chamber": "Senate",
+          "sitting": "112",
+          "date": "2026-12-09",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/112db_2026-12-09-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Leo Housakos (Leader of the Opposition)"
+          ],
+          "contexts": [
+            "Budget 2025 Implementation Bill, No. 2"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "181",
@@ -19942,6 +20097,19 @@
       },
       "mentions": [
         {
+          "chamber": "Senate",
+          "sitting": "112",
+          "date": "2026-12-09",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/112db_2026-12-09-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Leo Housakos (Leader of the Opposition)"
+          ],
+          "contexts": [
+            "Budget 2025 Implementation Bill, No. 2"
+          ]
+        },
+        {
           "chamber": "House",
           "sitting": "178",
           "date": "2026-12-03",
@@ -22550,6 +22718,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "Senate",
+          "sitting": "112",
+          "date": "2026-12-09",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/112db_2026-12-09-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Leo Housakos (Leader of the Opposition)"
+          ],
+          "contexts": [
+            "Budget 2025 Implementation Bill, No. 2"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "111",
@@ -27767,10 +27948,10 @@
       "originatingChamber": "Senate",
       "sponsor": "Hon. Pierre Moreau",
       "sponsorTitle": "Senator",
-      "status": "At consideration in committee in the Senate",
+      "status": "At report stage in the Senate",
       "latestEvent": {
-        "type": "Referral to committee",
-        "date": "2026-11-18",
+        "type": "Committee report presented",
+        "date": "2026-12-10",
         "chamber": "Senate"
       },
       "progress": [
@@ -27791,7 +27972,7 @@
           "chamber": "Senate",
           "role": "study",
           "url": "https://sencanada.ca/en/committees/BANC/45-1",
-          "current": true
+          "current": false
         }
       ],
       "legisinfoUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-7",
@@ -27874,6 +28055,13 @@
       "activity": {
         "meetings": [
           {
+            "date": "2026-12-09",
+            "chamber": "Senate",
+            "committee": "BANC",
+            "number": "59",
+            "url": "https://sencanada.ca/en/committees/BANC/transcriptsminutes/45-1"
+          },
+          {
             "date": "2026-12-03",
             "chamber": "Senate",
             "committee": "BANC",
@@ -27903,6 +28091,13 @@
           }
         ],
         "sittings": [
+          {
+            "date": "2026-12-10",
+            "chamber": "Senate",
+            "sitting": "113",
+            "event": "Committee report presented with an amendment",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/113db_2026-12-10-e"
+          },
           {
             "date": "2026-11-18",
             "chamber": "Senate",
@@ -28346,6 +28541,24 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-10",
+      "number": "S-7",
+      "kind": "status",
+      "text": "Status now: At report stage in the Senate"
+    },
+    {
+      "date": "2026-12-09",
+      "number": "S-5",
+      "kind": "stage",
+      "text": "Advanced to: At consideration in committee in the House of Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "number": "C-22",
+      "kind": "status",
+      "text": "Status now: At consideration in the Senate of amendments made by the House of Commons"
+    },
+    {
       "date": "2026-12-09",
       "number": "C-31",
       "kind": "stage",
@@ -28462,7 +28675,7 @@
   ],
   "upcoming": [],
   "scan": {
-    "houseSitting": 181,
-    "senateSitting": 111
+    "houseSitting": 182,
+    "senateSitting": 112
   }
 }
