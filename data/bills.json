@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T03:28:34.835Z",
+  "checkedAt": "2026-12-12T03:25:57.749Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -675,6 +675,42 @@
           "id": "13668976",
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
           "briefs": [
+            {
+              "name": "Savoie-Perron, Alexandre",
+              "individual": true,
+              "date": "2026-12-11",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410515/br-external/SavoiePerronAlexandre-067-261203-034-e.pdf"
+            },
+            {
+              "name": "EmpowerMen",
+              "individual": false,
+              "date": "2026-12-11",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14419803/br-external/EmpowerMen-e.pdf"
+            },
+            {
+              "name": "Canadian Teachers' Federation",
+              "individual": false,
+              "date": "2026-12-11",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14396631/br-external/CanadianTeachersFederation-e.pdf"
+            },
+            {
+              "name": "Canadian Research Insights Council",
+              "individual": false,
+              "date": "2026-12-11",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393212/br-external/CanadianResearchInsightsCouncilInc-e.pdf"
+            },
+            {
+              "name": "Canadian Paediatric Society",
+              "individual": false,
+              "date": "2026-12-11",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393192/br-external/CanadianPaediatricSociety-e.pdf"
+            },
+            {
+              "name": "Canadian Anti-Hate Network",
+              "individual": false,
+              "date": "2026-12-11",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14419766/br-external/CanadianAnti-HateNetwork-e.pdf"
+            },
             {
               "name": "Office of the Information and Privacy Commissioner of Ontario",
               "individual": false,
@@ -1493,10 +1529,193 @@
               ]
             }
           ],
-          "checked": "2026-12-10"
+          "checked": "2026-12-11"
         }
       ],
       "positions": [
+        {
+          "name": "EmpowerMen",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14419803/br-external/EmpowerMen-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "EmpowerMen supports its direction, including stronger platform duties, child-protection design requirements, transparency, and regulatory oversight.",
+          "asks": [
+            "Extend child-safety duties to private messaging",
+            "Require platforms to assess grooming pathways",
+            "Establish child-safety-by-design standards"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Extend child-safety duties to private messaging",
+                "Require platforms to assess grooming pathways",
+                "Establish child-safety-by-design standards"
+              ],
+              "quote": "EmpowerMen supports its direction, including stronger platform duties, child-protection design requirements, transparency, and regulatory oversight.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Extend child-safety responsibilities to private messaging features",
+                "Require platform risk assessments to address grooming and exploitation pathways",
+                "Establish clear child-safety-by-design standards and standardized transparency"
+              ],
+              "quote": "EmpowerMen supports its direction, including stronger platform duties, child-protection design requirements, transparency, and regulatory oversight.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-11",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "name": "Canadian Teachers' Federation",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14396631/br-external/CanadianTeachersFederation-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "The Canadian Teachers’ Federation (CTF/FCE) welcomes Bill C -34 and is pleased the government is imposing duties to protect children, to act responsibly, and to be transparent on regulated services known to harm children.",
+          "asks": [
+            "Scope AI used for learning into the Act as a regulated service",
+            "Enforce pedagogically sound-by-design obligations",
+            "Protect children from cognitive and developmental harms"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Scope AI used for learning into the Act as a regulated service",
+                "Enforce pedagogically sound-by-design obligations",
+                "Protect children from cognitive and developmental harms"
+              ],
+              "quote": "The Federation, however, calls for amendments in three areas to bring AI used for learning within the scope of the Act",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Scope AI used for learning into the Act as a regulated service",
+                "Enforce pedagogically sound-by-design obligations for educational AI services",
+                "Protect children from cognitive and developmental harms"
+              ],
+              "quote": "The Canadian Teachers’ Federation (CTF/FCE) welcomes Bill C -34 and is pleased the government is imposing duties to protect children, to act responsibly, and to be transparent on regulated services known to harm children.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-11",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "name": "Canadian Research Insights Council",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393212/br-external/CanadianResearchInsightsCouncilInc-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Subject to the points below, we wish to express our general support for Bill C-34.",
+          "asks": [
+            "Add exclusion for market, social, and public opinion research in definition of online service",
+            "Exclude AI research tools from chatbot service definition",
+            "Specify research exclusions in regulations"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add exclusion for market, social, and public opinion research in definition of online service",
+                "Exclude AI research tools from chatbot service definition",
+                "Specify research exclusions in regulations"
+              ],
+              "quote": "Subject to the points below, we wish to express our general support for Bill C-34.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend subsection 2(8) to exclude market, social, or public opinion research from the definition of 'online service'",
+                "Amend subsection 2(7) or regulations to exclude AI systems used exclusively for market, social, or public opinion resear"
+              ],
+              "quote": "Subject to the points below, we wish to express our general support for Bill C-34.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-11",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "name": "Canadian Paediatric Society",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393192/br-external/CanadianPaediatricSociety-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "As such, the CPS welcomes the introduction of C-34 and urges the Standing Committee on Canadian Heritage to help advance this important bill and ensure the long-awaited passage of strong and enforceable digital safety legislation in Canada.",
+          "asks": [
+            "Regulate online gaming with user-to-user interactions",
+            "Recognize targeted advertising to children as a harmful design feature",
+            "Embed safety-by-design definition and requirements"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Regulate online gaming with user-to-user interactions",
+                "Recognize targeted advertising to children as a harmful design feature",
+                "Embed safety-by-design definition and requirements"
+              ],
+              "quote": "The CPS welcomes the introduction of C-34 and urges the Standing Committee on Canadian Heritage to help advance this important bill and ensure the long-awaited passage of strong and enforceable digital safety legislation in Canada.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Regulating online gaming with user-to-user interactions",
+                "Recognizing targeted advertising to children as a harmful design feature",
+                "Embedding safety-by-design and formalizing consultation requirements"
+              ],
+              "quote": "As such, the CPS welcomes the introduction of C-34 and urges the Standing Committee on Canadian Heritage to help advance this important bill and ensure the long-awaited passage of strong and enforceable digital safety legislation in Canada.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-11",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "name": "Canadian Anti-Hate Network",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14419766/br-external/CanadianAnti-HateNetwork-e.pdf",
+          "status": "split",
+          "stance": "",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "opposes",
+              "asks": [
+                "Establish regular polling to measure how often Canadians experience hate",
+                "Set clear targets for platforms to drastically reduce hate exposure",
+                "Require platforms to remove content that meets Canadian courts' definition of hateful content"
+              ],
+              "quote": "However, the years-long process to get to this legislation has seriously deviated from its original goal and the proposed measures seem both distant and unlikely to lead to a meaningful reduction in online hate that will be felt by Canadians.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish regular polling and clear targets to reduce exposure to online hate",
+                "Require platforms to block illegal hateful content, remove superspreaders, and provide tools to limit exposure",
+                "Include IP-level import bans as a penalty for platform noncompliance"
+              ],
+              "quote": "We urge this government to correct its course and consider measures in this legislation that are significant enough to be perceived by the Canadian end user.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-11",
+          "checkedAt": "2026-12-11"
+        },
         {
           "name": "Office of the Information and Privacy Commissioner of Ontario",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14422604/br-external/OfficesOfTheInformationAndPrivacyCommissionersOfCan-e.pdf",
@@ -3795,6 +4014,12 @@
           "url": "https://www.ourcommons.ca/Committees/en/HUMA/StudyActivity?studyActivityId=13666586",
           "briefs": [
             {
+              "name": "OneChild",
+              "individual": false,
+              "date": "2026-12-11",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14440273/br-external/OneChild-e.pdf"
+            },
+            {
               "name": "Kids Help Phone",
               "individual": false,
               "date": "2026-12-10",
@@ -4025,10 +4250,48 @@
               ]
             }
           ],
-          "checked": "2026-12-10"
+          "checked": "2026-12-11"
         }
       ],
       "positions": [
+        {
+          "name": "OneChild",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14440273/br-external/OneChild-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "However, we also have major concerns about how the Bill addresses the enjoyment and right to a secure, safe digital environment.",
+          "asks": [
+            "Anonymous age verification with data deletion and privacy audits",
+            "Collect only necessary information for age verification",
+            "Expand funding for youth-friendly sexual education programs"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Anonymous age verification with data deletion and privacy audits",
+                "Collect only necessary information for age verification",
+                "Expand funding for youth-friendly sexual education programs"
+              ],
+              "quote": "We pose two recommendations to the government;",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Ensure anonymous age verification and strict data privacy requirements",
+                "Promote and fund comprehensive, youth-friendly sexual education and research",
+                "Provide mental wellness resources for affected youth and involve youth in modifying the Bill"
+              ],
+              "quote": "However, we also have major concerns about how the Bill addresses the enjoyment and right to a secure, safe digital environment.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-11",
+          "checkedAt": "2026-12-11"
+        },
         {
           "name": "Kids Help Phone",
           "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14436472/br-external/KidsHelpPhone-e.pdf",
@@ -6715,7 +6978,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "text": {
@@ -10160,7 +10423,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "positions": [
@@ -13684,7 +13947,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "positions": [
@@ -15498,6 +15761,19 @@
       },
       "mentions": [
         {
+          "chamber": "Senate",
+          "sitting": "113",
+          "date": "2026-12-10",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/113db_2026-12-10-e",
+          "speeches": 1,
+          "speakers": [
+            "The Hon. the Speaker"
+          ],
+          "contexts": [
+            "Lawful Access Bill, 2026"
+          ]
+        },
+        {
           "chamber": "House",
           "sitting": "182",
           "date": "2026-12-09",
@@ -16524,7 +16800,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "text": {
@@ -18808,6 +19084,18 @@
           ],
           "witnesses": [
             {
+              "name": "Royal Canadian Mounted Police",
+              "people": [
+                "Bryan Larkin",
+                "C/Supt Mike Saghbini",
+                "Mike Saghbini"
+              ],
+              "meetings": [
+                "50",
+                "38"
+              ]
+            },
+            {
               "name": "Barreau du Québec",
               "people": [
                 "Nicolas Le Grand Alary",
@@ -18940,15 +19228,6 @@
               ]
             },
             {
-              "name": "Royal Canadian Mounted Police",
-              "people": [
-                "Mike Saghbini"
-              ],
-              "meetings": [
-                "38"
-              ]
-            },
-            {
               "name": "Department of Public Safety and Emergency Preparedness",
               "people": [
                 "Chad Westmacott",
@@ -18977,7 +19256,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "text": {
@@ -21170,7 +21449,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "omnibus": true,
@@ -23584,7 +23863,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "text": {
@@ -24872,7 +25151,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "positions": [
@@ -25963,7 +26242,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "text": {
@@ -27265,7 +27544,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "positions": [
@@ -27911,7 +28190,7 @@
               ]
             }
           ],
-          "checked": "2026-12-04"
+          "checked": "2026-12-11"
         }
       ],
       "text": {
@@ -28054,6 +28333,13 @@
       ],
       "activity": {
         "meetings": [
+          {
+            "date": "2026-12-10",
+            "chamber": "Senate",
+            "committee": "BANC",
+            "number": "60",
+            "url": "https://sencanada.ca/en/committees/BANC/transcriptsminutes/45-1"
+          },
           {
             "date": "2026-12-09",
             "chamber": "Senate",
@@ -28676,6 +28962,6 @@
   "upcoming": [],
   "scan": {
     "houseSitting": 182,
-    "senateSitting": 112
+    "senateSitting": 113
   }
 }
