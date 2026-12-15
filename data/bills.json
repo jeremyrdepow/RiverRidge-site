@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T01:55:45.865Z",
+  "checkedAt": "2026-12-15T07:42:31.559Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -675,6 +675,36 @@
           "id": "13668976",
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
           "briefs": [
+            {
+              "name": "YWCA Toronto",
+              "individual": false,
+              "date": "2026-12-14",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426876/br-external/YWCAToronto-e.pdf"
+            },
+            {
+              "name": "The Canadian Internet Society",
+              "individual": false,
+              "date": "2026-12-14",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426298/br-external/TheCanadianInternetSociety-e.pdf"
+            },
+            {
+              "name": "Canadian Alliance for Information Integrity",
+              "individual": false,
+              "date": "2026-12-14",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426456/br-external/CanadianAllianceForInformationIntegrity-e.pdf"
+            },
+            {
+              "name": "Meta",
+              "individual": false,
+              "date": "2026-12-14",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424760/br-external/Meta-e.pdf"
+            },
+            {
+              "name": "Pinterest",
+              "individual": false,
+              "date": "2026-12-14",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425734/br-external/Pinterest-e.pdf"
+            },
             {
               "name": "Savoie-Perron, Alexandre",
               "individual": true,
@@ -1529,10 +1559,200 @@
               ]
             }
           ],
-          "checked": "2026-12-13"
+          "checked": "2026-12-15"
         }
       ],
       "positions": [
+        {
+          "name": "YWCA Toronto",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426876/br-external/YWCAToronto-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "YWCA Toronto, and the endorsing organizations listed below, support elements of the bill's foundational baselines, with the addition of our recommendations to address seven critical gaps.",
+          "asks": [
+            "Amend Section 14 to anchor Act in substantive equality",
+            "Make Digital Safety Commission direct trauma-informed first point for NCDII takedowns",
+            "Expand definition of intimate content to include synthetic deepfakes"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend Section 14 to anchor Act in substantive equality",
+                "Make Digital Safety Commission direct trauma-informed first point for NCDII takedowns",
+                "Expand definition of intimate content to include synthetic deepfakes"
+              ],
+              "quote": "YWCA Toronto, and the endorsing organizations listed below, support elements of the bill's foundational baselines, with the addition of our recommendations to address seven critical gaps.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Anchor the Act in advancing substantive equality and Charter rights",
+                "Allow direct applications to the Digital Safety Commission for immediate NCDII takedown orders and expand the definition",
+                "Eliminate blanket youth bans and mandatory ID verification while regulating algorithmic amplification of hate"
+              ],
+              "quote": "YWCA Toronto, and the endorsing organizations listed below, support elements of the bill's foundational baselines, with the addition of our recommendations to address seven critical gaps.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-14",
+          "checkedAt": "2026-12-15"
+        },
+        {
+          "name": "The Canadian Internet Society",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426298/br-external/TheCanadianInternetSociety-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "TCIS supports the Government of Canada’s objective to create safer online spaces; however, several provisions as drafted could undermine the openness, accessibility, and security of the internet and the privacy of the Canadians who use it.",
+          "asks": [
+            "Clarify scope of regulated services",
+            "Prioritize safety-by-design over age verification",
+            "Require impact assessments for Commission rules"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Clarify scope of regulated services",
+                "Prioritize safety-by-design over age verification",
+                "Require impact assessments for Commission rules"
+              ],
+              "quote": "TCIS’ recommended amendments would better align the Bill’s legal framework with the Government’s stated objectives and improve its durability, effectiveness and public legitimacy.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Clarify the scope of social media, chatbot, and regulated online services",
+                "Incentivize safety-by-design over privacy-threatening age assurance and use bans as a last resort",
+                "Require internet and rights impact assessments and broaden the Commission's composition and independence"
+              ],
+              "quote": "TCIS supports the Government of Canada’s objective to create safer online spaces; however, several provisions as drafted could undermine the openness, accessibility, and security of the internet and the privacy of the Canadians who use it.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-14",
+          "checkedAt": "2026-12-15"
+        },
+        {
+          "name": "Canadian Alliance for Information Integrity",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426456/br-external/CanadianAllianceForInformationIntegrity-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "The Canadian Alliance for Information Integrity (CAII) is an informal group comprised of 30 organizational and 7 individual signatories who have together endorsed the following proposals to strengthen Bill C-34.",
+          "asks": [
+            "Require AI service providers to clearly identify sources used for grounding outputs",
+            "Create a duty for social media and AI service providers to carry Canadian news",
+            "Require regulated online services to operate a verification program for high-quality human sources"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require AI service providers to clearly identify sources used for grounding outputs",
+                "Create a duty for social media and AI service providers to carry Canadian news",
+                "Require regulated online services to operate a verification program for high-quality human sources"
+              ],
+              "quote": "The Canadian Alliance for Information Integrity (CAII) is an informal group comprised of 30 organizational and 7 individual signatories who have together endorsed the following proposals to strengthen Bill C-34.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Reduce the impact of synthetic content and inauthentic behaviour through labelling and source transparency",
+                "Protect high-quality, human-made information through source verification and expedited moderation review",
+                "Strengthen Canada's information environment by requiring services to carry Canadian news, mitigate information manipulat"
+              ],
+              "quote": "The Canadian Alliance for Information Integrity (CAII) is an informal group comprised of 30 organizational and 7 individual signatories who have together endorsed the following proposals to strengthen Bill C-34.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-14",
+          "checkedAt": "2026-12-15"
+        },
+        {
+          "name": "Meta",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424760/br-external/Meta-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Scope: Cover the full range of services young people use, not just platforms selected by size, revenue or stated “primary purpose.”",
+          "asks": [
+            "Broaden platform definition to cover all services youth use",
+            "Mandate app‑store parental approval before teen downloads",
+            "Provide a 12‑month implementation period"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Broaden platform definition to cover all services youth use",
+                "Mandate app‑store parental approval before teen downloads",
+                "Provide a 12‑month implementation period"
+              ],
+              "quote": "Scope: Cover the full range of services young people use, not just platforms selected by size, revenue or stated “primary purpose.”",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require app stores to verify age and obtain parental approval for downloads",
+                "Modify Digital Safety Plan disclosure, content, and data access requirements",
+                "Clarify and narrow obligations, definitions, and penalties for social media and chatbot services"
+              ],
+              "quote": "We share lawmakers’ goal of safe, positive online experiences for young people.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-14",
+          "checkedAt": "2026-12-15"
+        },
+        {
+          "name": "Pinterest",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425734/br-external/Pinterest-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "With the online environment, and the risks proposed to youth, changing on a day to day basis we believe this bill will do the most good for young people if it focuses on the features and behaviours that create the greatest risk.",
+          "asks": [
+            "Scope should target the harm, not the label",
+            "Clearly define what qualifies as a social media service",
+            "Provide clear guidance on age-assurance"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Scope should target the harm, not the label",
+                "Clearly define what qualifies as a social media service",
+                "Provide clear guidance on age-assurance"
+              ],
+              "quote": "We support the goal of Bill C-34, the Safe Social Media Act.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Focus legislation on high-risk features rather than broad platform labels",
+                "Clearly define 'social media service' to distinguish social networks from search and discovery platforms",
+                "Provide clear guidance on privacy-preserving age-assurance approaches"
+              ],
+              "quote": "With the online environment, and the risks proposed to youth, changing on a day to day basis we believe this bill will do the most good for young people if it focuses on the features and behaviours that create the greatest risk.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-14",
+          "checkedAt": "2026-12-15"
+        },
         {
           "name": "EmpowerMen",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14419803/br-external/EmpowerMen-e.pdf",
@@ -4250,7 +4470,7 @@
               ]
             }
           ],
-          "checked": "2026-12-13"
+          "checked": "2026-12-15"
         }
       ],
       "positions": [
@@ -5894,6 +6114,19 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "Senate",
+          "sitting": "114",
+          "date": "2026-12-14",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Baltej S. Dhillon"
+          ],
+          "contexts": [
+            "Corrections and Conditional Release Act"
+          ]
+        },
         {
           "chamber": "House",
           "sitting": "182",
@@ -12067,6 +12300,20 @@
       },
       "mentions": [
         {
+          "chamber": "Senate",
+          "sitting": "114",
+          "date": "2026-12-14",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Colin Deacon",
+            "Hon. Denise Batters"
+          ],
+          "contexts": [
+            "Lawful Access Bill, 2026"
+          ]
+        },
+        {
           "chamber": "House",
           "sitting": "178",
           "date": "2026-12-03",
@@ -13309,6 +13556,20 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "Senate",
+          "sitting": "114",
+          "date": "2026-12-14",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+          "speeches": 2,
+          "speakers": [
+            "Hon. Colin Deacon",
+            "Hon. Denise Batters"
+          ],
+          "contexts": [
+            "Lawful Access Bill, 2026"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "110",
@@ -14740,11 +15001,11 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. Gary Anandasangaree",
       "sponsorTitle": "Minister of Public Safety",
-      "status": "At consideration in the Senate of amendments made by the House of Commons",
+      "status": "Awaiting royal assent",
       "latestEvent": {
-        "type": "Message sent to the Senate",
-        "date": "2026-12-09",
-        "chamber": "House of Commons"
+        "type": "The Senate does not insist on its amendment(s)",
+        "date": "2026-12-14",
+        "chamber": "Senate"
       },
       "progress": [
         true,
@@ -15760,6 +16021,23 @@
         ]
       },
       "mentions": [
+        {
+          "chamber": "Senate",
+          "sitting": "114",
+          "date": "2026-12-14",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e",
+          "speeches": 5,
+          "speakers": [
+            "Hon. Sandra Pupatello",
+            "Senator Batters",
+            "Hon. Kim Pate",
+            "Hon. Colin Deacon",
+            "Hon. Denise Batters"
+          ],
+          "contexts": [
+            "Lawful Access Bill, 2026"
+          ]
+        },
         {
           "chamber": "Senate",
           "sitting": "113",
@@ -28227,10 +28505,10 @@
       "originatingChamber": "Senate",
       "sponsor": "Hon. Pierre Moreau",
       "sponsorTitle": "Senator",
-      "status": "At report stage in the Senate",
+      "status": "At third reading in the Senate",
       "latestEvent": {
-        "type": "Committee report presented",
-        "date": "2026-12-10",
+        "type": "Committee report adopted",
+        "date": "2026-12-14",
         "chamber": "Senate"
       },
       "progress": [
@@ -28377,6 +28655,13 @@
           }
         ],
         "sittings": [
+          {
+            "date": "2026-12-14",
+            "chamber": "Senate",
+            "sitting": "114",
+            "event": "Debate at consideration of committee report",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e"
+          },
           {
             "date": "2026-12-10",
             "chamber": "Senate",
@@ -28827,6 +29112,18 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-14",
+      "number": "C-22",
+      "kind": "status",
+      "text": "Status now: Awaiting royal assent"
+    },
+    {
+      "date": "2026-12-14",
+      "number": "S-7",
+      "kind": "status",
+      "text": "Status now: At third reading in the Senate"
+    },
+    {
       "date": "2026-12-10",
       "number": "S-7",
       "kind": "status",
@@ -28962,6 +29259,6 @@
   "upcoming": [],
   "scan": {
     "houseSitting": 182,
-    "senateSitting": 113
+    "senateSitting": 114
   }
 }
