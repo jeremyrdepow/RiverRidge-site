@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T04:47:52.154Z",
+  "checkedAt": "2026-12-16T19:56:52.890Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -976,12 +976,6 @@
               "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348797/br-external/RaffiFoundationForChildHonouring-e.pdf"
             },
             {
-              "name": "Neely, Michael T.",
-              "individual": true,
-              "date": "2026-12-04",
-              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348780/br-external/NeelyMichaelT-e.pdf"
-            },
-            {
               "name": "Murray, Toby",
               "individual": true,
               "date": "2026-12-04",
@@ -1595,7 +1589,7 @@
               ]
             }
           ],
-          "checked": "2026-12-15"
+          "checked": "2026-12-16"
         }
       ],
       "positions": [
@@ -1710,22 +1704,40 @@
         {
           "name": "Stop Marketing to Kids Coalition",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424256/br-external/StopMarketingToKidsCoalition-e.pdf",
-          "status": "incomplete",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "The Stop Marketing to Kids Coalition1, comprising key national health organizations and nutrition researchers, urges the federal government to amend Bill C-34 to explicitly protect children and adolescents from predatory online commercial marketing, including promotion of ultra-processed foods and beverages high in sodium, sugars and saturated fats.",
+          "asks": [
+            "Amend Bill C-34 to restrict digital marketing of unhealthy foods to children",
+            "Include targeting, amplification, and delivery of commercial ads in child protection design features",
+            "Set Health Canada thresholds for sodium, free sugars, and saturated fat in marketed products"
+          ],
           "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend Bill C-34 to restrict digital marketing of unhealthy foods to children",
+                "Include targeting, amplification, and delivery of commercial ads in child protection design features",
+                "Set Health Canada thresholds for sodium, free sugars, and saturated fat in marketed products"
+              ],
+              "quote": "While Bill C-34 marks a vital step forward, omitting commercial marketing practices, particularly the aggressive digital promotion of unhealthy food and beverages, leaves open a critical vulnerability in the framework for protecting children online.",
+              "quoteOk": "exact"
+            },
             {
               "model": "Google",
               "stance": "supports with amendments",
               "asks": [
-                "Amend paragraph 126(1)(b) to include measures respecting the targeting, amplification or delivery of commercial advertis",
-                "Explicitly authorize regulations under section 21 governing commercial advertising to children",
-                "Restrict digital marketing to youth of foods and beverages high in sodium, sugars, and saturated fats"
+                "Amend paragraph 126(1)(b) to include measures respecting the targeting, amplification, or delivery of commercial adverti",
+                "Restrict the digital marketing to youth of foods and beverages high in sodium, sugars, and saturated fats",
+                "Empower the oversight body to evaluate impacts on youth, audit advertising practices, and enforce commercial marketing s"
               ],
-              "quote": "Today, we have an opportunity in Canada to enact partial, but meaningful protection for children by amending Bill C-34 so that it can address unhealthy food marketing to children on social media and digital services.",
+              "quote": "The Stop Marketing to Kids Coalition1, comprising key national health organizations and nutrition researchers, urges the federal government to amend Bill C-34 to explicitly protect children and adolescents from predatory online commercial marketing, including promotion of ultra-processed foods and beverages high in sodium, sugars and saturated fats.",
               "quoteOk": "exact"
             }
           ],
           "date": "2026-12-15",
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-16"
         },
         {
           "name": "YWCA Toronto",
@@ -4398,6 +4410,12 @@
           "url": "https://www.ourcommons.ca/Committees/en/HUMA/StudyActivity?studyActivityId=13666586",
           "briefs": [
             {
+              "name": "Beauregard, Pierre",
+              "individual": true,
+              "date": "2026-12-16",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14440973/br-external/BeauregardPierre-067-261209-009-e.pdf"
+            },
+            {
               "name": "OneChild",
               "individual": false,
               "date": "2026-12-11",
@@ -4634,7 +4652,7 @@
               ]
             }
           ],
-          "checked": "2026-12-15"
+          "checked": "2026-12-16"
         }
       ],
       "positions": [
@@ -15165,10 +15183,10 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. Gary Anandasangaree",
       "sponsorTitle": "Minister of Public Safety",
-      "status": "Awaiting royal assent",
+      "status": "Royal assent received",
       "latestEvent": {
-        "type": "The Senate does not insist on its amendment(s)",
-        "date": "2026-12-14",
+        "type": "Royal assent",
+        "date": "2026-12-16",
         "chamber": "Senate"
       },
       "progress": [
@@ -15178,10 +15196,10 @@
         true,
         true,
         true,
-        false
+        true
       ],
-      "royalAssent": null,
-      "statute": null,
+      "royalAssent": "2026-12-16",
+      "statute": "S.C. 2026, c. 34",
       "committees": [
         {
           "name": "Standing Committee on Public Safety and National Security",
@@ -15201,7 +15219,7 @@
         }
       ],
       "legisinfoUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
-      "textUrl": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/third-reading",
+      "textUrl": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent",
       "stale": false,
       "statusSource": "legisinfo",
       "officialSummary": [
@@ -20819,6 +20837,21 @@
       "mentions": [
         {
           "chamber": "Senate",
+          "sitting": "115",
+          "date": "2026-12-15",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/115db_2026-12-15-e",
+          "speeches": 4,
+          "speakers": [
+            "Senator Petten",
+            "Senator Woo",
+            "Hon. Paula Simons"
+          ],
+          "contexts": [
+            "Cutting Red Tape for All Canadians Bill"
+          ]
+        },
+        {
+          "chamber": "Senate",
           "sitting": "112",
           "date": "2026-12-09",
           "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/112db_2026-12-09-e",
@@ -22809,10 +22842,10 @@
       "originatingChamber": "House of Commons",
       "sponsor": "Hon. François-Philippe Champagne",
       "sponsorTitle": "Minister of Finance and National Revenue",
-      "status": "Awaiting royal assent",
+      "status": "Royal assent received",
       "latestEvent": {
-        "type": "Third reading",
-        "date": "2026-12-09",
+        "type": "Royal assent",
+        "date": "2026-12-16",
         "chamber": "Senate"
       },
       "progress": [
@@ -22822,10 +22855,10 @@
         true,
         true,
         true,
-        false
+        true
       ],
-      "royalAssent": null,
-      "statute": null,
+      "royalAssent": "2026-12-16",
+      "statute": "S.C. 2026, c. 33",
       "committees": [
         {
           "name": "Standing Committee on Finance",
@@ -22853,7 +22886,7 @@
         }
       ],
       "legisinfoUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
-      "textUrl": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/third-reading",
+      "textUrl": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/royal-assent",
       "stale": false,
       "statusSource": "legisinfo",
       "officialSummary": [
@@ -28888,6 +28921,24 @@
       "mentions": [
         {
           "chamber": "Senate",
+          "sitting": "115",
+          "date": "2026-12-15",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/115db_2026-12-15-e",
+          "speeches": 6,
+          "speakers": [
+            "Senator Woo",
+            "Senator Petten",
+            "Hon. Denise Batters",
+            "Hon. Paula Simons",
+            "Hon. Krista Ross",
+            "Hon. Yonah Martin (Deputy Leader of the Opposition)"
+          ],
+          "contexts": [
+            "Cutting Red Tape for All Canadians Bill"
+          ]
+        },
+        {
+          "chamber": "Senate",
           "sitting": "111",
           "date": "2026-12-08",
           "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/111db_2026-12-08-e",
@@ -29049,10 +29100,14 @@
         {
           "id": "14250056",
           "type": "First Reading"
+        },
+        {
+          "id": "14445013",
+          "type": "As passed by the Senate"
         }
       ],
       "text": {
-        "basis": "14250056",
+        "basis": "14250056,14445013",
         "analysis": 2,
         "versions": [
           {
@@ -29060,9 +29115,27 @@
             "type": "First Reading",
             "xml": "https://www.parl.ca/Content/Bills/451/Government/S-7/S-7_1/S-7_E.xml",
             "pdf": "https://www.parl.ca/Content/Bills/451/Government/S-7/S-7_1/S-7_1.PDF"
+          },
+          {
+            "id": "14445013",
+            "type": "As passed by the Senate",
+            "xml": "https://www.parl.ca/Content/Bills/451/Government/S-7/S-7_3/S-7_E.xml",
+            "pdf": "https://www.parl.ca/Content/Bills/451/Government/S-7/S-7_3/S-7_3.PDF"
           }
         ],
-        "changes": [],
+        "changes": [
+          {
+            "from": "First Reading",
+            "to": "As passed by the Senate",
+            "provisions": [
+              {
+                "kind": "amended",
+                "ref": "128 / 16.1",
+                "note": "Publication – online version"
+              }
+            ]
+          }
+        ],
         "inForce": [
           {
             "ref": "17",
@@ -29147,41 +29220,40 @@
             "ref": "153",
             "note": "",
             "amounts": [
-              "$ 1,000,000",
-              "$ 2,000,000",
-              "$ 500,000"
+              "$1,000,000",
+              "$2,000,000",
+              "$500,000"
             ],
-            "text": "(1) Subparagraphs 9(a)(i) and (ii) of the Act are replaced by the following: (i) in the case of an individual, to a fine of not more than $ 1,000,000 or to imprisonment for a term of not more than five years, or to both, or (ii) in the case of a corporation, to a fine of not m..."
+            "text": "(1) Subparagraphs 9(a)(i) and (ii) of the Act are replaced by the following: (i) in the case of an individual, to a fine of not more than $1,000,000 or to imprisonment for a term of not more than five years, or to both, or (ii) in the case of a corporation, to a fine of not mo..."
           },
           {
             "ref": "154",
             "note": "",
             "amounts": [
-              "$ 1,000,000",
-              "$ 2,000,000",
-              "$ 500,000"
+              "$1,000,000",
+              "$2,000,000",
+              "$500,000"
             ],
-            "text": "(1) Subparagraphs 11(a)(i) and (ii) of the Act are replaced by the following: (i) in the case of an individual, to a fine of not more than $ 1,000,000 or to imprisonment for a term of not more than five years, or to both, or (ii) in the case of a corporation, to a fine of not ..."
+            "text": "(1) Subparagraphs 11(a)(i) and (ii) of the Act are replaced by the following: (i) in the case of an individual, to a fine of not more than $1,000,000 or to imprisonment for a term of not more than five years, or to both, or (ii) in the case of a corporation, to a fine of not m..."
           },
           {
             "ref": "156",
             "note": "",
             "amounts": [
-              "$ 500,000",
-              "$ 1,000,000"
+              "$500,000",
+              "$1,000,000"
             ],
-            "text": "Paragraphs 13(2)(a) and (b) of the Act are replaced by the following: (a) in the case of an individual, to a fine of not more than $ 500,000 or to imprisonment for a term of not more than two years less a day, or to both; or (b) in the case of a corporation, to a fine of not m..."
+            "text": "Paragraphs 13(2)(a) and (b) of the Act are replaced by the following: (a) in the case of an individual, to a fine of not more than $500,000 or to imprisonment for a term of not more than two years less a day, or to both; or (b) in the case of a corporation, to a fine of not mo..."
           },
           {
             "ref": "159 / 17",
             "note": "Offence relating to directions – operator",
             "amounts": [
-              "$ 1,000,000",
-              "$ 2,000,000",
-              "$ 500,000",
-              "$1,000,000"
+              "$1,000,000",
+              "$2,000,000",
+              "$500,000"
             ],
-            "text": "(1) An operator of a vessel that contravenes subsection 16(3) is guilty of an offence and liable (a) on conviction on indictment (i) in the case of an individual, to a fine of not more than $ 1,000,000 or to imprisonment for a term of not more than five years, or to both, or (..."
+            "text": "(1) An operator of a vessel that contravenes subsection 16(3) is guilty of an offence and liable (a) on conviction on indictment (i) in the case of an individual, to a fine of not more than $1,000,000 or to imprisonment for a term of not more than five years, or to both, or (i..."
           },
           {
             "ref": "159 / 17.2",
@@ -29206,8 +29278,8 @@
             "ref": "162",
             "note": "",
             "amounts": [
-              "$ 500,000",
-              "$ 1,000,000"
+              "$500,000",
+              "$1,000,000"
             ],
             "text": "(1) Subsection 20(4) of the Act is replaced by the following: (4) Every person who knowingly makes any false or misleading statement to a screening officer, or knowingly provides false or misleading information to a screening officer, is guilty of an offence punishable on summ..."
           },
@@ -29215,28 +29287,28 @@
             "ref": "163",
             "note": "",
             "amounts": [
-              "$ 100,000",
-              "$ 1,000,000"
+              "$100,000",
+              "$1,000,000"
             ],
-            "text": "Paragraphs 21(3)(a) and (b) of the Act are replaced by the following: (a) in the case of an individual, to a fine of not more than $ 100,000; or (b) in the case of a corporation, to a fine of not more than $ 1,000,000."
+            "text": "Paragraphs 21(3)(a) and (b) of the Act are replaced by the following: (a) in the case of an individual, to a fine of not more than $100,000; or (b) in the case of a corporation, to a fine of not more than $1,000,000."
           },
           {
             "ref": "165",
             "note": "",
             "amounts": [
-              "$ 1,000,000",
-              "$ 2,000,000",
-              "$ 500,000"
+              "$1,000,000",
+              "$2,000,000",
+              "$500,000"
             ],
-            "text": "(1) Subparagraphs 25(4)(a)(i) and (ii) of the Act are replaced by the following: (i) in the case of an individual, to a fine of not more than $ 1,000,000 or to imprisonment for a term of not more than five years, or to both, or (ii) in the case of a corporation, to a fine of n..."
+            "text": "(1) Subparagraphs 25(4)(a)(i) and (ii) of the Act are replaced by the following: (i) in the case of an individual, to a fine of not more than $1,000,000 or to imprisonment for a term of not more than five years, or to both, or (ii) in the case of a corporation, to a fine of no..."
           },
           {
             "ref": "182",
             "note": "",
             "amounts": [
-              "$ 250,000"
+              "$250,000"
             ],
-            "text": "Paragraph 51(c) of the Act is replaced by the following: (c) designating violations that may be proceeded with by issuing notices of violation and fixing a penalty or a range of penalties in respect of each such violation, up to a maximum of $ 250,000 but in any event not grea..."
+            "text": "Paragraph 51(c) of the Act is replaced by the following: (c) designating violations that may be proceeded with by issuing notices of violation and fixing a penalty or a range of penalties in respect of each such violation, up to a maximum of $250,000 but in any event not great..."
           },
           {
             "ref": "184",
@@ -29282,6 +29354,18 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-16",
+      "number": "C-22",
+      "kind": "law",
+      "text": "Became law (royal assent)"
+    },
+    {
+      "date": "2026-12-16",
+      "number": "C-31",
+      "kind": "law",
+      "text": "Became law (royal assent)"
+    },
     {
       "date": "2026-12-15",
       "number": "S-7",
@@ -29436,6 +29520,6 @@
   "upcoming": [],
   "scan": {
     "houseSitting": 182,
-    "senateSitting": 114
+    "senateSitting": 115
   }
 }
