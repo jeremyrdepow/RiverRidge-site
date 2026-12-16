@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T07:42:31.559Z",
+  "checkedAt": "2026-12-16T04:47:52.154Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -675,6 +675,42 @@
           "id": "13668976",
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
           "briefs": [
+            {
+              "name": "Southwestern Public Health",
+              "individual": false,
+              "date": "2026-12-15",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426591/br-external/SouthWesternPublicHealth-e.pdf"
+            },
+            {
+              "name": "Maloney, Ray",
+              "individual": true,
+              "date": "2026-12-15",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426546/br-external/MaloneyRay-e.pdf"
+            },
+            {
+              "name": "Liut, Logan",
+              "individual": true,
+              "date": "2026-12-15",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424655/br-external/LiutLogan-e.pdf"
+            },
+            {
+              "name": "White Ribbon",
+              "individual": false,
+              "date": "2026-12-15",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424181/br-external/WhiteRibbon-e.pdf"
+            },
+            {
+              "name": "Digital Public Interest Collective",
+              "individual": false,
+              "date": "2026-12-15",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426548/br-external/DigitalPublicInterestCollective-e .pdf"
+            },
+            {
+              "name": "Stop Marketing to Kids Coalition",
+              "individual": false,
+              "date": "2026-12-15",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424256/br-external/StopMarketingToKidsCoalition-e.pdf"
+            },
             {
               "name": "YWCA Toronto",
               "individual": false,
@@ -1563,6 +1599,134 @@
         }
       ],
       "positions": [
+        {
+          "name": "Southwestern Public Health",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426591/br-external/SouthWesternPublicHealth-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "A comprehensive public health approach to strengthening Bill C-34 can preserve the benefits of digital participation while reducing preventable harms.",
+          "asks": [
+            "Require default safety-by-design protections for all platforms",
+            "Hold platforms accountable for foreseeable harms and increase transparency",
+            "Restrict targeted advertising and limit manipulative game mechanics for children"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require default safety-by-design protections for all platforms",
+                "Hold platforms accountable for foreseeable harms and increase transparency",
+                "Restrict targeted advertising and limit manipulative game mechanics for children"
+              ],
+              "quote": "Bill C-34 provides an important opportunity to strengthen protections for children and youth while creating safer digital environments for all users.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish safety-by-design requirements across all platforms",
+                "Strengthen platform accountability and transparency for online harms",
+                "Protect children and youth from harmful commercial practices"
+              ],
+              "quote": "A comprehensive public health approach to strengthening Bill C-34 can preserve the benefits of digital participation while reducing preventable harms.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-15",
+          "checkedAt": "2026-12-15"
+        },
+        {
+          "name": "White Ribbon",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424181/br-external/WhiteRibbon-e.pdf",
+          "status": "quote-unverified",
+          "stance": "supports with amendments",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require tech companies to partner with gender-based violence prevention organizations",
+                "Include focus on boys and young men in online harms frameworks",
+                "Embed prevention expertise in platform policies and codes of conduct"
+              ],
+              "quote": "White Ribbon welcomes the Government’s commitment to improving online safety for Canadians through Bill C-34, and we thank the Standing Committee on Canadian Heritage for the opportunity to contribute to its study of the Bill.",
+              "quoteOk": "close"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Legislate a requirement for technology companies to partner with organizations working to prevent gender-based violence ",
+                "Focus partnerships on supporting vulnerable young people, particularly boys and young men at risk of targeted harmful co",
+                "Complement the legislation with proactive support and tailored prevention programs for boys and young men"
+              ],
+              "quote": "White Ribbon welcomes the Government’s commitment to improving online safety for Canadians through Bill C-34, and we thank the Standing Committee on Canadian Heritage (CHPC) for the opportunity to contribute to its study of the Bill.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-15",
+          "checkedAt": "2026-12-15"
+        },
+        {
+          "name": "Digital Public Interest Collective",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426548/br-external/DigitalPublicInterestCollective-e .pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We support the objectives of Bill C-34 in general.",
+          "asks": [
+            "Add language as a safety‑measure factor",
+            "Require safety and recourse processes in all Canadian languages",
+            "Define “language” to include Indigenous and other languages"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add language as a safety‑measure factor",
+                "Require safety and recourse processes in all Canadian languages",
+                "Define “language” to include Indigenous and other languages"
+              ],
+              "quote": "We support the objectives of Bill C-34 in general.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require operators to show safety measures work in languages used by Canadians",
+                "Expand recourse opportunities and make them work in users' languages",
+                "Add a definition of 'language' that includes Indigenous and non-official languages"
+              ],
+              "quote": "We support the objectives of Bill C-34 in general.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-15",
+          "checkedAt": "2026-12-15"
+        },
+        {
+          "name": "Stop Marketing to Kids Coalition",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424256/br-external/StopMarketingToKidsCoalition-e.pdf",
+          "status": "incomplete",
+          "readings": [
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend paragraph 126(1)(b) to include measures respecting the targeting, amplification or delivery of commercial advertis",
+                "Explicitly authorize regulations under section 21 governing commercial advertising to children",
+                "Restrict digital marketing to youth of foods and beverages high in sodium, sugars, and saturated fats"
+              ],
+              "quote": "Today, we have an opportunity in Canada to enact partial, but meaningful protection for children by amending Bill C-34 so that it can address unhealthy food marketing to children on social media and digital services.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-15",
+          "checkedAt": "2026-12-15"
+        },
         {
           "name": "YWCA Toronto",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426876/br-external/YWCAToronto-e.pdf",
@@ -28505,16 +28669,16 @@
       "originatingChamber": "Senate",
       "sponsor": "Hon. Pierre Moreau",
       "sponsorTitle": "Senator",
-      "status": "At third reading in the Senate",
+      "status": "Senate bill awaiting first reading in the House of Commons",
       "latestEvent": {
-        "type": "Committee report adopted",
-        "date": "2026-12-14",
+        "type": "Third reading",
+        "date": "2026-12-15",
         "chamber": "Senate"
       },
       "progress": [
         true,
         true,
-        false,
+        true,
         false,
         false,
         false,
@@ -28533,7 +28697,7 @@
         }
       ],
       "legisinfoUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/s-7",
-      "textUrl": "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-7/first-reading",
+      "textUrl": "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-7/third-reading",
       "stale": false,
       "statusSource": "legisinfo",
       "officialSummary": [
@@ -28655,6 +28819,13 @@
           }
         ],
         "sittings": [
+          {
+            "date": "2026-12-15",
+            "chamber": "Senate",
+            "sitting": "115",
+            "event": "Debate at third reading",
+            "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/115db_2026-12-15-e"
+          },
           {
             "date": "2026-12-14",
             "chamber": "Senate",
@@ -29111,6 +29282,12 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15",
+      "number": "S-7",
+      "kind": "stage",
+      "text": "Advanced to: Senate bill awaiting first reading in the House of Commons"
+    },
     {
       "date": "2026-12-14",
       "number": "C-22",
