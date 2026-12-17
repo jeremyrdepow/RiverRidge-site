@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T19:56:52.890Z",
+  "checkedAt": "2026-12-17T16:35:32.606Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -1589,7 +1589,7 @@
               ]
             }
           ],
-          "checked": "2026-12-16"
+          "checked": "2026-12-17"
         }
       ],
       "positions": [
@@ -4652,7 +4652,7 @@
               ]
             }
           ],
-          "checked": "2026-12-16"
+          "checked": "2026-12-17"
         }
       ],
       "positions": [
@@ -23474,6 +23474,19 @@
       "mentions": [
         {
           "chamber": "Senate",
+          "sitting": "116",
+          "date": "2026-12-16",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/116db_2026-12-16-e",
+          "speeches": 1,
+          "speakers": [
+            "Hon. Rebecca Patterson"
+          ],
+          "contexts": [
+            "Strengthening Canada’s Defence Sector Bill"
+          ]
+        },
+        {
+          "chamber": "Senate",
           "sitting": "112",
           "date": "2026-12-09",
           "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/112db_2026-12-09-e",
@@ -29520,6 +29533,6 @@
   "upcoming": [],
   "scan": {
     "houseSitting": 182,
-    "senateSitting": 115
+    "senateSitting": 116
   }
 }
