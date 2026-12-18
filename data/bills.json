@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T16:35:32.606Z",
+  "checkedAt": "2026-12-18T16:21:29.024Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -675,6 +675,168 @@
           "id": "13668976",
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
           "briefs": [
+            {
+              "name": "Women's Legal Education and Action Fund",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410423/br-external/WomensLegalEducationAndActionFund-e.pdf"
+            },
+            {
+              "name": "Technation Canada",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424175/br-external/TechnationCanada-e.pdf"
+            },
+            {
+              "name": "Shariati, Khashayar",
+              "individual": true,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426351/br-external/ShariatiKhashayar-e.pdf"
+            },
+            {
+              "name": "Samuelson-Glushko Canadian Internet Policy and Public Interest Clinic",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410377/br-external/Samuelson-GlushkoCanadianInternetPolicyAndPublicInterestClinic-e.pdf"
+            },
+            {
+              "name": "Representative for Children and Youth",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410374/br-external/Representative for Children and Youth-e.pdf"
+            },
+            {
+              "name": "Option consommateurs",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424169/br-external/OptionConsommateurs-067-261208-043-e.pdf"
+            },
+            {
+              "name": "National Pensioners Federation",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426334/br-external/NationalPensionersFederation-e.pdf"
+            },
+            {
+              "name": "Jack.org",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424167/br-external/Jack.Org-e.pdf"
+            },
+            {
+              "name": "Grinspun, Ricardo",
+              "individual": true,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424778/br-external/GrinspunRicardo-e.pdf"
+            },
+            {
+              "name": "Fusion Quebec",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426503/br-external/FusionQuebec-067-261208-043-e.pdf"
+            },
+            {
+              "name": "Friends of Canadian Media",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426774/br-external/FriendsOfCanadian Media-e.pdf"
+            },
+            {
+              "name": "Forrester, Christopher",
+              "individual": true,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410317/br-external/ForresterChristopher-e.pdf"
+            },
+            {
+              "name": "Ending Sexual Violence Association of Canada",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410312/br-external/EndingSexualViolenceAssociationOfCanada-e.pdf"
+            },
+            {
+              "name": "École de santé publique de l'Université de Montréal",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426506/br-external/EcoleDeSantePubliqueDeLUniversiteDeMontreal-067-261208-043-e.pdf"
+            },
+            {
+              "name": "Digital Recovery and Mental Health Centre",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410281/br-external/DigitalRecoveryAndMentalHealthCentre-e.pdf"
+            },
+            {
+              "name": "CyberWell",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425742/br-external/CyberWell-e.pdf"
+            },
+            {
+              "name": "Coalition for Safe and Innovative Learning",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14439560/br-external/CoalitionForSafeAndInnovativeLearning-e.pdf"
+            },
+            {
+              "name": "Childlight - Global Child Safety Institute",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426270/br-external/Childlight-GlobalChildSafetyInstitute-e.pdf"
+            },
+            {
+              "name": "Centre for Addiction and Mental Health",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14371211/br-external/CentreForAddictionAndMentalHealth-e.pdf"
+            },
+            {
+              "name": "Carlson, Carissa",
+              "individual": true,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426320/br-external/CarlsonCarissa-e.pdf"
+            },
+            {
+              "name": "Canadian Muslim Public Affairs Council",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424165/br-external/CanadianMuslimPublicAffairsCouncil-e.pdf"
+            },
+            {
+              "name": "Canadian Gaming Association",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424142/br-external/CanadianGamingAssociation-e.pdf"
+            },
+            {
+              "name": "Canadian Association of Optometrists",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426835/br-external/CanadianAssociationOfOptometrists-e.pdf"
+            },
+            {
+              "name": "Bungarz, Laura",
+              "individual": true,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424791/br-external/BungarzLaura-e.pdf"
+            },
+            {
+              "name": "Brandejs, Shannon",
+              "individual": true,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426297/br-external/BrandejsShannon-e.pdf"
+            },
+            {
+              "name": "B'nai Brith Canada",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426908/br-external/BNaiBrithCanada-e.pdf"
+            },
+            {
+              "name": "Aylo Freesites Ltd",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425771/br-external/AyloFreesitesLtd-e.pdf"
+            },
             {
               "name": "Southwestern Public Health",
               "individual": false,
@@ -1589,10 +1751,790 @@
               ]
             }
           ],
-          "checked": "2026-12-17"
+          "checked": "2026-12-18"
         }
       ],
       "positions": [
+        {
+          "name": "Women's Legal Education and Action Fund",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410423/br-external/WomensLegalEducationAndActionFund-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "The Women’s Legal Education and Action Fund (LEAF) supports the federal government’s initiative to regulate harmful content online and imposing certain duties on providers of social media services, chatbot services, and other regulated online services through Bill C-34.",
+          "asks": [
+            "Name human rights and equality as a central purpose of the Bill",
+            "Ensure the Commission has adequate resources and relevant staff expertise",
+            "Make the Commission the first point of contact for survivors experiencing harm"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Name human rights and equality as a central purpose of the Bill",
+                "Ensure the Commission has adequate resources and relevant staff expertise",
+                "Make the Commission the first point of contact for survivors experiencing harm"
+              ],
+              "quote": "The Women’s Legal Education and Action Fund (LEAF) supports the federal government’s initiative to regulate harmful content online and imposing certain duties on providers of social media services, chatbot services, and other regulated online services through Bill C-34.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Name human rights and equality as a central guiding purpose of the Bill",
+                "Amend the definition of intimate content communicated without consent regarding deepfakes",
+                "Pause age-verification and age-estimation measures and make the Commission the first point of contact"
+              ],
+              "quote": "The Women’s Legal Education and Action Fund (LEAF) supports the federal government’s initiative to regulate harmful content online and imposing certain duties on providers of social media services, chatbot services, and other regulated online services through Bill C-34.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Technation Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424175/br-external/TechnationCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "By refining the scope of certain provisions, adopting a more outcomes-based approach, and providing greater regulatory certainty for compliant services, Bill C-34 can achieve its intended public policy objectives while preserving Canada's capacity to innovate and compete in the digital economy.",
+          "asks": [
+            "Amend chatbot definition to be technology‑neutral",
+            "Permit risk‑based age assurance methods",
+            "Create a due diligence defence for compliant services"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend chatbot definition to be technology‑neutral",
+                "Permit risk‑based age assurance methods",
+                "Create a due diligence defence for compliant services"
+              ],
+              "quote": "TECHNATION supports the objective of Bill C-34 in its efforts to create a safer online space for all Canadians, especially children.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend and narrow the definition of 'chatbot service'",
+                "Permit risk-based age assurance methods rather than prescribing a specific methodology",
+                "Establish a due diligence defence for services that comply with approved safety plans and move to an outcomes-based appr"
+              ],
+              "quote": "By refining the scope of certain provisions, adopting a more outcomes-based approach, and providing greater regulatory certainty for compliant services, Bill C-34 can achieve its intended public policy objectives while preserving Canada's capacity to innovate and compete in the digital economy.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Samuelson-Glushko Canadian Internet Policy and Public Interest Clinic",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410377/br-external/Samuelson-GlushkoCanadianInternetPolicyAndPublicInterestClinic-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "CIPPIC recommends seven amendments to Bill C-34 to address harmful platform conduct directly, prevent protective measures from causing disproportionate harm, and subject regulatory decisions to independent scrutiny.",
+          "asks": [
+            "Replace under-16 account restriction with enforceable child-safety duties",
+            "Make age assurance proportionate and evidence-based",
+            "Ban behavioural advertising to children and manipulative design"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Replace under-16 account restriction with enforceable child-safety duties",
+                "Make age assurance proportionate and evidence-based",
+                "Ban behavioural advertising to children and manipulative design"
+              ],
+              "quote": "CIPPIC recommends seven amendments to Bill C-34 to address harmful platform conduct directly, prevent protective measures from causing disproportionate harm, and subject regulatory decisions to independent scrutiny.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Replace under-16 account restrictions with enforceable child-safety duties and prohibit exploitative platform practices",
+                "Ensure protective measures like age assurance, content removal, and upload-prevention are proportionate and protect righ",
+                "Require independent regulatory accountability, impact assessments, privacy oversight, and broader researcher data access"
+              ],
+              "quote": "CIPPIC recommends seven amendments to Bill C-34 to address harmful platform conduct directly, prevent protective measures from causing disproportionate harm, and subject regulatory decisions to independent scrutiny.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Representative for Children and Youth",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410374/br-external/Representative for Children and Youth-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Through a principled analysis of Bill C-34 that centred child rights, equity, belonging and participation, and focused on outcomes, my office identified recommended amendments that will strengthen our collective responsibility for children's well-being in online spaces.",
+          "asks": [
+            "Extend safety by design requirements to more online spaces",
+            "Require the Commission to consider children’s rights and voices",
+            "Ensure equity-focused analysis and developmental needs inform safety requirements"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Extend safety by design requirements to more online spaces",
+                "Require the Commission to consider children’s rights and voices",
+                "Ensure equity-focused analysis and developmental needs inform safety requirements"
+              ],
+              "quote": "Through a principled analysis of Bill C-34 that centred child rights, equity, belonging and participation, and focused on outcomes, my office identified recommended amendments that will strengthen our collective responsibility for children's well-being in online spaces.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Extend safety by design requirements to online gaming, private messaging, and AI-enabled toys",
+                "Require the Commission to consider the UN Convention on the Rights of the Child and youth voices",
+                "Measure outcomes and assess compliance using disaggregated, intersectional, and equity-focused data"
+              ],
+              "quote": "Through a principled analysis of Bill C-34 that centred child rights, equity, belonging and participation, and focused on outcomes, my office identified recommended amendments that will strengthen our collective responsibility for children's well-being in online spaces.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Option consommateurs",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424169/br-external/OptionConsommateurs-067-261208-043-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Option consommateurs supports Bill C-34 and welcomes its objective of providing a safer digital environment for Canadians.",
+          "asks": [
+            "Add fraudulent advertising to harmful content",
+            "Incorporate child’s best interests into the Act",
+            "Include video games as online services"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add fraudulent advertising to harmful content",
+                "Incorporate child’s best interests into the Act",
+                "Include video games as online services"
+              ],
+              "quote": "Option consommateurs supports Bill C-34 and welcomes its objective of providing a safer digital environment for Canadians.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Add fraudulent advertising to \"harmful content\"",
+                "Incorporate the protection of the child's best interests into the Act",
+                "Include video games as \"online services\" and require labelling of advertising content"
+              ],
+              "quote": "Option consommateurs supports Bill C-34 and welcomes its objective of providing a safer digital environment for Canadians.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "National Pensioners Federation",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426334/br-external/NationalPensionersFederation-e.pdf",
+          "status": "split",
+          "stance": "",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Enforce strict labelling of synthetic and AI-generated content",
+                "Provide dedicated multi-year digital literacy funding for seniors",
+                "Include seniors’ voices in regulatory consultations"
+              ],
+              "quote": "We write to express our strong support for Bill C-34, the Safe Social Media Act, and urge Parliament to pass this legislation promptly.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Enforce clear labelling standards for synthetic and AI-generated content",
+                "Ensure accessible reporting, plain-language interfaces, and live human support, while avoiding age-verification barriers",
+                "Provide dedicated, multi-year digital literacy funding and include seniors' organizations in regulatory consultations"
+              ],
+              "quote": "We write to express our strong support for Bill C-34, the Safe Social Media Act, and urge Parliament to pass this legislation promptly.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Jack.org",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424167/br-external/Jack.Org-e.pdf",
+          "status": "split",
+          "stance": "",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Preserve access to mental health resources online",
+                "Invest in youth mental health and digital literacy",
+                "Embed structured youth engagement in digital safety framework"
+              ],
+              "quote": "Jack.org supports the intent of Bill C-34 and welcomes the federal government's recognition of the challenges young people face in digital environments.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Preserve access to mental health information, resources, and supportive communities",
+                "Complement regulations with investments in mental health and digital literacy",
+                "Embed youth engagement throughout the design, implementation, and evaluation of the framework"
+              ],
+              "quote": "Jack.org supports the intent of Bill C-34 and welcomes the federal government's recognition of the challenges young people face in digital environments.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Fusion Quebec",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426503/br-external/FusionQuebec-067-261208-043-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We ask Committee members to put forward recommendations 1 to 3 for clause-by-clause consideration and to examine Recommendation 4 separately.",
+          "asks": [
+            "Guarantee flagging and tracking without an account",
+            "Link the new channel to recourse and specify the 24‑hour period",
+            "Recognize practical barriers to recourse (connectivity, safety, confidential communication)"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Guarantee flagging and tracking without an account",
+                "Link the new channel to recourse and specify the 24‑hour period",
+                "Recognize practical barriers to recourse (connectivity, safety, confidential communication)"
+              ],
+              "quote": "We ask Committee members to put forward recommendations 1 to 3 for clause-by-clause consideration and to examine Recommendation 4 separately.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Guarantee flagging and case tracking of intimate content without requiring a platform account",
+                "Link the no-account flagging channel to recourse mechanisms and require consideration of practical barriers to recourse",
+                "Examine extending the definition of non-consensual intimate content to include real and AI-generated audio recordings"
+              ],
+              "quote": "We ask Committee members to put forward recommendations 1 to 3 for clause-by-clause consideration and to examine Recommendation 4 separately.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Friends of Canadian Media",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426774/br-external/FriendsOfCanadian Media-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Friends recommends that Bill C-34 explicitly require platforms to assess and mitigate the algorithmic amplification of demonstrably false or misleading information that poses risks to public health, public safety or democratic processes.",
+          "asks": [
+            "Address algorithmic amplification of misinformation",
+            "Prohibit monetization of harmful content",
+            "Require news source transparency"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Address algorithmic amplification of misinformation",
+                "Prohibit monetization of harmful content",
+                "Require news source transparency"
+              ],
+              "quote": "Friends recommends that Bill C-34 explicitly require platforms to assess and mitigate the algorithmic amplification of demonstrably false or misleading information that poses risks to public health, public safety or democratic processes.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Address the algorithmic amplification of misinformation and disinformation",
+                "Prohibit the monetization of demonstrably harmful content by social media platforms",
+                "Establish greater transparency and identification of news sources, and address online harassment of journalists"
+              ],
+              "quote": "Friends of Canadian Media supports Bill C-34, the Safe Social Media Act, and its objective of making online platforms more accountable for user safety.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Ending Sexual Violence Association of Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410312/br-external/EndingSexualViolenceAssociationOfCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We strongly support creating a Digital Safety Commission to regulate online platforms and chatbots, promote accountability, ensure compliance, and facilitate the complaint process for survivors of sexual violence.",
+          "asks": [
+            "Remove the ‘Likely to be mistaken as a visual recording’ threshold from deepfake definition",
+            "Explicitly name misogyny as a form of online hate",
+            "Fund and mandate consent education in schools"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Remove the ‘Likely to be mistaken as a visual recording’ threshold from deepfake definition",
+                "Explicitly name misogyny as a form of online hate",
+                "Fund and mandate consent education in schools"
+              ],
+              "quote": "We strongly support creating a Digital Safety Commission to regulate online platforms and chatbots, promote accountability, ensure compliance, and facilitate the complaint process for survivors of sexual violence.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Broaden definitions of non-consensual deepfakes and explicitly name misogyny as online hate",
+                "Establish enforceable duties and accountability mechanisms for online platforms and AI developers",
+                "Fund and mandate digital literacy and consent education, and resource the sexual violence sector"
+              ],
+              "quote": "This brief outlines considerations to strengthen the bill’s approach to addressing sexualized harms.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "École de santé publique de l'Université de Montréal",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426506/br-external/EcoleDeSantePubliqueDeLUniversiteDeMontreal-067-261208-043-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "We recommend expanding the definition of harmful content and making it adaptable, acting amplification mechanisms, protecting public interest communications, integrating public health expertise into the Commission, and strengthening independent access to data.",
+          "asks": [
+            "Expand the definition of harmful content to include illegal gambling and psychoactive substances",
+            "Grant the Governor in Council authority to add harmful content categories based on public health criteria",
+            "Integrate public health expertise into the Commission’s governance and mandatory consultations"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Expand the definition of harmful content to include illegal gambling and psychoactive substances",
+                "Grant the Governor in Council authority to add harmful content categories based on public health criteria",
+                "Integrate public health expertise into the Commission’s governance and mandatory consultations"
+              ],
+              "quote": "The École de santé publique de l’Université de Montréal supports the objectives of Bill C-34, which recognizes the responsibility of digital platforms to reduce the risks created by their design and operation.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Expand the definition of harmful content to include illegal offering and promotion of gambling and psychoactive substanc",
+                "Address amplification mechanisms (such as recommendation systems and targeted advertising) while protecting legitimate p",
+                "Integrate public health expertise into the Commission and strengthen independent researcher access to data"
+              ],
+              "quote": "We recommend expanding the definition of harmful content and making it adaptable, acting amplification mechanisms, protecting public interest communications, integrating public health expertise into the Commission, and strengthening independent access to data.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Digital Recovery and Mental Health Centre",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410281/br-external/DigitalRecoveryAndMentalHealthCentre-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "I support Bill C-34 and respectfully encourage the committee to strengthen its protections in several areas.",
+          "asks": [
+            "Maintain minimum age of 16 for social media accounts",
+            "Remove addictive and harmful design features",
+            "Expand Commission mandate to address harmful platform design"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Maintain minimum age of 16 for social media accounts",
+                "Remove addictive and harmful design features",
+                "Expand Commission mandate to address harmful platform design"
+              ],
+              "quote": "I support Bill C-34 and respectfully encourage the committee to strengthen its protections in several areas.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Establish high standard for minimum-age exemptions, removing addictive features (Section 29)",
+                "Ensure the Commission's mandate explicitly encompasses harmful platform design (Section 15)",
+                "Clarify Duty to Protect Children includes removing harmful design features under 18 (Section 21)"
+              ],
+              "quote": "I urge the committee to act decisively to strengthen and advance this legislation.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "CyberWell",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425742/br-external/CyberWell-e.pdf",
+          "status": "split",
+          "stance": "",
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Algorithmic transparency requirements",
+                "Exposure-based risk assessment metrics",
+                "Timely intervention standards"
+              ],
+              "quote": "CyberWell welcomes opportunities to share its research, technical expertise, and practical experience working with social media platforms to inform evidence-based digital safety initiatives.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "no clear position",
+              "asks": [
+                "Greater algorithmic transparency regarding content ranking and distribution",
+                "Exposure-based risk assessments and evaluation of intervention timeliness",
+                "Sufficient information for independent researchers and regulators to evaluate platform safeguards"
+              ],
+              "quote": "This submission presents empirical findings relevant to Canada's consideration of online safety legislation.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Coalition for Safe and Innovative Learning",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14439560/br-external/CoalitionForSafeAndInnovativeLearning-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "The Coalition for Safe and Innovative Learning (CSAIL) supports Bill C-34's goal of keeping kids safer online.",
+          "asks": [
+            "Exempt educational chatbots from regulated chatbot services",
+            "Add privacy‑by‑design requirements for all child‑facing online services",
+            "Define “publicly accessible” to exclude school‑issued credential services"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Exempt educational chatbots from regulated chatbot services",
+                "Add privacy‑by‑design requirements for all child‑facing online services",
+                "Define “publicly accessible” to exclude school‑issued credential services"
+              ],
+              "quote": "The Coalition for Safe and Innovative Learning (CSAIL) supports Bill C-34's goal of keeping kids safer online.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Exclude qualified K-12 educational and tutoring services and closed learning groups from regulation",
+                "Exempt overseen, curriculum-based educational chatbots from regulated chatbot service rules",
+                "Require 'Privacy by Design' principles for all online services with users under 18"
+              ],
+              "quote": "The Coalition for Safe and Innovative Learning (CSAIL) supports Bill C-34's goal of keeping kids safer online.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Childlight - Global Child Safety Institute",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426270/br-external/Childlight-GlobalChildSafetyInstitute-e.pdf",
+          "status": "agreed",
+          "stance": "supports",
+          "quote": "Childlight welcomes Bill C-34 as an important step towards safer digital environments for children in Canada.",
+          "asks": [
+            "Address emerging AI-generated CSAM and virtual abuse material",
+            "Invest in national CSAM hotlines and survivor-led reporting tools",
+            "Ensure legislation remains future‑proof for evolving technologies"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports",
+              "asks": [
+                "Address emerging AI-generated CSAM and virtual abuse material",
+                "Invest in national CSAM hotlines and survivor-led reporting tools",
+                "Ensure legislation remains future‑proof for evolving technologies"
+              ],
+              "quote": "Childlight welcomes Bill C-34 as an important step towards safer digital environments for children in Canada.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Continued attention to emerging forms of technology-facilitated CSEA, including AI-generated and virtual CSAM",
+                "Investment in reporting and safeguarding infrastructure, such as national CSAM hotlines and survivor-led reporting tools",
+                "Implementation informed by the experiences of children and survivors"
+              ],
+              "quote": "Childlight welcomes Bill C-34 as an important step towards safer digital environments for children in Canada.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Centre for Addiction and Mental Health",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14371211/br-external/CentreForAddictionAndMentalHealth-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "That is why, CAMH supports Bill C-34 and its efforts to regulate social media, AI chatbots and other digital services.",
+          "asks": [
+            "Include digital games in the legislation",
+            "Mandate age-appropriate design features for platforms",
+            "Create oversight and evaluation framework"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Include digital games in the legislation",
+                "Mandate age-appropriate design features for platforms",
+                "Create oversight and evaluation framework"
+              ],
+              "quote": "That is why, CAMH supports Bill C-34 and its efforts to regulate social media, AI chatbots and other digital services.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Ensure the provisions laid out in Bill C-34 also apply to digital games",
+                "Implement a 'sliding scale' of oversight for higher-risk AI chatbots",
+                "Include robust evaluation, research funding, and educational resources alongside the legislation"
+              ],
+              "quote": "That is why, CAMH supports Bill C-34 and its efforts to regulate social media, AI chatbots and other digital services.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Canadian Muslim Public Affairs Council",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424165/br-external/CanadianMuslimPublicAffairsCouncil-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "CMPAC recommends removing this framework or substantially narrowing its definitions, while strengthening protections for lawful expression, procedural fairness, independent appeals, equality rights, international humanitarian law and privacy.",
+          "asks": [
+            "Remove the separate terrorism and violent-extremism content framework",
+            "Establish statutory safeguards protecting lawful expression",
+            "Provide independent appeal mechanisms for content restrictions"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Remove the separate terrorism and violent-extremism content framework",
+                "Establish statutory safeguards protecting lawful expression",
+                "Provide independent appeal mechanisms for content restrictions"
+              ],
+              "quote": "CMPAC urges Parliament to remove the separate terrorism and violent-extremism content framework or, at a minimum, substantially narrow its definitions and establish meaningful safeguards for lawful expression.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Remove or substantially narrow the terrorism and violent-extremism content framework",
+                "Establish statutory safeguards for lawful expression and independent appeal mechanisms for content moderation",
+                "Strengthen protections for equality rights, international humanitarian law, and privacy in age assurance"
+              ],
+              "quote": "CMPAC recommends removing this framework or substantially narrowing its definitions, while strengthening protections for lawful expression, procedural fairness, independent appeals, equality rights, international humanitarian law and privacy.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Canadian Gaming Association",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424142/br-external/CanadianGamingAssociation-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "It is for these reasons that the CGA strongly supports the objectives of Bill C-34 and views the legislation as a meaningful and complementary step forward in strengthening online safety and better protecting Canadians from harmful digital content.",
+          "asks": [
+            "Amend harmful content definition to include unlicensed gambling ads",
+            "Require platforms to verify provincial authorization of gambling advertisers",
+            "Add illegal gambling ad reporting to digital safety plans"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend harmful content definition to include unlicensed gambling ads",
+                "Require platforms to verify provincial authorization of gambling advertisers",
+                "Add illegal gambling ad reporting to digital safety plans"
+              ],
+              "quote": "It is for these reasons that the CGA strongly supports the objectives of Bill C-34 and views the legislation as a meaningful and complementary step forward in strengthening online safety and better protecting Canadians from harmful digital content.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend the definition of \"harmful content\" to include unlicensed gambling advertising",
+                "Require platforms to verify that gambling advertisers hold valid provincial authorization",
+                "Mandate reporting on illegal gambling ads in digital safety plans and a public ad repository"
+              ],
+              "quote": "It is for these reasons that the CGA strongly supports the objectives of Bill C-34 and views the legislation as a meaningful and complementary step forward in strengthening online safety and better protecting Canadians from harmful digital content.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Canadian Association of Optometrists",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426835/br-external/CanadianAssociationOfOptometrists-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "CAO recommends that the legislation and its implementation keep children’s vision and eye health in mind.",
+          "asks": [
+            "Amend paragraph 126(1)(b) to include screen-time tools, break reminders, and limits on autoplay and infinite scrolling",
+            "Ensure regulations define \"significant psychological or physical harm\" to include vision and eye health risks from prolo",
+            "Consult CAO and incorporate eye health expertise in developing regulations"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Amend paragraph 126(1)(b) to include screen-time tools, break reminders, and limits on autoplay and infinite scrolling",
+                "Ensure regulations define \"significant psychological or physical harm\" to include vision and eye health risks from prolo",
+                "Consult CAO and incorporate eye health expertise in developing regulations"
+              ],
+              "quote": "CAO supports Bill C-34, the Safe Social Media Act.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Recognize children’s vision and eye health in regulations under paragraph 127(1)(b)",
+                "Amend paragraph 126(1)(b) to include healthy-use design features",
+                "Consult the CAO when developing regulations and promote healthy vision in public education"
+              ],
+              "quote": "CAO recommends that the legislation and its implementation keep children’s vision and eye health in mind.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "B'nai Brith Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426908/br-external/BNaiBrithCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Our recommendations are intended to address existing gaps in the proposed legislation and enhance Canada's ability to safeguard users from evolving online harms.",
+          "asks": [
+            "Develop national youth digital literacy program",
+            "Include gaming platforms in Bill C-34",
+            "Establish formal mechanism to identify and refer harmful websites"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Develop national youth digital literacy program",
+                "Include gaming platforms in Bill C-34",
+                "Establish formal mechanism to identify and refer harmful websites"
+              ],
+              "quote": "Our recommendations are intended to address existing gaps in the proposed legislation and enhance Canada's ability to safeguard users from evolving online harms.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Develop and implement a national youth digital literacy program",
+                "Explicitly include gaming and gaming-adjacent platforms within the scope of Bill C-34",
+                "Establish a formal mechanism to identify and refer websites hosting harmful content"
+              ],
+              "quote": "Our recommendations are intended to address existing gaps in the proposed legislation and enhance Canada's ability to safeguard users from evolving online harms.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
+        {
+          "name": "Aylo Freesites Ltd",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425771/br-external/AyloFreesitesLtd-e.pdf",
+          "status": "agreed",
+          "stance": "supports with amendments",
+          "quote": "Amend the proposed Digital Safety Act to impose a duty directly on device manufacturers and operating-system providers to enable adult-content filters by default on devices sold in Canada.",
+          "asks": [
+            "Default adult-content filters on all devices",
+            "Legal recognition of device-level filtering under section 22",
+            "Privacy‑preserving age‑signal API for apps and sites"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports with amendments",
+              "asks": [
+                "Default adult-content filters on all devices",
+                "Legal recognition of device-level filtering under section 22",
+                "Privacy‑preserving age‑signal API for apps and sites"
+              ],
+              "quote": "Amend the proposed Digital Safety Act to impose a duty directly on device manufacturers and operating-system providers to enable adult-content filters by default on devices sold in Canada.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports with amendments",
+              "asks": [
+                "Require default adult-content filters on new and existing devices",
+                "Amend section 22 to recognize device-level filtering instead of site-level verification",
+                "Require operating systems to provide a privacy-preserving age-signal API"
+              ],
+              "quote": "Amend section 22 to recognize default device-level filtering as the means of restricting access to dedicated adult services.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
         {
           "name": "Southwestern Public Health",
           "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426591/br-external/SouthWesternPublicHealth-e.pdf",
@@ -4410,6 +5352,12 @@
           "url": "https://www.ourcommons.ca/Committees/en/HUMA/StudyActivity?studyActivityId=13666586",
           "briefs": [
             {
+              "name": "Association for Reformed Political Action Canada",
+              "individual": false,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14447490/br-external/AssociationForReformedPoliticalActionCanada-e.pdf"
+            },
+            {
               "name": "Beauregard, Pierre",
               "individual": true,
               "date": "2026-12-16",
@@ -4652,10 +5600,47 @@
               ]
             }
           ],
-          "checked": "2026-12-17"
+          "checked": "2026-12-18"
         }
       ],
       "positions": [
+        {
+          "name": "Association for Reformed Political Action Canada",
+          "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14447490/br-external/AssociationForReformedPoliticalActionCanada-e.pdf",
+          "status": "agreed",
+          "stance": "supports",
+          "quote": "ARPA Canada recommends that this Committee support Bill S-209.",
+          "asks": [
+            "Support Bill S-209",
+            "Enact effective age-verification legislation",
+            "Preserve privacy in age-verification methods"
+          ],
+          "readings": [
+            {
+              "model": "Cohere",
+              "stance": "supports",
+              "asks": [
+                "Support Bill S-209",
+                "Enact effective age-verification legislation",
+                "Preserve privacy in age-verification methods"
+              ],
+              "quote": "ARPA Canada supports Bill S-209.",
+              "quoteOk": "exact"
+            },
+            {
+              "model": "Google",
+              "stance": "supports",
+              "asks": [
+                "Support Bill S-209",
+                "Hold social media companies and search engines accountable for pornography access"
+              ],
+              "quote": "ARPA Canada recommends that this Committee support Bill S-209.",
+              "quoteOk": "exact"
+            }
+          ],
+          "date": "2026-12-18",
+          "checkedAt": "2026-12-18"
+        },
         {
           "name": "OneChild",
           "url": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14440273/br-external/OneChild-e.pdf",
@@ -16564,6 +17549,10 @@
         {
           "id": "14202841",
           "type": "As passed by the House of Commons"
+        },
+        {
+          "id": "14449115",
+          "type": "Royal Assent"
         }
       ],
       "studies": [
@@ -17264,7 +18253,7 @@
         }
       ],
       "text": {
-        "basis": "13966446,14201018,14202841",
+        "basis": "13966446,14201018,14202841,14449115",
         "analysis": 2,
         "versions": [
           {
@@ -17284,6 +18273,12 @@
             "type": "As passed by the House of Commons",
             "xml": "https://www.parl.ca/Content/Bills/451/Government/C-22/C-22_3/C-22_E.xml",
             "pdf": "https://www.parl.ca/Content/Bills/451/Government/C-22/C-22_3/C-22_3.PDF"
+          },
+          {
+            "id": "14449115",
+            "type": "Royal Assent",
+            "xml": "https://www.parl.ca/Content/Bills/451/Government/C-22/C-22_4/C-22_E.xml",
+            "pdf": "https://www.parl.ca/Content/Bills/451/Government/C-22/C-22_4/C-22_4.PDF"
           }
         ],
         "changes": [
@@ -17435,6 +18430,57 @@
                 "note": "Annual report"
               }
             ]
+          },
+          {
+            "from": "As passed by the House of Commons",
+            "to": "Royal Assent",
+            "provisions": [
+              {
+                "kind": "amended",
+                "ref": "24",
+                "note": ""
+              },
+              {
+                "kind": "amended",
+                "ref": "25",
+                "note": ""
+              },
+              {
+                "kind": "amended",
+                "ref": "41 / 2",
+                "note": "Definitions"
+              },
+              {
+                "kind": "amended",
+                "ref": "41 / 5",
+                "note": "Core providers – classes"
+              },
+              {
+                "kind": "amended",
+                "ref": "41 / 6",
+                "note": "Temporary exemption"
+              },
+              {
+                "kind": "amended",
+                "ref": "41 / 7",
+                "note": "Order"
+              },
+              {
+                "kind": "added",
+                "ref": "41 / 8.1",
+                "note": "Advisory committee"
+              },
+              {
+                "kind": "amended",
+                "ref": "41 / 14",
+                "note": "Prohibition on disclosure"
+              },
+              {
+                "kind": "amended",
+                "ref": "41 / 15",
+                "note": "Authorization to disclose"
+              }
+            ]
           }
         ],
         "inForce": [
@@ -17488,7 +18534,7 @@
             "text": "A person who commits an offence under section 44 or 45 is liable on summary conviction (a) in the case of an individual, to a fine of not more than $25,000 for a first offence and of not more than $50,000 for each subsequent offence; and (b) in the case of any other person, to..."
           }
         ],
-        "provisionCount": 101
+        "provisionCount": 102
       },
       "positions": [
         {
