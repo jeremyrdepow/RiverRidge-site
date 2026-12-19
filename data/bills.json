@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T16:21:29.024Z",
+  "checkedAt": "2026-12-19T15:30:38.815Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -675,6 +675,18 @@
           "id": "13668976",
           "url": "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976",
           "briefs": [
+            {
+              "name": "Syed, Nawal",
+              "individual": true,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415664/br-external/SyedNawal-e.pdf"
+            },
+            {
+              "name": "Yeung, Alison",
+              "individual": true,
+              "date": "2026-12-18",
+              "url": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410473/br-external/YeungAlison-e.pdf"
+            },
             {
               "name": "Women's Legal Education and Action Fund",
               "individual": false,
@@ -1751,7 +1763,7 @@
               ]
             }
           ],
-          "checked": "2026-12-18"
+          "checked": "2026-12-19"
         }
       ],
       "positions": [
@@ -5600,7 +5612,7 @@
               ]
             }
           ],
-          "checked": "2026-12-18"
+          "checked": "2026-12-19"
         }
       ],
       "positions": [
@@ -8378,7 +8390,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "text": {
@@ -11823,7 +11835,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "positions": [
@@ -15375,7 +15387,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "positions": [
@@ -18249,7 +18261,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "text": {
@@ -20602,6 +20614,44 @@
               ]
             },
             {
+              "name": "As an individual",
+              "people": [
+                "Hon. François-Philippe Champagne",
+                "Amissi Melchiade Manirabona",
+                "Andrew Matheson",
+                "Barry Nordin",
+                "Paul M. Bourassa",
+                "Hon. Gary Anandasangaree",
+                "Hon. Sean Fraser"
+              ],
+              "meetings": [
+                "45",
+                "39",
+                "38"
+              ]
+            },
+            {
+              "name": "Department of Finance",
+              "people": [
+                "Julien Brazeau",
+                "Charlene Davidson"
+              ],
+              "meetings": [
+                "45",
+                "38"
+              ]
+            },
+            {
+              "name": "Financial Crimes Agency Creation",
+              "people": [
+                "Rob Stewart"
+              ],
+              "meetings": [
+                "45",
+                "38"
+              ]
+            },
+            {
               "name": "Barreau du Québec",
               "people": [
                 "Nicolas Le Grand Alary",
@@ -20679,21 +20729,6 @@
               ]
             },
             {
-              "name": "As an individual",
-              "people": [
-                "Amissi Melchiade Manirabona",
-                "Andrew Matheson",
-                "Barry Nordin",
-                "Paul M. Bourassa",
-                "Hon. Gary Anandasangaree",
-                "Hon. Sean Fraser"
-              ],
-              "meetings": [
-                "39",
-                "38"
-              ]
-            },
-            {
               "name": "National Police Federation",
               "people": [
                 "Rob Farrer",
@@ -20711,16 +20746,6 @@
               ],
               "meetings": [
                 "39"
-              ]
-            },
-            {
-              "name": "Department of Finance",
-              "people": [
-                "Charlene Davidson",
-                "Julien Brazeau"
-              ],
-              "meetings": [
-                "38"
               ]
             },
             {
@@ -20744,15 +20769,6 @@
               ]
             },
             {
-              "name": "Financial Crimes Agency Creation",
-              "people": [
-                "Rob Stewart"
-              ],
-              "meetings": [
-                "38"
-              ]
-            },
-            {
               "name": "Financial Crimes Agency Transition Team",
               "people": [
                 "Benjamin Rankin"
@@ -20762,7 +20778,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "text": {
@@ -22970,7 +22986,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "omnibus": true,
@@ -24982,6 +24998,10 @@
         {
           "id": "14393679",
           "type": "As passed by the House of Commons"
+        },
+        {
+          "id": "14449452",
+          "type": "Royal Assent"
         }
       ],
       "studies": [
@@ -25397,11 +25417,11 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "text": {
-        "basis": "14082288,14300666,14393679",
+        "basis": "14082288,14300666,14393679,14449452",
         "analysis": 2,
         "versions": [
           {
@@ -25421,6 +25441,12 @@
             "type": "As passed by the House of Commons",
             "xml": "https://www.parl.ca/Content/Bills/451/Government/C-31/C-31_3/C-31_E.xml",
             "pdf": "https://www.parl.ca/Content/Bills/451/Government/C-31/C-31_3/C-31_3.PDF"
+          },
+          {
+            "id": "14449452",
+            "type": "Royal Assent",
+            "xml": "https://www.parl.ca/Content/Bills/451/Government/C-31/C-31_4/C-31_E.xml",
+            "pdf": "https://www.parl.ca/Content/Bills/451/Government/C-31/C-31_4/C-31_4.PDF"
           }
         ],
         "changes": [
@@ -26685,7 +26711,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "positions": [
@@ -27776,7 +27802,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "text": {
@@ -29078,7 +29104,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "positions": [
@@ -29724,7 +29750,7 @@
               ]
             }
           ],
-          "checked": "2026-12-11"
+          "checked": "2026-12-19"
         }
       ],
       "text": {
