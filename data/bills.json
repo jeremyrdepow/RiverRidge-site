@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T15:43:05.336Z",
+  "checkedAt": "2026-12-21T19:50:26.046Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -1763,7 +1763,7 @@
               ]
             }
           ],
-          "checked": "2026-12-20"
+          "checked": "2026-12-21"
         }
       ],
       "positions": [
@@ -5612,7 +5612,7 @@
               ]
             }
           ],
-          "checked": "2026-12-20"
+          "checked": "2026-12-21"
         }
       ],
       "positions": [
@@ -22048,19 +22048,6 @@
           ],
           "contexts": [
             "Government Orders: Building Canada Strong Act"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "140",
-          "date": "2026-09-21",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-140/hansard",
-          "speeches": 1,
-          "speakers": [
-            "Leah Gazan (NDP)"
-          ],
-          "contexts": [
-            "Government Orders: Commissioner for Modern Treaty Implementation Act"
           ]
         }
       ],
