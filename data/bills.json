@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T19:50:26.046Z",
+  "checkedAt": "2026-12-22T17:34:23.234Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -1763,7 +1763,7 @@
               ]
             }
           ],
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         }
       ],
       "positions": [
@@ -5612,7 +5612,7 @@
               ]
             }
           ],
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         }
       ],
       "positions": [
@@ -7688,19 +7688,6 @@
           ],
           "contexts": [
             "Oral Questions: Justice"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "141",
-          "date": "2026-09-22",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-141/hansard",
-          "speeches": 1,
-          "speakers": [
-            "Hon. Gary Anandasangaree (Lib.)"
-          ],
-          "contexts": [
-            "Oral Questions: Public Safety"
           ]
         }
       ],
@@ -11164,19 +11151,6 @@
           ],
           "contexts": [
             "Oral Questions: Justice"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "141",
-          "date": "2026-09-22",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-141/hansard",
-          "speeches": 1,
-          "speakers": [
-            "Hon. Gary Anandasangaree (Lib.)"
-          ],
-          "contexts": [
-            "Oral Questions: Public Safety"
           ]
         }
       ],
@@ -28672,21 +28646,7 @@
           }
         ]
       },
-      "mentions": [
-        {
-          "chamber": "House",
-          "sitting": "141",
-          "date": "2026-09-22",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-141/hansard",
-          "speeches": 1,
-          "speakers": [
-            "Caroline Desrochers (Lib.)"
-          ],
-          "contexts": [
-            "Government Orders: Canadian Fuel Affordability Act"
-          ]
-        }
-      ],
+      "mentions": [],
       "publications": [
         {
           "id": "13548072",
@@ -30581,12 +30541,6 @@
       "number": "S-209",
       "kind": "stage",
       "text": "Advanced to: At consideration in committee in the House of Commons"
-    },
-    {
-      "date": "2026-10-22",
-      "number": "C-22",
-      "kind": "stage",
-      "text": "Advanced to: At consideration in committee in the Senate"
     }
   ],
   "upcoming": [],
