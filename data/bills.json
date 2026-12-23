@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T17:34:23.234Z",
+  "checkedAt": "2026-12-23T17:18:05.369Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -1763,7 +1763,7 @@
               ]
             }
           ],
-          "checked": "2026-12-22"
+          "checked": "2026-12-23"
         }
       ],
       "positions": [
@@ -5612,7 +5612,7 @@
               ]
             }
           ],
-          "checked": "2026-12-22"
+          "checked": "2026-12-23"
         }
       ],
       "positions": [
@@ -7674,20 +7674,6 @@
           "contexts": [
             "Oral Questions: Public Safety",
             "Private Members' Business: Protecting Young Persons from Exposure to Pornography Act"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "142",
-          "date": "2026-09-23",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-142/hansard",
-          "speeches": 3,
-          "speakers": [
-            "Hon. Gary Anandasangaree (Lib.)",
-            "Hon. Ruby Sahota (Lib.)"
-          ],
-          "contexts": [
-            "Oral Questions: Justice"
           ]
         }
       ],
@@ -11138,19 +11124,6 @@
           ],
           "contexts": [
             "PRIVATE MEMBERS' BUSINESS: Criminal Code"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "142",
-          "date": "2026-09-23",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-142/hansard",
-          "speeches": 1,
-          "speakers": [
-            "Hon. Gary Anandasangaree (Lib.)"
-          ],
-          "contexts": [
-            "Oral Questions: Justice"
           ]
         }
       ],
@@ -14760,19 +14733,6 @@
           ],
           "contexts": [
             "Lawful Access Bill, 2026"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "142",
-          "date": "2026-09-23",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-142/hansard",
-          "speeches": 1,
-          "speakers": [
-            "Hon. Gary Anandasangaree (Lib.)"
-          ],
-          "contexts": [
-            "Oral Questions: Justice"
           ]
         }
       ],
@@ -26477,20 +26437,6 @@
           ],
           "contexts": [
             "Routine Proceedings: Petitions"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "142",
-          "date": "2026-09-23",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-142/hansard",
-          "speeches": 2,
-          "speakers": [
-            "Arnold Viersen (CPC)",
-            "Arnold Viersen"
-          ],
-          "contexts": [
-            "Adjournment Proceedings"
           ]
         }
       ],
