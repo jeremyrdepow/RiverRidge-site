@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T17:18:05.369Z",
+  "checkedAt": "2026-12-24T17:17:18.041Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -561,26 +561,6 @@
           ],
           "contexts": [
             "Government Orders: Business of the House"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "143",
-          "date": "2026-09-24",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-143/hansard",
-          "speeches": 8,
-          "speakers": [
-            "Jacques Ramsay (Lib.)",
-            "Rosemarie Falk",
-            "Taleeb Noormohamed (Lib.)",
-            "Taleeb Noormohamed",
-            "Andréanne Larouche (BQ)",
-            "Andréanne Larouche",
-            "Robert Morrissey (Lib.)"
-          ],
-          "contexts": [
-            "Routine Proceedings: Petitions",
-            "Private Members' Business: Protecting Young Persons from Exposure to Pornography Act"
           ]
         }
       ],
@@ -1763,7 +1743,7 @@
               ]
             }
           ],
-          "checked": "2026-12-23"
+          "checked": "2026-12-24"
         }
       ],
       "positions": [
@@ -5241,28 +5221,6 @@
             "Private Members' Business: Protecting Young Persons from Exposure to Pornography Act",
             "Government Orders: Safe Social Media Act"
           ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "143",
-          "date": "2026-09-24",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-143/hansard",
-          "speeches": 11,
-          "speakers": [
-            "Arnold Viersen (CPC)",
-            "Rosemarie Falk (CPC)",
-            "Rosemarie Falk",
-            "Taleeb Noormohamed (Lib.)",
-            "The Deputy Speaker",
-            "Taleeb Noormohamed",
-            "Andréanne Larouche (BQ)",
-            "Sandra Cobena (CPC)",
-            "Robert Morrissey (Lib.)"
-          ],
-          "contexts": [
-            "Statements by Members: Exposure to Pornography",
-            "Private Members' Business: Protecting Young Persons from Exposure to Pornography Act"
-          ]
         }
       ],
       "publications": [
@@ -5612,7 +5570,7 @@
               ]
             }
           ],
-          "checked": "2026-12-23"
+          "checked": "2026-12-24"
         }
       ],
       "positions": [
@@ -7659,21 +7617,6 @@
           ],
           "contexts": [
             "Oral Questions: Public Safety"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "143",
-          "date": "2026-09-24",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-143/hansard",
-          "speeches": 2,
-          "speakers": [
-            "Hon. Gary Anandasangaree (Lib.)",
-            "Taleeb Noormohamed (Lib.)"
-          ],
-          "contexts": [
-            "Oral Questions: Public Safety",
-            "Private Members' Business: Protecting Young Persons from Exposure to Pornography Act"
           ]
         }
       ],
@@ -13571,22 +13514,6 @@
           "contexts": [
             "Government Orders: Safe Social Media Act",
             "Private Members' Business: Privilege"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "143",
-          "date": "2026-09-24",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-143/hansard",
-          "speeches": 4,
-          "speakers": [
-            "Taleeb Noormohamed (Lib.)",
-            "Rosemarie Falk",
-            "Taleeb Noormohamed",
-            "Robert Morrissey (Lib.)"
-          ],
-          "contexts": [
-            "Private Members' Business: Protecting Young Persons from Exposure to Pornography Act"
           ]
         }
       ],
