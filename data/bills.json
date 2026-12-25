@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T17:17:18.041Z",
+  "checkedAt": "2026-12-25T17:15:43.479Z",
   "source": "LEGISinfo, Parliament of Canada (status, dates, committees), with openparliament.ca as backup and for official summaries",
   "session": "45-1",
   "themes": [
@@ -1743,7 +1743,7 @@
               ]
             }
           ],
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         }
       ],
       "positions": [
@@ -5570,7 +5570,7 @@
               ]
             }
           ],
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         }
       ],
       "positions": [
@@ -7603,20 +7603,6 @@
           ],
           "contexts": [
             "PRIVATE MEMBERS' BUSINESS: Criminal Code"
-          ]
-        },
-        {
-          "chamber": "House",
-          "sitting": "144",
-          "date": "2026-09-25",
-          "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-144/hansard",
-          "speeches": 2,
-          "speakers": [
-            "Hon. Gary Anandasangaree (Lib.)",
-            "Vincent Ho (CPC)"
-          ],
-          "contexts": [
-            "Oral Questions: Public Safety"
           ]
         }
       ],
